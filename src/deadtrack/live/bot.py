@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import asyncio
 import logging
+import sys
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -443,8 +444,11 @@ def run(s: Settings, channel_hint: str | None) -> int:
     logs = ROOT / "logs"
     logs.mkdir(exist_ok=True)
     handler = RotatingFileHandler(logs / "live.log", maxBytes=2_000_000, backupCount=3, encoding="utf-8")
+    handlers: list[logging.Handler] = [handler]
+    if sys.stderr is not None:  # no console under pythonw.exe
+        handlers.append(logging.StreamHandler())
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s",
-                        handlers=[handler, logging.StreamHandler()], force=True)
+                        handlers=handlers, force=True)
     logging.getLogger("discord").setLevel(logging.WARNING)
     token = read_env().get("DISCORD_TOKEN")
     if not token:
