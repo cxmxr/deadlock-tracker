@@ -1,0 +1,93 @@
+# Autonomous mode: keeps the web page and (when the live bot is off) the
+# Discord dashboard up to date without the owner's PC.
+#
+# Needs, in the repository settings (Settings > Secrets and variables > Actions):
+#   secret   DEADTRACK_WEBHOOK_URL  the bot-created webhook (from data/local/webhook_url.txt)
+#   variable DEADTRACK_MESSAGE_ID   the dashboard message id
+# Without them it still refreshes and publishes the web page; Discord is skipped.
+#
+# Saved patches and stats live on the "data" branch; the built page on "gh-pages".
+
+name: update
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # every 3 hours (GitHub may run it late)
+  workflow_dispatch: {}      # by hand, or by the live bot after a new patch
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deadtrack-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Install
+        run: pip install -e .
+
+      - name: Restore saved data from the data branch
+        run: |
+          if git ls-remote --exit-code --heads origin data >/dev/null; then
+            git fetch --depth=1 origin data
+            git worktree add .databranch FETCH_HEAD
+            mkdir -p data
+            cp -r .databranch/data/. data/ 2>/dev/null || true
+          fi
+
+      - name: Restore HTTP and icon caches
+        uses: actions/cache@v4
+        with:
+          path: |
+            data/cache
+          key: deadtrack-cache-${{ github.run_id }}
+          restore-keys: deadtrack-cache-
+
+      - name: Refresh, build the page, update Discord
+        env:
+          DEADTRACK_WEBHOOK_URL: ${{ secrets.DEADTRACK_WEBHOOK_URL }}
+          DEADTRACK_MESSAGE_ID: ${{ vars.DEADTRACK_MESSAGE_ID }}
+        run: python -m deadtrack auto
+
+      - name: Save data to the data branch
+        env:
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898299+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898299+github-actions[bot]@users.noreply.github.com
+        run: |
+          rm -rf /tmp/databranch && mkdir /tmp/databranch && cd /tmp/databranch
+          git init -q -b data
+          mkdir data
+          # Everything except caches and machine-local state.
+          rsync -a --exclude cache --exclude local "$GITHUB_WORKSPACE/data/" data/
+          printf '%s\n' "Saved patches, change reports and stats written by the update workflow." > README.md
+          git add -A
+          git commit -q -m "data: refresh $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data
+
+      - name: Publish the web page to gh-pages
+        env:
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898299+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898299+github-actions[bot]@users.noreply.github.com
+        run: |
+          rm -rf /tmp/pages && mkdir /tmp/pages && cd /tmp/pages
+          git init -q -b gh-pages
+          cp -r "$GITHUB_WORKSPACE/site/." .
+          touch .nojekyll
+          git add -A
+          git commit -q -m "site: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gh-pages
