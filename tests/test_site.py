@@ -1,4 +1,5 @@
 import asyncio
+import re
 import json
 
 import pytest
@@ -65,3 +66,13 @@ def test_web_files_exist_and_reference_local_assets_only():
         assert not re.findall(r"https?://", text)
     assert "import(\"./vendor/discord-sdk.mjs\")" in js
     assert (ROOT / "web" / "vendor" / "discord-sdk.mjs").stat().st_size > 100_000
+
+
+def test_built_page_links_versioned_assets(tmp_path):
+    import shutil
+    from deadtrack.site import WEB, stamp_assets
+    out = tmp_path / "site"
+    shutil.copytree(WEB, out)
+    stamp_assets(out)
+    html = (out / "index.html").read_text(encoding="utf-8")
+    assert re.search(r'src="app\.js\?v=[0-9a-f]{10}"', html) and re.search(r'href="style\.css\?v=[0-9a-f]{10}"', html)

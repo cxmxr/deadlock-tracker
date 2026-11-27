@@ -50,6 +50,20 @@ def icon_cache_path(url: str, cache: Path) -> Path:
     return cache / (hashlib.sha256(url.encode()).hexdigest()[:24] + ext)
 
 
+def stamp_assets(out: Path) -> None:
+    """Point index.html at app.js?v=<hash> and style.css?v=<hash>.
+
+    Discord's Activity browser and GitHub Pages (max-age=600) cache these
+    files; a new hash per build makes every viewer load the new code.
+    """
+    index = out / "index.html"
+    html = index.read_text(encoding="utf-8")
+    for name in ("app.js", "style.css"):
+        digest = hashlib.sha256((out / name).read_bytes()).hexdigest()[:10]
+        html = html.replace(f'"{name}"', f'"{name}?v={digest}"')
+    index.write_text(html, encoding="utf-8")
+
+
 def _write_json(p: Path, data) -> None:
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
@@ -115,6 +129,7 @@ def build_site(s: Settings, out: Path, *, offline: bool = False) -> SiteReport:
     if out.exists():
         shutil.rmtree(out)
     shutil.copytree(WEB, out)
+    stamp_assets(out)
     rep = SiteReport(out)
 
     _write_json(out / "data" / "meta.json", meta)
