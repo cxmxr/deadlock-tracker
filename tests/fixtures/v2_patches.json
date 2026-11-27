@@ -1,0 +1,43 @@
+[
+ {
+  "source": "forum",
+  "title": "09-29-2026",
+  "pub_date": "2026-10-15T03:12:00Z",
+  "link": "https://forums.playdeadlock.com/threads/09-29-2026.166726/",
+  "guid": {
+   "is_perma_link": false,
+   "text": "urn:xenforo:thread:166726"
+  },
+  "category": {
+   "domain": "https://forums.playdeadlock.com/forums/changelog.10/",
+   "text": "Changelog"
+  },
+  "content": "<div class=\"bbWrapper\"><div class=\"bbCodeBlock bbCodeBlock--unfurl    js-unfurl fauxBlockLink\"\n\t\tdata-unfurl=\"true\" data-result-id=\"11817\" data-result-token=\"1795732540:307f02c881c1df49ca055cfa4fbe225072ff67a8477601b5b483cb99edcac8dd\" data-url=\"https://store.steampowered.com/news/app/1422450/view/694273194214819790\" data-host=\"store.steampowered.com\" data-pending=\"false\">\n\t\t<div class=\"contentRow\">\n\t\t\t\n\t\t\t\t<div class=\"contentRow-figure contentRow-figure--fixedSmall js-unfurl-figure\">\n\t\t\t\t\t\n\t\t\t\t\t\t<img src=\"https://clan.akamai.steamstatic.com/images/45164767/58160deebbd1c61d525f4e516690161858d1e95f.png\" loading=\"lazy\" alt=\"store.steampowered.com\" class=\"bbCodeBlockUnfurl-image\" data-onerror=\"hide-parent\"/>\n\t\t\t\t\t\n\t\t\t\t</div>\n\t\t\t\n\t\t\t<div class=\"contentRow-main\">\n\t\t\t\t<h3 class=\"contentRow-header js-unfurl-title\">\n\t\t\t\t\t<a href=\"https://store.steampowered.com/news/app/1422450/view/694273194214819790\"\n\t\t\t\t\t\tclass=\"link link--external fauxBlockLink-blockLink\"\n\t\t\t\t\t\ttarget=\"_blank\"\n\t\t\t\t\t\trel=\"noopener\"\n\t\t\t\t\t\tdata-proxy-href=\"\">\n\t\t\t\t\t\tDeadlock - City Never Sleeps - Steam News\n\t\t\t\t\t</a>\n\t\t\t\t</h3>\n\n\t\t\t\t<div class=\"contentRow-snippet js-unfurl-desc\">The Cursed Apple is ever changing, and these streets are nothing like you remember.</div>\n\n\t\t\t\t<div class=\"contentRow-minor contentRow-minor--hideLinks\">\n\t\t\t\t\t<span class=\"js-unfurl-favicon\">\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<img src=\"https://store.steampowered.com/favicon.ico\" loading=\"lazy\" alt=\"store.steampowered.com\" class=\"bbCodeBlockUnfurl-icon\"\n\t\t\t\t\t\t\t\tdata-onerror=\"hide-parent\"/>\n\t\t\t\t\t\t\n\t\t\t\t\t</span>\n\t\t\t\t\tstore.steampowered.com\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>\n\t</div></div>"
+ },
+ {
+  "source": "forum",
+  "title": "09-16-2026 Update",
+  "pub_date": "2026-09-16T22:41:46Z",
+  "link": "https://forums.playdeadlock.com/threads/09-16-2026-update.162572/",
+  "guid": {
+   "is_perma_link": false,
+   "text": "urn:xenforo:thread:162572"
+  },
+  "category": {
+   "domain": "https://forums.playdeadlock.com/forums/changelog.10/",
+   "text": "Changelog"
+  },
+  "content": "<div class=\"bbWrapper\"><div class=\"bbCodeBlock bbCodeBlock--unfurl    js-unfurl fauxBlockLink\"\n\t\tdata-unfurl=\"true\" data-result-id=\"11569\" data-result-token=\"1795732540:ffb6c640d956febb5a27c8340af4a27140ae153337e70bdad2765aa45ca23267\" data-url=\"https://store.steampowered.com/news/app/1422450/view/698776157349216434\" data-host=\"store.steampowered.com\" data-pending=\"false\">\n\t\t<div class=\"contentRow\">\n\t\t\t\n\t\t\t\t<div class=\"contentRow-figure contentRow-figure--fixedSmall js-unfurl-figure\">\n\t\t\t\t\t\n\t\t\t\t\t\t<img src=\"https://clan.akamai.steamstatic.com/images/45164767/568ff640318c8a81e2b5b4a22bf29e100ee144d9.png\" loading=\"lazy\" alt=\"store.steampowered.com\" class=\"bbCodeBlockUnfurl-image\" data-onerror=\"hide-parent\"/>\n\t\t\t\t\t\n\t\t\t\t</div>\n\t\t\t\n\t\t\t<div class=\"contentRow-main\">\n\t\t\t\t<h3 class=\"contentRow-header js-unfurl-title\">\n\t\t\t\t\t<a href=\"https://store.steampowered.com/news/app/1422450/view/698776157349216434\"\n\t\t\t\t\t\tclass=\"link link--external fauxBlockLink-blockLink\"\n\t\t\t\t\t\ttarget=\"_blank\"\n\t\t\t\t\t\trel=\"noopener\"\n\t\t\t\t\t\tdata-proxy-href=\"\">\n\t\t\t\t\t\tDeadlock -  Minor Update - 09-16-2026 - Steam News\n\t\t\t\t\t</a>\n\t\t\t\t</h3>\n\n\t\t\t\t<div class=\"contentRow-snippet js-unfurl-desc\">[ General ] - Unstable Rift comeback resist max values now scale over the course of the game. Previously the max values were 35%. Now it is 10% + 1% per minute (around ~20% for the first one), with an upper limit of 40% at 30 minutes. - Removed a fixed amount of extra bonus souls you would get...</div>\n\n\t\t\t\t<div class=\"contentRow-minor contentRow-minor--hideLinks\">\n\t\t\t\t\t<span class=\"js-unfurl-favicon\">\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t<img src=\"https://store.steampowered.com/favicon.ico\" loading=\"lazy\" alt=\"store.steampowered.com\" class=\"bbCodeBlockUnfurl-icon\"\n\t\t\t\t\t\t\t\tdata-onerror=\"hide-parent\"/>\n\t\t\t\t\t\t\n\t\t\t\t\t</span>\n\t\t\t\t\tstore.steampowered.com\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>\n\t</div></div>"
+ },
+ {
+  "source": "steam",
+  "title": " Minor Update - 11-04-2026",
+  "pub_date": "2026-11-05T05:02:30Z",
+  "link": "https://store.steampowered.com/news/app/1422450/view/680766308468391944",
+  "guid": {
+   "is_perma_link": true,
+   "text": "https://store.steampowered.com/news/app/1422450/view/680766308468391944"
+  },
+  "content": "<p class=\"bb_paragraph\">- Healbane: Stacks now diminish 20% more aggressively (at 2 stacks 57.8%->54.7%, at 4 stacks 82.2% to 72%)</p><p class=\"bb_paragraph\">- Apollo: Riposte - Pommel Hit now also disarms the enemy</p><p class=\"bb_paragraph\">- Apollo: Riposte - Pummel hit now ends any preexisting parry on the target</p><p class=\"bb_paragraph\">- Apollo: Riposte - T2 increased from +0.6s duration to +0.7s</p><p class=\"bb_paragraph\">- Apollo: Itani Lo Sahn - T3 bonus damage increased from +50% to +60%</p><p class=\"bb_paragraph\">- Baba: Spirit Resistance scaling reduced from 0.7 to 0.5</p><p class=\"bb_paragraph\">- Baba: Melee damage per boon reduced by 10%</p><p class=\"bb_paragraph\">- Baba: Baba's Brew - Cooldown increased from 27s to 28s</p><p class=\"bb_paragraph\">- Baba: Baba's Brew - Burn DPS spirit scaling reduced from 0.15 to 0.13</p><p class=\"bb_paragraph\">- Baba: Baba's Brew - Cycle time increased from 1.5s to 1.6s</p><p class=\"bb_paragraph\">- Baba: Granny Long Legs - Melee Resist reduced from 30% to 25%</p><p class=\"bb_paragraph\">- Baba: Granny Long Legs - Debuff Resist reduced from 30% to 25%</p><p class=\"bb_paragraph\">- Celeste: Dazzling Trick - T3 silence duration reduced from +1.25s to +0.75s</p><p class=\"bb_paragraph\">- Celeste: Radiant Daggers - Cast range reduced from 30m to 25m (moved to T2)</p><p class=\"bb_paragraph\">- Celeste: Radiant Daggers - Spirit Amp per Stack reduced from +7% to +6% (moved to T3)</p><p class=\"bb_paragraph\">- Celeste: Shining Wonder - Slow reduced from -32% Movement to -28%</p><p class=\"bb_paragraph\">- Celeste: Shining Wonder - Cooldown increased from 160s to 170s</p><p class=\"bb_paragraph\">- Celeste: Shining Wonder - Bounce range reduced from 15.5m to 15m</p><p class=\"bb_paragraph\">- Celeste: Shining Wonder - T1 move speed slow reduced from -16% to -14%</p><p class=\"bb_paragraph\">- Celeste: Shining Wonder - T2 bonus damage reduced from +90 to +80</p><p class=\"bb_paragraph\">- Deadman Danny: Close The Deal - Bonus damage to under half health targets reduced from +75% to +55%</p><p class=\"bb_paragraph\">- Deadman Danny: Strix Salvo - Spirit scaling reduced by 8%</p><p class=\"bb_paragraph\">- Deadman Danny: Chimera Mk1 - T2 reduced from 150 Heal On Hit to 125</p><p class=\"bb_paragraph\">- Deadman Danny: Chimera Mk1 - T2 heal spirit scaling reduced from 2.0 to 1.7</p><p class=\"bb_paragraph\">- Mo & Krill: Scorn - Heal from heroes increased from 1.2x to 1.3x</p><p class=\"bb_paragraph\">- Mo & Krill: Burrow - Damage radius increased by +0.5m</p><p class=\"bb_paragraph\">- Mo & Krill: Sand Blast - T2 slow from -24% Slow and -26% Dash distance to -28% for both</p><p class=\"bb_paragraph\">- Mo & Krill: Combo - Health per kill increased from 40 to 50</p><p class=\"bb_paragraph\">- Nurse Harrow: Bullet damage increased by 8%</p><p class=\"bb_paragraph\">- Nurse Harrow: Lurking Terrors - Vertical angle increased from 50% to 65%</p><p class=\"bb_paragraph\">- Nurse Harrow: Lurking Terrors - Fear buildup time reduced from 2s to 1.75s</p><p class=\"bb_paragraph\">- Rat King: Bullet damage increased from 5.7 to 5.8</p><p class=\"bb_paragraph\">- Rat King: Ammo increased from 24 to 26</p><p class=\"bb_paragraph\">- Rat King: Scrap Grenade - Meleeing the grenade fuse time extension reduced from 0.4s to 0.25s</p><p class=\"bb_paragraph\">- Rat King: Rule, Ratannia! - Move Speed increased from +3m to +4m</p><p class=\"bb_paragraph\">- Rat King: Rule, Ratannia! - T1 now also reduces cooldown by -25s</p>"
+ }
+]

@@ -1,0 +1,44 @@
+# How tier lists and "real movement" are scored. Edit and rerun
+# `python -m deadtrack tiers heroes` (no network needed) to see the effect.
+
+heroes:
+  # Win rate is pulled toward 50% as if every hero had this many extra games
+  # at exactly 50%. Larger = small samples move less.
+  prior_games: 500
+  # Blend of the two signals, each first turned into a z-score across heroes.
+  # presence = pick rate + ban rate (how much the hero shapes games).
+  weights:
+    win_rate: 0.7
+    presence: 0.3
+  # Tier by the blended score's z-score (standard deviations above average).
+  tier_cutoffs: {S: 1.25, A: 0.5, B: -0.5, C: -1.25}   # below C is D
+  # Below this many games a hero is marked provisional.
+  min_games: 1000
+
+items:
+  # Items are compared with same-cost items bought at similar net worth.
+  prior_games: 2000
+  weights:
+    win_rate_vs_tier: 0.7
+    buy_rate: 0.3
+  tier_cutoffs: {S: 1.25, A: 0.5, B: -0.5, C: -1.25}
+  min_games: 3000
+  cost_tiers: [800, 1600, 3200, 6400]   # 9999 (Street Brawl) is left out
+
+movement:
+  # A change counts as real only if it is this many standard errors from zero
+  # (2.58 = 99%: with 44 heroes, 1.96 would flag about two by chance)...
+  z: 2.58
+  # ...and at least this many percentage points.
+  min_points: 0.5
+
+matchups:
+  # "Good against / struggles against" on hero pages. Each pairing's win
+  # rate is pulled toward the hero's own win rate by this many games.
+  min_games: 500
+  prior_games: 300
+  show: 3
+
+brackets:
+  # Flag heroes whose tier differs by this many steps between brackets.
+  disagree_steps: 2

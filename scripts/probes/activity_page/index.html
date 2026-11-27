@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deadlock Tracker Test</title>
+<style>
+  :root { --bg: #14161a; --fg: #e8e6e3; --muted: #9aa0a6; --ok: #5bd08a; --bad: #ff7a7a; --card: #1e2127; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px; background: var(--bg); color: var(--fg);
+         font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 560px; margin: 0 auto; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  p.sub { color: var(--muted); margin: 0 0 20px; }
+  .card { background: var(--card); border-radius: 10px; padding: 14px 16px; margin-bottom: 12px; }
+  .row { display: flex; justify-content: space-between; gap: 12px; padding: 4px 0; }
+  .row span:first-child { color: var(--muted); }
+  .ok { color: var(--ok); } .bad { color: var(--bad); }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: 6px 4px; }
+  th { cursor: pointer; color: var(--muted); user-select: none; }
+  th[aria-sort]::after { content: " ▾"; }
+  th[aria-sort="ascending"]::after { content: " ▴"; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Deadlock Tracker: Activity test</h1>
+  <p class="sub">Milestone 0 probe. No real data yet.</p>
+
+  <div class="card" id="status">
+    <div class="row"><span>Page loaded</span><span class="ok">yes</span></div>
+    <div class="row"><span>Inside Discord</span><span id="inside">checking…</span></div>
+    <div class="row"><span>SDK handshake</span><span id="ready">waiting…</span></div>
+    <div class="row"><span>Platform</span><span id="platform">–</span></div>
+    <div class="row"><span>Instance</span><span id="instance">–</span></div>
+  </div>
+
+  <div class="card">
+    <p class="sub" style="margin-bottom:8px">Click a column to sort (runs on your device).</p>
+    <table id="t">
+      <thead><tr><th data-k="name">Hero</th><th data-k="wr">Win %</th><th data-k="pr">Pick %</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</main>
+
+<script type="module">
+  const CLIENT_ID = "1575641644974342237";
+  const $ = (id) => document.getElementById(id);
+
+  // Sorting demo with placeholder numbers.
+  const rows = [
+    { name: "Alpha", wr: 52.1, pr: 8.4 }, { name: "Bravo", wr: 49.3, pr: 12.0 },
+    { name: "Charlie", wr: 50.8, pr: 5.2 }, { name: "Delta", wr: 47.6, pr: 9.9 },
+  ];
+  let sortKey = "wr", asc = false;
+  function render() {
+    const s = [...rows].sort((a, b) => (a[sortKey] > b[sortKey] ? 1 : -1) * (asc ? 1 : -1));
+    document.querySelector("#t tbody").innerHTML =
+      s.map((r) => `<tr><td>${r.name}</td><td>${r.wr.toFixed(1)}</td><td>${r.pr.toFixed(1)}</td></tr>`).join("");
+    document.querySelectorAll("th").forEach((th) => {
+      if (th.dataset.k === sortKey) th.setAttribute("aria-sort", asc ? "ascending" : "descending");
+      else th.removeAttribute("aria-sort");
+    });
+  }
+  document.querySelectorAll("th").forEach((th) => th.addEventListener("click", () => {
+    if (sortKey === th.dataset.k) asc = !asc; else { sortKey = th.dataset.k; asc = th.dataset.k === "name"; }
+    render();
+  }));
+  render();
+
+  // Discord handshake (only meaningful inside the Activity frame).
+  const params = new URLSearchParams(location.search);
+  const inside = params.has("frame_id");
+  $("inside").textContent = inside ? "yes" : "no (opened in a browser)";
+  if (inside) {
+    try {
+      const { DiscordSDK } = await import("./sdk.mjs");
+      const sdk = new DiscordSDK(CLIENT_ID);
+      await sdk.ready();
+      $("ready").textContent = "ok"; $("ready").className = "ok";
+      $("platform").textContent = sdk.platform ?? "–";
+      $("instance").textContent = sdk.instanceId ?? "–";
+    } catch (e) {
+      $("ready").textContent = "failed: " + (e && e.message ? e.message : e); $("ready").className = "bad";
+    }
+  } else {
+    $("ready").textContent = "not applicable";
+  }
+</script>
+</body>
+</html>

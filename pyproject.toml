@@ -1,0 +1,25 @@
+[project]
+name = "deadtrack"
+version = "0.0.1"
+description = "Deadlock patch and meta tracker for one Discord channel"
+requires-python = ">=3.13"
+dependencies = [
+    "discord.py==2.7.1",
+    "aiohttp==3.14.5",
+    "Pillow==13.0.0",
+    "watchdog==7.1.1",
+    "PyYAML==6.0.4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0"]
+
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

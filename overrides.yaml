@@ -1,0 +1,22 @@
+# Manual corrections. Read by both the live bot and the autonomous run.
+# Edit, save, and the next refresh applies them. Nothing here is required.
+
+# Extra names the notes use for heroes or items: alias -> name in the game data.
+aliases:
+  heroes: {}
+  #   Danny: Deadman Danny        (already built in)
+  items: {}
+
+# Correct a line's label. "line" is the start of the line text, so it keeps
+# working if Valve edits the end of the line. Labels: buff, nerf, changed,
+# fix, new, removed, ui.
+labels: []
+#  - patch: 2026-11-26
+#    line: "Kelvin: Ice Path - Heroes that break a path piece now also break"
+#    label: nerf
+#    note: "Enemies break more of the path"
+
+# Force a post to count as a full patch (moves the baseline) or a hotfix
+# (folded into the current patch).
+kinds: {}
+#  2026-11-28: patch
