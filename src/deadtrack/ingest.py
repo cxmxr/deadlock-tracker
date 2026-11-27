@@ -6,6 +6,7 @@ and the autonomous GitHub Actions run.
 from __future__ import annotations
 
 import logging
+import os
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 
@@ -42,11 +43,12 @@ class RefreshReport:
     stale_cache: list[str] = field(default_factory=list)
     network_requests: int = 0
     latest_build: int | None = None  # newest client version deadlock-api knows
+    new_builds: list[int] = field(default_factory=list)  # from GameTracking-Deadlock
 
     @property
     def found_new(self) -> bool:
         u = self.update
-        return bool(u.new_patches or u.new_hotfixes or u.revised or u.rolled_over)
+        return bool(u.new_patches or u.new_hotfixes or u.revised or u.rolled_over or self.new_builds)
 
 
 async def _offline_fetch(url: str, params: dict[str, str]) -> RawResponse:
@@ -117,6 +119,13 @@ async def refresh(s: Settings, *, now: datetime | None = None, offline: bool = F
         store.save_fingerprints(fps)
         store.save_registry(reg)
 
+        # 2b. Every build since the baseline patch, with or without notes (GameTracking-Deadlock).
+        try:
+            await _track_builds(s, store, reg, api, rep)
+        except Exception as e:  # noqa: BLE001 - builds are extra; never block the rest
+            log.warning("build tracking failed: %s", e)
+            rep.source_errors.append(f"builds: {e}")
+
         # 3. Change reports: labelled lines, verdicts, and the game-data check.
         majors = [p for p in reg.tracked() if p.kind == "patch"]
         latest_build = order[-1] if order else None
@@ -164,6 +173,28 @@ async def refresh(s: Settings, *, now: datetime | None = None, offline: bool = F
             log.warning("meta snapshot failed: %s", e)
             rep.source_errors.append(f"meta: {e}")
         return _finish(rep, http)
+
+
+async def _track_builds(s: Settings, store: Store, reg: Registry, api, rep: RefreshReport) -> None:
+    from .config import read_env
+    from .sources.gametracking import BuildUpdate, GameTracking, block_names, build_updates
+
+    floor = reg.baseline.game_version if reg.baseline and reg.baseline.game_version else None
+    if floor is None:
+        return
+    known = {b["client_version"]: b for b in store.load_builds() if b["client_version"] > floor}
+    names_v = max((p.game_version for p in reg.tracked() if p.game_version), default=None)
+    names = block_names(await api.heroes(names_v), await api.items(names_v)) if names_v else {}
+    gt = GameTracking(s.cache_dir, s.user_agent, os.environ.get("GITHUB_TOKEN") or read_env().get("GITHUB_TOKEN"))
+    try:
+        new = await build_updates(gt, {int(k): BuildUpdate.from_dict(v) for k, v in known.items()}, floor, names,
+                                  s.data_dir / "cache" / "gametracking", ttl=s.builds_ttl_s)
+    finally:
+        await gt.close()
+    for b in new:
+        known[b.client_version] = b.to_dict()
+    rep.new_builds = [b.client_version for b in new]
+    store.save_builds(list(known.values()))
 
 
 def _finish(rep: RefreshReport, http: Http) -> RefreshReport:

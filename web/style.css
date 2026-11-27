@@ -94,6 +94,31 @@ main { max-width: 1180px; margin: 0 auto; padding: 16px; outline: none; }
 .chip-li:hover .grow { color: var(--accent); }
 h3.sub { margin: 0 0 6px; font-size: 13px; }
 
+/* latest game update pill + popover */
+.brand > div { position: relative; min-width: 0; }
+.update-pill {
+  margin-top: 6px; display: inline-flex; gap: 6px; align-items: center; max-width: 100%;
+  border: 1px solid var(--line); background: var(--panel); border-radius: 999px; padding: 3px 10px;
+  font-size: 12px; color: var(--muted); cursor: pointer; text-align: left;
+}
+.update-pill .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); flex: none; }
+.update-pill .txt { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.update-pill:hover, .update-pill[aria-expanded="true"] { color: var(--fg); border-color: var(--accent); }
+.update-pop {
+  position: absolute; z-index: 15; top: calc(100% + 6px); left: 0; width: min(520px, calc(100vw - 32px));
+  max-height: 60vh; overflow-y: auto; background: var(--bg); border: 1px solid var(--line);
+  border-radius: var(--radius); box-shadow: var(--shadow); padding: 12px 14px;
+}
+.update-pop h3 { margin: 0 0 8px; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: .6px; }
+.build { border-top: 1px solid var(--line); padding: 8px 0; }
+.build:first-of-type { border-top: 0; }
+.build .head { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.build .head b { font-size: 14px; }
+.build .when { color: var(--faint); font-size: 12px; }
+.build .what { font-size: 13px; margin: 3px 0 0; }
+.build ul { margin: 4px 0 0; padding-left: 18px; font-size: 13px; color: var(--muted); }
+.build .tag { margin-left: 0; }
+
 /* tier board */
 .board { display: grid; gap: 8px; }
 .board-row { display: grid; grid-template-columns: 38px 1fr; gap: 10px; align-items: start; }

@@ -222,12 +222,22 @@ def changes_summary(meta: dict, changes: dict | None) -> dict[str, Any]:
     g = (changes.get("game") or {})
     if g.get("global_changes"):
         lines.append("**All heroes:** " + "; ".join(x["label"] for x in g["global_changes"]))
+    since = [b for b in (meta.get("builds") or []) if b.get("after_current_patch")]
+    if since:
+        lines.append(f"\n**Game updates since this patch ({len(since)}, no notes):**")
+        for b in since[:6]:
+            lines.append(f"• Build {b['client_version']} (<t:{_ts(b['committed_at'])}:R>): {b['summary'][:220]}")
     lab = changes["summary"].get("labels", {})
     lines.append(f"\nLines: ▲{lab.get('buff', 0)} ▼{lab.get('nerf', 0)} ◆{lab.get('changed', 0)} "
                  f"🔧{lab.get('fix', 0)} ·{lab.get('ui', 0)} · notes confirmed by game files: "
                  f"{changes['summary'].get('confirmed_lines')}")
     return {"title": f"What changed · {changes['title']}", "description": _clip("\n".join(lines)), "color": COLOR,
             "footer": {"text": "Pick a hero or item below to see its lines"}}
+
+
+def _ts(iso: str) -> int:
+    from datetime import datetime
+    return int(datetime.fromisoformat(iso.replace("Z", "+00:00")).timestamp())
 
 
 def subject_lines(changes: dict | None, name: str) -> dict[str, Any]:

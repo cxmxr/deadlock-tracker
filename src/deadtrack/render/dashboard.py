@@ -57,6 +57,23 @@ def status_value(mode: str, until: int | None = None) -> str:
     return "⚫ Offline · showing the last update"
 
 
+def latest_update_value(meta: dict[str, Any]) -> str | None:
+    """'Build 6875 · <t:…:R> · no patch notes' + what changed, for the newest build."""
+    builds = meta.get("builds") or []
+    if not builds:
+        return None
+    b = builds[0]
+    ts = int(datetime.fromisoformat(b["committed_at"].replace("Z", "+00:00")).timestamp())
+    notes = "patch notes" if b.get("is_patch_build") else "no patch notes"
+    lines = [f"Build **{b['client_version']}** · <t:{ts}:R> · {notes}"]
+    if not b.get("is_patch_build"):
+        lines.append(b["summary"][:300])
+    since = [x for x in builds if x.get("after_current_patch")]
+    if len(since) > 1:
+        lines.append(f"*{len(since)} builds since this patch · details under What changed*")
+    return "\n".join(lines)[:1024]
+
+
 def build_embed(meta: dict[str, Any], changes: dict[str, Any] | None, mode: str, until: int | None,
                 bracket: str = "ranked") -> dict[str, Any]:
     cur, base = meta["patches"]["current"], meta["patches"].get("baseline")
@@ -87,6 +104,8 @@ def build_embed(meta: dict[str, Any], changes: dict[str, Any] | None, mode: str,
             {"name": "Rising", "value": rising, "inline": True},
             {"name": "Falling", "value": falling, "inline": True},
             {"name": "Most banned", "value": banned, "inline": True},
+            *([{"name": "Latest game update", "value": latest_update_value(meta), "inline": False}]
+              if latest_update_value(meta) else []),
             {"name": STATUS_FIELD, "value": status_value(mode, until), "inline": False},
         ],
         "image": {"url": f"attachment://{IMAGE_NAME}"},

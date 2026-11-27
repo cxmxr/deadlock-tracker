@@ -108,6 +108,43 @@ function sortBy(rows, sort, getters) {
   });
 }
 
+// ------------------------------------------------------------- builds ----
+const fmtDate = (iso) => new Date(iso).toLocaleString(undefined, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+const buildsSince = () => (data.meta.builds ?? []).filter((b) => b.after_current_patch);
+
+function buildHtml(b, open = false) {
+  const notes = b.is_patch_build ? '<span class="tag">patch notes</span>' : '<span class="tag">no notes</span>';
+  const cats = Object.entries(b.categories ?? {}).map(([c, n]) => `${esc(c)} (${n})`).join(", ");
+  const ents = (b.entities ?? []).slice(0, open ? 60 : 8).map((e) =>
+    `<li><b>${esc(e.hero ? `${e.hero}: ${e.name}` : e.name)}</b>: ${e.edits.map(esc).join("; ")}${e.more ? ` <i>+${e.more} more</i>` : ""}</li>`).join("");
+  return `<div class="build"><div class="head"><b>Build ${b.client_version}</b>${notes}
+    <span class="when" title="${esc(b.committed_at)}">${esc(fmtDate(b.committed_at))} · ${esc(relTime(b.committed_at))}</span>
+    ${b.url ? `<a class="when" href="${esc(b.url)}" target="_blank" rel="noopener">files ↗</a>` : ""}</div>
+    <p class="what">${esc(b.summary)}</p>${ents ? `<ul>${ents}</ul>` : ""}
+    ${cats ? `<p class="when">Files changed: ${cats}</p>` : ""}</div>`;
+}
+
+function renderUpdatePill() {
+  const pill = $("#update-pill"), pop = $("#update-pop");
+  const builds = data.meta.builds ?? [];
+  if (!builds.length) { pill.hidden = true; return; }
+  const b = builds[0];
+  const since = buildsSince();
+  pill.hidden = false;
+  pill.title = `Build ${b.client_version} (${fmtDate(b.committed_at)}): ${b.summary}`;
+  pill.innerHTML = `<span class="dot" aria-hidden="true"></span><span class="txt">Latest update: build ${b.client_version} · ${esc(relTime(b.committed_at))}${b.is_patch_build ? "" : " · no notes"} — ${esc(b.summary)}</span><span aria-hidden="true">ⓘ</span>`;
+  const list = (since.length ? since : builds.slice(0, 1)).slice(0, 10);
+  pop.innerHTML = `<h3>${since.length ? `Game updates since ${esc(patchOf("current").title)}` : "Latest game update"}</h3>
+    ${list.map((x) => buildHtml(x)).join("")}
+    <p class="legend">From the game's own files (SteamTracking/GameTracking-Deadlock), so updates without patch notes show up too. Win rates move only after enough games on the new build.</p>`;
+  pill.onclick = (ev) => {
+    ev.stopPropagation();
+    const open = pop.hidden;
+    pop.hidden = !open;
+    pill.setAttribute("aria-expanded", String(open));
+  };
+}
+
 // ------------------------------------------------------------- header ----
 function renderHeader() {
   const cur = patchOf("current"), base = patchOf("baseline");
@@ -125,6 +162,7 @@ function renderHeader() {
   seg($("#window-seg"), [["current", `This patch`], ["baseline", "Previous patch"]], "window");
   document.querySelectorAll(".tabs button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.tab === state.tab)));
   $("#data-age").textContent = `Stats updated ${relTime(data.meta.generated_at)}`;
+  renderUpdatePill();
 }
 
 // ----------------------------------------------------------- overview ----
@@ -279,6 +317,10 @@ function renderChanges() {
     <input class="search" id="change-q" type="search" placeholder="Search lines" value="${esc(state.changeQuery)}" aria-label="Search patch lines">
     <div class="chips-filter" role="group" aria-label="Line types">${Object.keys(LABEL).map(fc).join("")}</div>
   </div>`;
+  const since = state.changesWindow === "current" ? buildsSince() : [];
+  if (since.length) {
+    html += `<div class="group"><h3>Game updates since this patch</h3><div class="card">${since.map((b) => buildHtml(b, true)).join("")}</div></div>`;
+  }
   const g = rep.game ?? {};
   if (g.unlisted?.length) {
     html += `<div class="group"><h3>Changed in the game files, not in the notes</h3>${g.unlisted.map((u) => `<details class="subject" open><summary><span class="grow">${esc(u.hero ? `${u.hero}: ${u.name}` : u.name)}</span><span class="lab ${cls(u.verdict)}">${VERDICT[u.verdict] ?? ""} ${esc(u.verdict)}</span></summary><ul class="lines">${u.changes.map((c) =>
@@ -316,22 +358,40 @@ function renderChanges() {
 function trendSvg(trend) {
   const pts = trend.filter((t) => t.win_rate != null && t.games >= 200);
   if (pts.length < 2) return `<p class="empty">Not enough daily data yet.</p>`;
-  const W = 320, H = 110, P = 8;
+  // Real time axis (gaps show as gaps), with dated ticks underneath.
+  const W = 340, H = 140, L = 34, R = 10, T = 10, B = 26;
+  const day = (t) => Date.parse(`${t.day}T12:00:00Z`);
+  const t0 = day(pts[0]), t1 = day(pts[pts.length - 1]);
   const ys = pts.map((t) => t.win_rate);
-  const lo = Math.min(0.48, ...ys), hi = Math.max(0.52, ...ys);
-  const x = (i) => P + (i * (W - 2 * P)) / (pts.length - 1);
-  const y = (v) => H - P - ((v - lo) * (H - 2 * P)) / (hi - lo);
-  const path = pts.map((t, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(t.win_rate).toFixed(1)}`).join("");
+  const lo = Math.min(0.48, ...ys) - 0.005, hi = Math.max(0.52, ...ys) + 0.005;
+  const x = (t) => L + ((day(t) - t0) * (W - L - R)) / Math.max(1, t1 - t0);
+  const y = (v) => H - B - ((v - lo) * (H - T - B)) / (hi - lo);
+  const path = pts.map((t, i) => `${i ? "L" : "M"}${x(t).toFixed(1)},${y(t.win_rate).toFixed(1)}`).join("");
+  const label = (t) => new Date(day(t)).toLocaleDateString(undefined, { month: "short", day: "numeric", timeZone: "UTC" });
+  // About five evenly spaced date ticks, always including the first and last day.
+  const n = Math.min(5, pts.length);
+  const tickIdx = [...new Set(Array.from({ length: n }, (_, k) => Math.round((k * (pts.length - 1)) / (n - 1))))];
+  const ticks = tickIdx.map((i, k) => {
+    const tx = x(pts[i]);
+    const anchor = k === 0 ? "start" : k === tickIdx.length - 1 ? "end" : "middle";
+    return `<line x1="${tx.toFixed(1)}" x2="${tx.toFixed(1)}" y1="${H - B}" y2="${H - B + 4}" stroke="var(--faint)"/>
+      <text x="${tx.toFixed(1)}" y="${H - B + 15}" fill="var(--muted)" font-size="9.5" text-anchor="${anchor}">${esc(label(pts[i]))}</text>`;
+  }).join("");
+  const yTicks = [lo + 0.005, 0.5, hi - 0.005].map((v) => `<text x="${L - 4}" y="${(y(v) + 3).toFixed(1)}" fill="var(--faint)" font-size="9" text-anchor="end">${(100 * v).toFixed(0)}%</text>`).join("");
   const cut = pts.findIndex((t) => t.patch === "current");
-  const cx = cut > 0 ? (x(cut - 1) + x(cut)) / 2 : 0;
-  const right = cx > W * 0.7; // keep the label inside the chart
-  const cutLine = cut > 0 ? `<line x1="${cx.toFixed(1)}" x2="${cx.toFixed(1)}" y1="${P}" y2="${H - P}" stroke="var(--accent)" stroke-dasharray="3 3"/><text x="${(cx + (right ? -4 : 4)).toFixed(1)}" y="${P + 10}" fill="var(--accent)" font-size="10" text-anchor="${right ? "end" : "start"}">patch</text>` : "";
-  const dots = pts.map((t, i) => `<circle cx="${x(i).toFixed(1)}" cy="${y(t.win_rate).toFixed(1)}" r="2.4" fill="var(--fg)"><title>${t.day}: ${pct(t.win_rate)} (${fmt(t.games)} games)</title></circle>`).join("");
-  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Daily win rate">
-    <line x1="${P}" x2="${W - P}" y1="${y(0.5).toFixed(1)}" y2="${y(0.5).toFixed(1)}" stroke="var(--line)"/>
-    <text x="${P + 2}" y="${(y(0.5) - 3).toFixed(1)}" fill="var(--faint)" font-size="9">50%</text>
-    ${cutLine}<path d="${path}" fill="none" stroke="var(--accent)" stroke-width="1.8"/>${dots}</svg>
-    <p class="legend">Daily win rate, all ranked, ${pts[0].day} to ${pts[pts.length - 1].day} (${pct(lo)}–${pct(hi)}).</p>`;
+  let cutLine = "";
+  if (cut > 0) {
+    const cx = (x(pts[cut - 1]) + x(pts[cut])) / 2;
+    const right = cx > W * 0.7;
+    cutLine = `<line x1="${cx.toFixed(1)}" x2="${cx.toFixed(1)}" y1="${T}" y2="${H - B}" stroke="var(--accent)" stroke-dasharray="3 3"/>
+      <text x="${(cx + (right ? -4 : 4)).toFixed(1)}" y="${T + 9}" fill="var(--accent)" font-size="10" text-anchor="${right ? "end" : "start"}">patch</text>`;
+  }
+  const dots = pts.map((t) => `<circle cx="${x(t).toFixed(1)}" cy="${y(t.win_rate).toFixed(1)}" r="2.4" fill="var(--fg)"><title>${esc(label(t))}: ${pct(t.win_rate)} (${fmt(t.games)} games)</title></circle>`).join("");
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Daily win rate from ${esc(label(pts[0]))} to ${esc(label(pts[pts.length - 1]))}">
+    <line x1="${L}" x2="${W - R}" y1="${H - B}" y2="${H - B}" stroke="var(--line)"/>
+    <line x1="${L}" x2="${W - R}" y1="${y(0.5).toFixed(1)}" y2="${y(0.5).toFixed(1)}" stroke="var(--line)" stroke-dasharray="2 3"/>
+    ${yTicks}${ticks}${cutLine}<path d="${path}" fill="none" stroke="var(--accent)" stroke-width="1.8"/>${dots}</svg>
+    <p class="legend">Daily win rate, all ranked (days with 200+ games). Dashed line: 50%.</p>`;
 }
 
 function patchLines(name, role) {
@@ -387,6 +447,12 @@ function renderDetail() {
     html += `</div>`;
   }
   if (isHero && x.trend?.length) html += `<div class="d-sec trend"><h3>Trend</h3>${trendSvg(x.trend)}</div>`;
+  const touched = buildsSince().flatMap((b) => (b.entities ?? [])
+    .filter((e) => e.hero === x.name || e.name === x.name).map((e) => ({ b, e })));
+  if (touched.length) {
+    html += `<div class="d-sec"><h3>Changed by later game updates (no notes)</h3><ul class="lines card">${touched.map(({ b, e }) =>
+      `<li><span class="mark lab changed">◆</span><span>Build ${b.client_version}: <b>${esc(e.name)}</b> ${e.edits.map(esc).join("; ")}</span></li>`).join("")}</ul></div>`;
+  }
   html += patchLines(x.name, "current") + patchLines(x.name, "baseline");
   body.innerHTML = html;
   const drawer = $("#drawer");
@@ -465,7 +531,18 @@ function wire() {
   });
   $("#drawer-close").onclick = () => closeDrawer();
   $("#backdrop").onclick = () => closeDrawer();
-  document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && !$("#drawer").hidden) closeDrawer(); });
+  document.addEventListener("keydown", (ev) => {
+    if (ev.key !== "Escape") return;
+    if (!$("#update-pop").hidden) { $("#update-pop").hidden = true; $("#update-pill").setAttribute("aria-expanded", "false"); }
+    else if (!$("#drawer").hidden) closeDrawer();
+  });
+  document.addEventListener("click", (ev) => {
+    const pop = $("#update-pop");
+    if (!pop.hidden && !pop.contains(ev.target) && ev.target !== $("#update-pill")) {
+      pop.hidden = true;
+      $("#update-pill").setAttribute("aria-expanded", "false");
+    }
+  });
   window.addEventListener("hashchange", () => { readHash(); render(); });
 }
 

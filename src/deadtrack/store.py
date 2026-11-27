@@ -81,6 +81,13 @@ class Store:
         ptr = _read(self.root / "gamedata" / "latest_catalog.json")
         return _read(self.root / "gamedata" / str(ptr["client_version"]) / "catalog.json") if ptr else None
 
+    # game builds (from GameTracking-Deadlock)
+    def load_builds(self) -> list[dict]:
+        return _read(self.root / "builds.json", [])
+
+    def save_builds(self, builds: list[dict]) -> None:
+        _write(self.root / "builds.json", sorted(builds, key=lambda b: b["client_version"]))
+
     # meta snapshot (what the bot and web page show)
     def save_meta(self, meta: dict) -> None:
         _write(self.root / "meta.json", meta)

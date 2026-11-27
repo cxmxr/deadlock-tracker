@@ -131,7 +131,28 @@ def build_meta(s: Settings, reg: Registry, store: Store, cfg: TierConfig,
             meta["items"][str(iid)] = entry
 
     meta["lists"] = _lists(meta, s, cfg)
+    meta["builds"] = _builds(store, reg)
     return meta
+
+
+def _builds(store: Store, reg: Registry) -> list[dict]:
+    """Game builds after the baseline patch, newest first, for the "latest update" note."""
+    from ..sources.gametracking import BuildUpdate, describe_edit, display_name
+
+    cur_v = reg.current.game_version if reg.current else None
+    out = []
+    for raw in sorted(store.load_builds(), key=lambda b: -b["client_version"]):
+        b = BuildUpdate.from_dict(raw)
+        out.append({
+            "client_version": b.client_version, "committed_at": b.committed_at, "url": b.url,
+            "summary": b.summary, "categories": b.categories, "other_files": b.other_files,
+            "after_current_patch": cur_v is not None and b.client_version > cur_v,
+            "is_patch_build": any(p.game_version == b.client_version for p in reg.patches.values()),
+            "entities": [{"name": display_name(e), "hero": e.hero, "kind": e.kind,
+                          "edits": [describe_edit(x) for x in e.edits[:12]], "more": max(0, len(e.edits) - 12)}
+                         for e in b.entities[:60]],
+        })
+    return out
 
 
 def log5(p_a: float, p_b: float) -> float:

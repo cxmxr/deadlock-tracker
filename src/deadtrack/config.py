@@ -42,6 +42,7 @@ class Settings:
     feed_ttl_s: int = 10 * 60
     versions_ttl_s: int = 30 * 60
     open_stats_ttl_s: int = 3 * 3600
+    builds_ttl_s: int = 5 * 60
     # Below this many games for the least-played hero, a window is "provisional".
     provisional_min_hero_matches: int = 2000
 

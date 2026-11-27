@@ -84,6 +84,16 @@ def read_state(info: InstallInfo) -> BuildState:
     return BuildState(kv.get("buildid"), int(flags) if flags and flags.isdigit() else None, cv)
 
 
+def _newer(build: str, last: str | None) -> bool:
+    """Steam build ids grow; a stale manifest write must not count as an update."""
+    if last is None:
+        return True
+    try:
+        return int(build) > int(last)
+    except ValueError:
+        return build != last
+
+
 class SteamWatcher:
     """Calls ``on_update(state)`` once per newly installed build.
 
@@ -105,7 +115,7 @@ class SteamWatcher:
         """Compare the files with the last build seen; fire if a new build is fully installed."""
         st = read_state(self.info)
         with self._lock:
-            if st.installed and st.buildid and st.buildid != self.last_build:
+            if st.installed and st.buildid and _newer(st.buildid, self.last_build):
                 self.last_build = st.buildid
                 fire = True
             else:

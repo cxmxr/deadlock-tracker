@@ -58,6 +58,7 @@ jobs:
         env:
           DEADTRACK_WEBHOOK_URL: ${{ secrets.DEADTRACK_WEBHOOK_URL }}
           DEADTRACK_MESSAGE_ID: ${{ vars.DEADTRACK_MESSAGE_ID }}
+          GITHUB_TOKEN: ${{ github.token }}  # read-only use: GameTracking-Deadlock commits, higher rate limit
         run: python -m deadtrack auto
 
       - name: Save data to the data branch
