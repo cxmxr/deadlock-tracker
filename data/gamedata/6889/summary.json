@@ -1,0 +1,14 @@
+{
+ "client_version": 6889,
+ "fingerprint": "69cb5351909c8c23",
+ "heroes_active": 44,
+ "shop_items": 173,
+ "shop_items_by_tier": {
+  "1": 23,
+  "2": 43,
+  "3": 46,
+  "4": 44,
+  "5": 17
+ },
+ "abilities": 437
+}
