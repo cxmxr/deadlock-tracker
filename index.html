@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deadlock Meta Tracker</title>
+<meta name="description" content="Deadlock patch changes, hero and item tier lists, win rates since the last patch.">
+<link rel="stylesheet" href="style.css?v=b40639411d">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="logo" aria-hidden="true">◈</span>
+    <div>
+      <h1>Deadlock Meta Tracker</h1>
+      <p class="sub" id="patch-line">Loading…</p>
+      <button class="update-pill" id="update-pill" hidden aria-expanded="false" aria-controls="update-pop"></button>
+      <div class="update-pop" id="update-pop" role="dialog" aria-label="Recent game updates" hidden></div>
+    </div>
+  </div>
+  <div class="controls" role="group" aria-label="View options">
+    <div class="seg" id="bracket-seg" role="radiogroup" aria-label="Rank bracket"></div>
+    <div class="seg" id="window-seg" role="radiogroup" aria-label="Patch"></div>
+  </div>
+</header>
+
+<nav class="tabs" role="tablist" aria-label="Sections">
+  <button role="tab" data-tab="overview">Overview</button>
+  <button role="tab" data-tab="heroes">Heroes</button>
+  <button role="tab" data-tab="items">Items</button>
+  <button role="tab" data-tab="changes">Patch changes</button>
+</nav>
+
+<main id="main" tabindex="-1">
+  <p class="loading">Loading data…</p>
+</main>
+
+<div class="drawer-backdrop" id="backdrop" hidden></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+  <button class="close" id="drawer-close" aria-label="Close">✕</button>
+  <div id="drawer-body"></div>
+</aside>
+
+<footer class="foot">
+  <span id="data-age"></span>
+  <span>Data: Valve's Steam announcements and <span class="nowrap">deadlock-api.com</span>. Not affiliated with Valve.</span>
+</footer>
+
+<script type="module" src="app.js?v=cad53d7a7c"></script>
+</body>
+</html>
