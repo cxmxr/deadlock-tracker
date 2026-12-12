@@ -1,0 +1,462 @@
+{
+ "patch_id": "2026-11-27",
+ "title": "Minor Update - 11-27-2026",
+ "role": "baseline",
+ "hotfixes": [],
+ "from_version": 6880,
+ "to_version": 6883,
+ "catalog_version": 6883,
+ "generated_at": "2026-12-12T14:51:59.377292+00:00",
+ "overrides_applied": 0,
+ "summary": {
+  "lines": 10,
+  "labels": {
+   "changed": 1,
+   "buff": 8,
+   "nerf": 1
+  },
+  "labels_by_subject": {
+   "hero": {
+    "changed": 1,
+    "buff": 8,
+    "nerf": 1
+   },
+   "item": {},
+   "general": {}
+  },
+  "heroes": {
+   "buffed": 1,
+   "mixed": 1
+  },
+  "items": {},
+  "street_brawl_lines": 0,
+  "unlisted_entities": 0,
+  "confirmed_lines": "8/8",
+  "unresolved_subjects": []
+ },
+ "verdicts": {
+  "Apollo": {
+   "subject_kind": "hero",
+   "subject": "Apollo",
+   "verdict": "buffed",
+   "counts": {
+    "changed": 1,
+    "buff": 2
+   },
+   "reworked_abilities": [],
+   "silent": {}
+  },
+  "Baba": {
+   "subject_kind": "hero",
+   "subject": "Baba",
+   "verdict": "mixed",
+   "counts": {
+    "nerf": 1,
+    "buff": 6
+   },
+   "reworked_abilities": [],
+   "silent": {}
+  }
+ },
+ "street_brawl_verdicts": {},
+ "changes": [
+  {
+   "patch_id": "2026-11-27",
+   "index": 0,
+   "section": "",
+   "text": "Apollo: Riposte - Now procs on melee hits",
+   "subject_kind": "hero",
+   "subject": "Apollo",
+   "ability": "Riposte",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "changed",
+   "confidence": "low",
+   "reason": "no rule matched",
+   "direction": null,
+   "polarity": null,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-27",
+   "index": 1,
+   "section": "",
+   "text": "Apollo: Riposte - Cooldown reduced from 22s to 20s",
+   "subject_kind": "hero",
+   "subject": "Apollo",
+   "ability": "Riposte",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "high",
+   "reason": "[22.0] -> [20.0]; 'cooldown' lower is better",
+   "direction": -1,
+   "polarity": -1,
+   "old": [
+    22.0
+   ],
+   "new": [
+    20.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-27",
+   "index": 2,
+   "section": "",
+   "text": "Apollo: Riposte - T2 debuff duration increased from +1s to +1.25s",
+   "subject_kind": "hero",
+   "subject": "Apollo",
+   "ability": "Riposte",
+   "tier": 2,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "high",
+   "reason": "[1.0] -> [1.25]; 'duration' higher is better",
+   "direction": 1,
+   "polarity": 1,
+   "old": [
+    1.0
+   ],
+   "new": [
+    1.25
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-27",
+   "index": 3,
+   "section": "",
+   "text": "Baba: Base bullet resistance increased from -7% to -4%",
+   "subject_kind": "hero",
+   "subject": "Baba",
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "negative modifier [-7.0] -> [-4.0]: size compared",
+   "direction": -1,
+   "polarity": 1,
+   "old": [
+    -7.0
+   ],
+   "new": [
+    -4.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-27",
+   "index": 4,
+   "section": "",
+   "text": "Baba: Threadsap - Cooldown reduced from 28s to 26s",
+   "subject_kind": "hero",
+   "subject": "Baba",
+   "ability": "Threadsap",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "high",
+   "reason": "[28.0] -> [26.0]; 'cooldown' lower is better",
+   "direction": -1,
+   "polarity": -1,
+   "old": [
+    28.0
+   ],
+   "new": [
+    26.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-27",
+   "index": 5,
+   "section": "",
+   "text": "Baba: Threadsap - Spirit Damage Per Bullet increased from 12 + 0.26 to 18 + 0.3",
+   "subject_kind": "hero",
+   "subject": "Baba",
+   "ability": "Threadsap",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "high",
+   "reason": "[12.0, 0.26] -> [18.0, 0.3]; 'damage' higher is better",
+   "direction": 1,
+   "polarity": 1,
+   "old": [
+    12.0,
+    0.26
+   ],
+   "new": [
+    18.0,
+    0.3
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-27",
+   "index": 6,
+   "section": "",
+   "text": "Baba: Granny Long Legs - Cooldown reduced from 32s to 30s",
+   "subject_kind": "hero",
+   "subject": "Baba",
+   "ability": "Granny Long Legs",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "high",
+   "reason": "[32.0] -> [30.0]; 'cooldown' lower is better",
+   "direction": -1,
+   "polarity": -1,
+   "old": [
+    32.0
+   ],
+   "new": [
+    30.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-27",
+   "index": 7,
+   "section": "",
+   "text": "Baba: Granny Long Legs - Heavy Melee now takes 0.1s less time to play out",
+   "subject_kind": "hero",
+   "subject": "Baba",
+   "ability": "Granny Long Legs",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "medium",
+   "reason": "'less time to'",
+   "direction": -1,
+   "polarity": -1,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-27",
+   "index": 8,
+   "section": "",
+   "text": "Baba: Granny Long Legs - Heavy Melee spirit damage scaling increased from 0.6 to 0.9",
+   "subject_kind": "hero",
+   "subject": "Baba",
+   "ability": "Granny Long Legs",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "high",
+   "reason": "[0.6] -> [0.9]; 'damage' higher is better",
+   "direction": 1,
+   "polarity": 1,
+   "old": [
+    0.6
+   ],
+   "new": [
+    0.9
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-27",
+   "index": 9,
+   "section": "",
+   "text": "Baba: Feed The Birds - T1 increased from +4m Cast Range to +5m",
+   "subject_kind": "hero",
+   "subject": "Baba",
+   "ability": "Feed The Birds",
+   "tier": 1,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "high",
+   "reason": "[4.0] -> [5.0]; 'range' higher is better",
+   "direction": 1,
+   "polarity": 1,
+   "old": [
+    4.0
+   ],
+   "new": [
+    5.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  }
+ ],
+ "game_diff": {
+  "from_version": 6880,
+  "to_version": 6883,
+  "entities": [
+   {
+    "kind": "ability",
+    "name": "Granny Long Legs",
+    "hero": "Baba",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldown.value",
+      "label": "Cooldown",
+      "old": "32",
+      "new": "30",
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "prop.HeavyMeleeSpiritDamage.scale",
+      "label": "Heavy Melee Damage spirit scaling",
+      "old": 0.6,
+      "new": 0.9,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Threadsap",
+    "hero": "Baba",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldown.value",
+      "label": "Cooldown",
+      "old": 28.0,
+      "new": 26.0,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "prop.MagicDamagePerBullet.scale",
+      "label": "Spirit Damage Per Bullet spirit scaling",
+      "old": 0.26,
+      "new": 0.3,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "prop.MagicDamagePerBullet.value",
+      "label": "Spirit Damage Per Bullet",
+      "old": "12",
+      "new": "18",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Feed The Birds",
+    "hero": "Baba",
+    "changes": [
+     {
+      "key": "T1.AbilityCastRange",
+      "label": "T1 Cast Range",
+      "old": "4m",
+      "new": "5m",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Riposte",
+    "hero": "Apollo",
+    "changes": [
+     {
+      "key": "T2.SlowDuration",
+      "label": "T2 Slow Duration",
+      "old": "1",
+      "new": "1.25",
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "prop.AbilityCooldown.value",
+      "label": "Cooldown",
+      "old": "22",
+      "new": "20",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "hero",
+    "name": "Baba",
+    "hero": null,
+    "changes": [
+     {
+      "key": "start.bullet_armor_damage_reduction",
+      "label": "bullet armor damage reduction",
+      "old": -7.0,
+      "new": -4.0,
+      "mode": "normal",
+      "label_guess": "nerf"
+     }
+    ]
+   }
+  ],
+  "global_changes": [],
+  "added": [],
+  "removed": []
+ },
+ "reconciliation": {
+  "numeric_lines": 8,
+  "confirmed_lines": 8,
+  "unconfirmed": [],
+  "unlisted": [],
+  "unmatched_values": [],
+  "confirmed_share": 1.0
+ }
+}

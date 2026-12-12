@@ -1,0 +1,100 @@
+{
+ "id": "2026-11-27",
+ "title": "Minor Update - 11-27-2026",
+ "posted_at": "2026-11-28T02:33:46+00:00",
+ "kind": "patch",
+ "lines": [
+  {
+   "index": 0,
+   "section": "",
+   "depth": 1,
+   "text": "Apollo: Riposte - Now procs on melee hits",
+   "parent": null
+  },
+  {
+   "index": 1,
+   "section": "",
+   "depth": 1,
+   "text": "Apollo: Riposte - Cooldown reduced from 22s to 20s",
+   "parent": null
+  },
+  {
+   "index": 2,
+   "section": "",
+   "depth": 1,
+   "text": "Apollo: Riposte - T2 debuff duration increased from +1s to +1.25s",
+   "parent": null
+  },
+  {
+   "index": 3,
+   "section": "",
+   "depth": 1,
+   "text": "Baba: Base bullet resistance increased from -7% to -4%",
+   "parent": null
+  },
+  {
+   "index": 4,
+   "section": "",
+   "depth": 1,
+   "text": "Baba: Threadsap - Cooldown reduced from 28s to 26s",
+   "parent": null
+  },
+  {
+   "index": 5,
+   "section": "",
+   "depth": 1,
+   "text": "Baba: Threadsap - Spirit Damage Per Bullet increased from 12 + 0.26 to 18 + 0.3",
+   "parent": null
+  },
+  {
+   "index": 6,
+   "section": "",
+   "depth": 1,
+   "text": "Baba: Granny Long Legs - Cooldown reduced from 32s to 30s",
+   "parent": null
+  },
+  {
+   "index": 7,
+   "section": "",
+   "depth": 1,
+   "text": "Baba: Granny Long Legs - Heavy Melee now takes 0.1s less time to play out",
+   "parent": null
+  },
+  {
+   "index": 8,
+   "section": "",
+   "depth": 1,
+   "text": "Baba: Granny Long Legs - Heavy Melee spirit damage scaling increased from 0.6 to 0.9",
+   "parent": null
+  },
+  {
+   "index": 9,
+   "section": "",
+   "depth": 1,
+   "text": "Baba: Feed The Birds - T1 increased from +4m Cast Range to +5m",
+   "parent": null
+  }
+ ],
+ "content_hash": "11ddc9dd29456554",
+ "sources": [
+  {
+   "source": "steam",
+   "key": "1850460852992007",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852992007",
+   "posted_at": "2026-11-28T02:33:46+00:00"
+  }
+ ],
+ "revisions": [
+  {
+   "hash": "11ddc9dd29456554",
+   "seen_at": "2026-11-28T07:55:08.396844+00:00",
+   "source": "steam",
+   "line_count": 10
+  }
+ ],
+ "folded_into": null,
+ "kind_locked": false,
+ "game_version": 6882,
+ "game_version_basis": "only gameplay change before the post",
+ "previous_version": 6880
+}

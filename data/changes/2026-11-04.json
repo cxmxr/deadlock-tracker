@@ -1,0 +1,1684 @@
+{
+ "patch_id": "2026-11-04",
+ "title": "Minor Update - 11-04-2026",
+ "role": "history",
+ "hotfixes": [],
+ "from_version": 6849,
+ "to_version": 6868,
+ "catalog_version": 6868,
+ "generated_at": "2026-12-12T14:51:59.377292+00:00",
+ "overrides_applied": 0,
+ "summary": {
+  "lines": 36,
+  "labels": {
+   "changed": 3,
+   "buff": 14,
+   "nerf": 19
+  },
+  "labels_by_subject": {
+   "hero": {
+    "buff": 14,
+    "changed": 2,
+    "nerf": 19
+   },
+   "item": {
+    "changed": 1
+   },
+   "general": {}
+  },
+  "heroes": {
+   "buffed": 4,
+   "nerfed": 3
+  },
+  "items": {
+   "changed": 1
+  },
+  "street_brawl_lines": 0,
+  "unlisted_entities": 0,
+  "confirmed_lines": "26/31",
+  "unresolved_subjects": []
+ },
+ "verdicts": {
+  "Apollo": {
+   "subject_kind": "hero",
+   "subject": "Apollo",
+   "verdict": "buffed",
+   "counts": {
+    "buff": 3,
+    "changed": 1
+   },
+   "reworked_abilities": [],
+   "silent": {}
+  },
+  "Baba": {
+   "subject_kind": "hero",
+   "subject": "Baba",
+   "verdict": "nerfed",
+   "counts": {
+    "nerf": 7
+   },
+   "reworked_abilities": [],
+   "silent": {}
+  },
+  "Celeste": {
+   "subject_kind": "hero",
+   "subject": "Celeste",
+   "verdict": "nerfed",
+   "counts": {
+    "nerf": 8
+   },
+   "reworked_abilities": [],
+   "silent": {}
+  },
+  "Deadman Danny": {
+   "subject_kind": "hero",
+   "subject": "Deadman Danny",
+   "verdict": "nerfed",
+   "counts": {
+    "nerf": 4
+   },
+   "reworked_abilities": [],
+   "silent": {}
+  },
+  "Healbane": {
+   "subject_kind": "item",
+   "subject": "Healbane",
+   "verdict": "changed",
+   "counts": {
+    "changed": 1
+   },
+   "reworked_abilities": [],
+   "silent": {}
+  },
+  "Mo & Krill": {
+   "subject_kind": "hero",
+   "subject": "Mo & Krill",
+   "verdict": "buffed",
+   "counts": {
+    "buff": 4
+   },
+   "reworked_abilities": [],
+   "silent": {}
+  },
+  "Nurse Harrow": {
+   "subject_kind": "hero",
+   "subject": "Nurse Harrow",
+   "verdict": "buffed",
+   "counts": {
+    "buff": 3
+   },
+   "reworked_abilities": [],
+   "silent": {}
+  },
+  "Rat King": {
+   "subject_kind": "hero",
+   "subject": "Rat King",
+   "verdict": "buffed",
+   "counts": {
+    "buff": 4,
+    "changed": 1
+   },
+   "reworked_abilities": [],
+   "silent": {}
+  }
+ },
+ "street_brawl_verdicts": {},
+ "changes": [
+  {
+   "patch_id": "2026-11-04",
+   "index": 0,
+   "section": "",
+   "text": "Healbane: Stacks now diminish 20% more aggressively (at 2 stacks 57.8%->54.7%, at 4 stacks 82.2% to 72%)",
+   "subject_kind": "item",
+   "subject": "Healbane",
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "changed",
+   "confidence": "low",
+   "reason": "no rule matched",
+   "direction": null,
+   "polarity": null,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 1,
+   "section": "",
+   "text": "Apollo: Riposte - Pommel Hit now also disarms the enemy",
+   "subject_kind": "hero",
+   "subject": "Apollo",
+   "ability": "Riposte",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "medium",
+   "reason": "adds an effect ('now also' / 'can now')",
+   "direction": null,
+   "polarity": null,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 2,
+   "section": "",
+   "text": "Apollo: Riposte - Pummel hit now ends any preexisting parry on the target",
+   "subject_kind": "hero",
+   "subject": "Apollo",
+   "ability": "Riposte",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "changed",
+   "confidence": "low",
+   "reason": "no rule matched",
+   "direction": null,
+   "polarity": null,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 3,
+   "section": "",
+   "text": "Apollo: Riposte - T2 increased from +0.6s duration to +0.7s",
+   "subject_kind": "hero",
+   "subject": "Apollo",
+   "ability": "Riposte",
+   "tier": 2,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "high",
+   "reason": "[0.6] -> [0.7]; 'duration' higher is better",
+   "direction": 1,
+   "polarity": 1,
+   "old": [
+    0.6
+   ],
+   "new": [
+    0.7
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 4,
+   "section": "",
+   "text": "Apollo: Itani Lo Sahn - T3 bonus damage increased from +50% to +60%",
+   "subject_kind": "hero",
+   "subject": "Apollo",
+   "ability": "Itani Lo Sahn",
+   "tier": 3,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "high",
+   "reason": "[50.0] -> [60.0]; 'damage' higher is better",
+   "direction": 1,
+   "polarity": 1,
+   "old": [
+    50.0
+   ],
+   "new": [
+    60.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 5,
+   "section": "",
+   "text": "Baba: Spirit Resistance scaling reduced from 0.7 to 0.5",
+   "subject_kind": "hero",
+   "subject": "Baba",
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[0.7] -> [0.5]; 'resistance' higher is better",
+   "direction": -1,
+   "polarity": 1,
+   "old": [
+    0.7
+   ],
+   "new": [
+    0.5
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 6,
+   "section": "",
+   "text": "Baba: Melee damage per boon reduced by 10%",
+   "subject_kind": "hero",
+   "subject": "Baba",
+   "ability": "Melee",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "medium",
+   "reason": "'reduced'; 'damage' higher is better",
+   "direction": -1,
+   "polarity": 1,
+   "old": [],
+   "new": [],
+   "delta_pct": -10.0,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 7,
+   "section": "",
+   "text": "Baba: Baba's Brew - Cooldown increased from 27s to 28s",
+   "subject_kind": "hero",
+   "subject": "Baba",
+   "ability": "Baba's Brew",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[27.0] -> [28.0]; 'cooldown' lower is better",
+   "direction": 1,
+   "polarity": -1,
+   "old": [
+    27.0
+   ],
+   "new": [
+    28.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 8,
+   "section": "",
+   "text": "Baba: Baba's Brew - Burn DPS spirit scaling reduced from 0.15 to 0.13",
+   "subject_kind": "hero",
+   "subject": "Baba",
+   "ability": "Baba's Brew",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[0.15] -> [0.13]; 'dps' higher is better",
+   "direction": -1,
+   "polarity": 1,
+   "old": [
+    0.15
+   ],
+   "new": [
+    0.13
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 9,
+   "section": "",
+   "text": "Baba: Baba's Brew - Cycle time increased from 1.5s to 1.6s",
+   "subject_kind": "hero",
+   "subject": "Baba",
+   "ability": "Baba's Brew",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[1.5] -> [1.6]; 'cycle' lower is better",
+   "direction": 1,
+   "polarity": -1,
+   "old": [
+    1.5
+   ],
+   "new": [
+    1.6
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 10,
+   "section": "",
+   "text": "Baba: Granny Long Legs - Melee Resist reduced from 30% to 25%",
+   "subject_kind": "hero",
+   "subject": "Baba",
+   "ability": "Granny Long Legs",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[30.0] -> [25.0]; 'resist' higher is better",
+   "direction": -1,
+   "polarity": 1,
+   "old": [
+    30.0
+   ],
+   "new": [
+    25.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 11,
+   "section": "",
+   "text": "Baba: Granny Long Legs - Debuff Resist reduced from 30% to 25%",
+   "subject_kind": "hero",
+   "subject": "Baba",
+   "ability": "Granny Long Legs",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[30.0] -> [25.0]; 'resist' higher is better",
+   "direction": -1,
+   "polarity": 1,
+   "old": [
+    30.0
+   ],
+   "new": [
+    25.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 12,
+   "section": "",
+   "text": "Celeste: Dazzling Trick - T3 silence duration reduced from +1.25s to +0.75s",
+   "subject_kind": "hero",
+   "subject": "Celeste",
+   "ability": "Dazzling Trick",
+   "tier": 3,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[1.25] -> [0.75]; 'duration' higher is better",
+   "direction": -1,
+   "polarity": 1,
+   "old": [
+    1.25
+   ],
+   "new": [
+    0.75
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 13,
+   "section": "",
+   "text": "Celeste: Radiant Daggers - Cast range reduced from 30m to 25m (moved to T2)",
+   "subject_kind": "hero",
+   "subject": "Celeste",
+   "ability": "Radiant Daggers",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[30.0] -> [25.0]; 'range' higher is better",
+   "direction": -1,
+   "polarity": 1,
+   "old": [
+    30.0
+   ],
+   "new": [
+    25.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 14,
+   "section": "",
+   "text": "Celeste: Radiant Daggers - Spirit Amp per Stack reduced from +7% to +6% (moved to T3)",
+   "subject_kind": "hero",
+   "subject": "Celeste",
+   "ability": "Radiant Daggers",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[7.0] -> [6.0]; 'spirit' higher is better",
+   "direction": -1,
+   "polarity": 1,
+   "old": [
+    7.0
+   ],
+   "new": [
+    6.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 15,
+   "section": "",
+   "text": "Celeste: Shining Wonder - Slow reduced from -32% Movement to -28%",
+   "subject_kind": "hero",
+   "subject": "Celeste",
+   "ability": "Shining Wonder",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "negative modifier [-32.0] -> [-28.0]: size compared",
+   "direction": -1,
+   "polarity": 1,
+   "old": [
+    -32.0
+   ],
+   "new": [
+    -28.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 16,
+   "section": "",
+   "text": "Celeste: Shining Wonder - Cooldown increased from 160s to 170s",
+   "subject_kind": "hero",
+   "subject": "Celeste",
+   "ability": "Shining Wonder",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[160.0] -> [170.0]; 'cooldown' lower is better",
+   "direction": 1,
+   "polarity": -1,
+   "old": [
+    160.0
+   ],
+   "new": [
+    170.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 17,
+   "section": "",
+   "text": "Celeste: Shining Wonder - Bounce range reduced from 15.5m to 15m",
+   "subject_kind": "hero",
+   "subject": "Celeste",
+   "ability": "Shining Wonder",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[15.5] -> [15.0]; 'range' higher is better",
+   "direction": -1,
+   "polarity": 1,
+   "old": [
+    15.5
+   ],
+   "new": [
+    15.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 18,
+   "section": "",
+   "text": "Celeste: Shining Wonder - T1 move speed slow reduced from -16% to -14%",
+   "subject_kind": "hero",
+   "subject": "Celeste",
+   "ability": "Shining Wonder",
+   "tier": 1,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "negative modifier [-16.0] -> [-14.0]: size compared",
+   "direction": -1,
+   "polarity": 1,
+   "old": [
+    -16.0
+   ],
+   "new": [
+    -14.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 19,
+   "section": "",
+   "text": "Celeste: Shining Wonder - T2 bonus damage reduced from +90 to +80",
+   "subject_kind": "hero",
+   "subject": "Celeste",
+   "ability": "Shining Wonder",
+   "tier": 2,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[90.0] -> [80.0]; 'damage' higher is better",
+   "direction": -1,
+   "polarity": 1,
+   "old": [
+    90.0
+   ],
+   "new": [
+    80.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 20,
+   "section": "",
+   "text": "Deadman Danny: Close The Deal - Bonus damage to under half health targets reduced from +75% to +55%",
+   "subject_kind": "hero",
+   "subject": "Deadman Danny",
+   "ability": "Close The Deal",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[75.0] -> [55.0]; 'damage' higher is better",
+   "direction": -1,
+   "polarity": 1,
+   "old": [
+    75.0
+   ],
+   "new": [
+    55.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 21,
+   "section": "",
+   "text": "Deadman Danny: Strix Salvo - Spirit scaling reduced by 8%",
+   "subject_kind": "hero",
+   "subject": "Deadman Danny",
+   "ability": "Strix Salvo",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "medium",
+   "reason": "'reduced'; 'spirit' higher is better",
+   "direction": -1,
+   "polarity": 1,
+   "old": [],
+   "new": [],
+   "delta_pct": -8.0,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 22,
+   "section": "",
+   "text": "Deadman Danny: Chimera Mk1 - T2 reduced from 150 Heal On Hit to 125",
+   "subject_kind": "hero",
+   "subject": "Deadman Danny",
+   "ability": "Chimera Mk1",
+   "tier": 2,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[150.0] -> [125.0]; 'heal' higher is better",
+   "direction": -1,
+   "polarity": 1,
+   "old": [
+    150.0
+   ],
+   "new": [
+    125.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 23,
+   "section": "",
+   "text": "Deadman Danny: Chimera Mk1 - T2 heal spirit scaling reduced from 2.0 to 1.7",
+   "subject_kind": "hero",
+   "subject": "Deadman Danny",
+   "ability": "Chimera Mk1",
+   "tier": 2,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[2.0] -> [1.7]; 'heal' higher is better",
+   "direction": -1,
+   "polarity": 1,
+   "old": [
+    2.0
+   ],
+   "new": [
+    1.7
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 24,
+   "section": "",
+   "text": "Mo & Krill: Scorn - Heal from heroes increased from 1.2x to 1.3x",
+   "subject_kind": "hero",
+   "subject": "Mo & Krill",
+   "ability": "Scorn",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "high",
+   "reason": "[1.2] -> [1.3]; 'heal' higher is better",
+   "direction": 1,
+   "polarity": 1,
+   "old": [
+    1.2
+   ],
+   "new": [
+    1.3
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 25,
+   "section": "",
+   "text": "Mo & Krill: Burrow - Damage radius increased by +0.5m",
+   "subject_kind": "hero",
+   "subject": "Mo & Krill",
+   "ability": "Burrow",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "medium",
+   "reason": "'increased'; 'damage' higher is better",
+   "direction": 1,
+   "polarity": 1,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 26,
+   "section": "",
+   "text": "Mo & Krill: Sand Blast - T2 slow from -24% Slow and -26% Dash distance to -28% for both",
+   "subject_kind": "hero",
+   "subject": "Mo & Krill",
+   "ability": "Sand Blast",
+   "tier": 2,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "high",
+   "reason": "negative modifier [-24.0, -26.0] -> [-28.0]: size compared",
+   "direction": 1,
+   "polarity": 1,
+   "old": [
+    -24.0,
+    -26.0
+   ],
+   "new": [
+    -28.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 27,
+   "section": "",
+   "text": "Mo & Krill: Combo - Health per kill increased from 40 to 50",
+   "subject_kind": "hero",
+   "subject": "Mo & Krill",
+   "ability": "Combo",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "high",
+   "reason": "[40.0] -> [50.0]; 'health' higher is better",
+   "direction": 1,
+   "polarity": 1,
+   "old": [
+    40.0
+   ],
+   "new": [
+    50.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 28,
+   "section": "",
+   "text": "Nurse Harrow: Bullet damage increased by 8%",
+   "subject_kind": "hero",
+   "subject": "Nurse Harrow",
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "medium",
+   "reason": "'increased'; 'damage' higher is better",
+   "direction": 1,
+   "polarity": 1,
+   "old": [],
+   "new": [],
+   "delta_pct": 8.0,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 29,
+   "section": "",
+   "text": "Nurse Harrow: Lurking Terrors - Vertical angle increased from 50% to 65%",
+   "subject_kind": "hero",
+   "subject": "Nurse Harrow",
+   "ability": "Lurking Terrors",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "high",
+   "reason": "[50.0] -> [65.0]; 'angle' higher is better",
+   "direction": 1,
+   "polarity": 1,
+   "old": [
+    50.0
+   ],
+   "new": [
+    65.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 30,
+   "section": "",
+   "text": "Nurse Harrow: Lurking Terrors - Fear buildup time reduced from 2s to 1.75s",
+   "subject_kind": "hero",
+   "subject": "Nurse Harrow",
+   "ability": "Lurking Terrors",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "high",
+   "reason": "[2.0] -> [1.75]; 'time' lower is better",
+   "direction": -1,
+   "polarity": -1,
+   "old": [
+    2.0
+   ],
+   "new": [
+    1.75
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 31,
+   "section": "",
+   "text": "Rat King: Bullet damage increased from 5.7 to 5.8",
+   "subject_kind": "hero",
+   "subject": "Rat King",
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "high",
+   "reason": "[5.7] -> [5.8]; 'damage' higher is better",
+   "direction": 1,
+   "polarity": 1,
+   "old": [
+    5.7
+   ],
+   "new": [
+    5.8
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 32,
+   "section": "",
+   "text": "Rat King: Ammo increased from 24 to 26",
+   "subject_kind": "hero",
+   "subject": "Rat King",
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "high",
+   "reason": "[24.0] -> [26.0]; 'ammo' higher is better",
+   "direction": 1,
+   "polarity": 1,
+   "old": [
+    24.0
+   ],
+   "new": [
+    26.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 33,
+   "section": "",
+   "text": "Rat King: Scrap Grenade - Meleeing the grenade fuse time extension reduced from 0.4s to 0.25s",
+   "subject_kind": "hero",
+   "subject": "Rat King",
+   "ability": "Scrap Grenade",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "changed",
+   "confidence": "low",
+   "reason": "[0.4] -> [0.25]; no rule for which direction helps",
+   "direction": -1,
+   "polarity": null,
+   "old": [
+    0.4
+   ],
+   "new": [
+    0.25
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 34,
+   "section": "",
+   "text": "Rat King: Rule, Ratannia! - Move Speed increased from +3m to +4m",
+   "subject_kind": "hero",
+   "subject": "Rat King",
+   "ability": "Rule, Ratannia!",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "high",
+   "reason": "[3.0] -> [4.0]; 'speed' higher is better",
+   "direction": 1,
+   "polarity": 1,
+   "old": [
+    3.0
+   ],
+   "new": [
+    4.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-04",
+   "index": 35,
+   "section": "",
+   "text": "Rat King: Rule, Ratannia! - T1 now also reduces cooldown by -25s",
+   "subject_kind": "hero",
+   "subject": "Rat King",
+   "ability": "Rule, Ratannia!",
+   "tier": 1,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "medium",
+   "reason": "'reduces'; 'cooldown' lower is better",
+   "direction": -1,
+   "polarity": -1,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  }
+ ],
+ "game_diff": {
+  "from_version": 6849,
+  "to_version": 6868,
+  "entities": [
+   {
+    "kind": "ability",
+    "name": "Granny Long Legs",
+    "hero": "Baba",
+    "changes": [
+     {
+      "key": "prop.MeleeResist.value",
+      "label": "Melee Resist",
+      "old": "30",
+      "new": "25",
+      "mode": "normal",
+      "label_guess": "nerf"
+     },
+     {
+      "key": "prop.StatusResistancePercent.value",
+      "label": "Debuff Resist",
+      "old": "30",
+      "new": "25",
+      "mode": "normal",
+      "label_guess": "nerf"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Baba's Brew",
+    "hero": "Baba",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldown.value",
+      "label": "Cooldown",
+      "old": 27.0,
+      "new": 28.0,
+      "mode": "normal",
+      "label_guess": "nerf"
+     },
+     {
+      "key": "prop.BarrierWindow.value",
+      "label": "barrier window",
+      "old": "1.5",
+      "new": "1.6",
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "prop.DamagePerSecond.scale",
+      "label": "Burn DPS spirit scaling",
+      "old": 0.152,
+      "new": 0.13,
+      "mode": "normal",
+      "label_guess": "nerf"
+     },
+     {
+      "key": "prop.FireWindow.value",
+      "label": "fire window",
+      "old": "1.5",
+      "new": "1.6",
+      "mode": "normal",
+      "label_guess": "changed"
+     },
+     {
+      "key": "prop.SilenceWindow.value",
+      "label": "silence window",
+      "old": "1.5",
+      "new": "1.6",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Burrow",
+    "hero": "Mo & Krill",
+    "changes": [
+     {
+      "key": "prop.Radius.value",
+      "label": "Radius",
+      "old": "5m",
+      "new": "5.5m",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Strix Salvo",
+    "hero": "Deadman Danny",
+    "changes": [
+     {
+      "key": "T3.CoatedDamage",
+      "label": "T3 Marked Damage",
+      "old": "0.35",
+      "new": "0.322",
+      "mode": "normal",
+      "label_guess": "nerf"
+     },
+     {
+      "key": "T3.Damage",
+      "label": "T3 Damage",
+      "old": "0.35",
+      "new": "0.322",
+      "mode": "normal",
+      "label_guess": "nerf"
+     },
+     {
+      "key": "prop.CoatedDamage.scale",
+      "label": "Marked Damage spirit scaling",
+      "old": 1.1,
+      "new": 1.012,
+      "mode": "normal",
+      "label_guess": "nerf"
+     },
+     {
+      "key": "prop.Damage.scale",
+      "label": "Damage spirit scaling",
+      "old": 0.74,
+      "new": 0.681,
+      "mode": "normal",
+      "label_guess": "nerf"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Chimera Mk1",
+    "hero": "Deadman Danny",
+    "changes": [
+     {
+      "key": "T2.HealOnHit",
+      "label": "T2 Heal On Hit",
+      "old": "2.0",
+      "new": "1.7",
+      "mode": "normal",
+      "label_guess": "nerf"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Close The Deal",
+    "hero": "Deadman Danny",
+    "changes": [
+     {
+      "key": "prop.BonusDamagePercent.value",
+      "label": "Bonus Damage",
+      "old": "75",
+      "new": "55",
+      "mode": "normal",
+      "label_guess": "nerf"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Riposte",
+    "hero": "Apollo",
+    "changes": [
+     {
+      "key": "T2.StunDuration",
+      "label": "T2 Immobilize Duration",
+      "old": "0.6",
+      "new": "0.7",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Itani Lo Sahn",
+    "hero": "Apollo",
+    "changes": [
+     {
+      "key": "T3.BonusDamagePercent",
+      "label": "T3 Bonus Damage",
+      "old": "50",
+      "new": "60",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Scorn",
+    "hero": "Mo & Krill",
+    "changes": [
+     {
+      "key": "prop.DamageHealMult.value",
+      "label": "Hero Damage to Heal",
+      "old": "1.2",
+      "new": "1.3",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Lurking Terrors",
+    "hero": "Nurse Harrow",
+    "changes": [
+     {
+      "key": "prop.BuildupLookAngleVertical.value",
+      "label": "buildup look angle vertical",
+      "old": "50",
+      "new": "65",
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "prop.BuildupTime.value",
+      "label": "Fear Buildup Time",
+      "old": "2",
+      "new": "1.75",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Rule, Ratannia!",
+    "hero": "Rat King",
+    "changes": [
+     {
+      "key": "T1.AbilityCooldown",
+      "label": "T1 Cooldown",
+      "old": null,
+      "new": "-25",
+      "mode": "normal",
+      "label_guess": "changed"
+     },
+     {
+      "key": "prop.BonusMoveSpeed.value",
+      "label": "Move Speed",
+      "old": "3m",
+      "new": "4m",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Sand Blast",
+    "hero": "Mo & Krill",
+    "changes": [
+     {
+      "key": "T2.GroundDashReductionPercent",
+      "label": "T2 Dash Distance",
+      "old": "-26",
+      "new": "-28",
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "T2.SlowPercent",
+      "label": "T2 Move Speed",
+      "old": "24",
+      "new": "28",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Combo",
+    "hero": "Mo & Krill",
+    "changes": [
+     {
+      "key": "prop.BonusHealthOnKill.value",
+      "label": "Bonus Max Health Per Kill",
+      "old": "40",
+      "new": "50",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Shining Wonder",
+    "hero": "Celeste",
+    "changes": [
+     {
+      "key": "T1.SlowPercent",
+      "label": "T1 Move Speed",
+      "old": "16",
+      "new": "14",
+      "mode": "normal",
+      "label_guess": "nerf"
+     },
+     {
+      "key": "prop.AbilityCooldown.value",
+      "label": "Cooldown",
+      "old": "160",
+      "new": "170",
+      "mode": "normal",
+      "label_guess": "nerf"
+     },
+     {
+      "key": "prop.BounceRadius.value",
+      "label": "Bounce Range",
+      "old": "15.5m",
+      "new": "15m",
+      "mode": "normal",
+      "label_guess": "nerf"
+     },
+     {
+      "key": "prop.SlowPercent.value",
+      "label": "Move Speed",
+      "old": "32",
+      "new": "28",
+      "mode": "normal",
+      "label_guess": "nerf"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Radiant Daggers",
+    "hero": "Celeste",
+    "changes": [
+     {
+      "key": "T2.AbilityCastRange",
+      "label": "T2 Cast Range",
+      "old": null,
+      "new": "5m",
+      "mode": "normal",
+      "label_guess": "changed"
+     },
+     {
+      "key": "T3.MagicIncreasePerStack",
+      "label": "T3 Spirit Amp per Stack",
+      "old": "4",
+      "new": "5",
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "prop.AbilityCastRange.value",
+      "label": "Cast Range",
+      "old": "30m",
+      "new": "25m",
+      "mode": "normal",
+      "label_guess": "nerf"
+     },
+     {
+      "key": "prop.MagicIncreasePerStack.value",
+      "label": "Spirit Amp per Stack",
+      "old": "7",
+      "new": "6",
+      "mode": "normal",
+      "label_guess": "nerf"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Dazzling Trick",
+    "hero": "Celeste",
+    "changes": [
+     {
+      "key": "T3.DebuffDuration",
+      "label": "T3 Debuff Duration",
+      "old": "1.25",
+      "new": "0.75",
+      "mode": "normal",
+      "label_guess": "nerf"
+     }
+    ]
+   },
+   {
+    "kind": "hero",
+    "name": "Baba",
+    "hero": null,
+    "changes": [
+     {
+      "key": "boon.MODIFIER_VALUE_BASE_MELEE_DAMAGE_FROM_LEVEL",
+      "label": "base melee damage per boon",
+      "old": 0.7,
+      "new": 0.63,
+      "mode": "normal",
+      "label_guess": "nerf"
+     },
+     {
+      "key": "scaling.ETechArmorDamageReduction",
+      "label": "tech armor damage reduction scaling",
+      "old": 0.07,
+      "new": 0.05,
+      "mode": "normal",
+      "label_guess": "nerf"
+     }
+    ]
+   },
+   {
+    "kind": "item",
+    "name": "Healbane",
+    "hero": null,
+    "changes": [
+     {
+      "key": "prop.StackingPenaltyAnchorPercent.value",
+      "label": "stacking penalty anchor percent",
+      "old": null,
+      "new": "80",
+      "mode": "normal",
+      "label_guess": "changed"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Code Blue",
+    "hero": "Nurse Harrow",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 13.372,
+      "new": 14.442,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 13.372,
+      "new": 14.442,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Sovereign's Decree",
+    "hero": "Rat King",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 5.7,
+      "new": 5.8,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.clip_size",
+      "label": "clip size",
+      "old": 24,
+      "new": 26,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 11.4,
+      "new": 11.6,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   }
+  ],
+  "global_changes": [],
+  "added": [],
+  "removed": []
+ },
+ "reconciliation": {
+  "numeric_lines": 31,
+  "confirmed_lines": 26,
+  "unconfirmed": [
+   {
+    "index": 5,
+    "text": "Baba: Spirit Resistance scaling reduced from 0.7 to 0.5"
+   },
+   {
+    "index": 8,
+    "text": "Baba: Baba's Brew - Burn DPS spirit scaling reduced from 0.15 to 0.13"
+   },
+   {
+    "index": 19,
+    "text": "Celeste: Shining Wonder - T2 bonus damage reduced from +90 to +80"
+   },
+   {
+    "index": 22,
+    "text": "Deadman Danny: Chimera Mk1 - T2 reduced from 150 Heal On Hit to 125"
+   },
+   {
+    "index": 33,
+    "text": "Rat King: Scrap Grenade - Meleeing the grenade fuse time extension reduced from 0.4s to 0.25s"
+   }
+  ],
+  "unlisted": [],
+  "unmatched_values": [
+   {
+    "kind": "ability",
+    "name": "Baba's Brew",
+    "hero": "Baba",
+    "label": "Burn DPS spirit scaling",
+    "old": 0.152,
+    "new": 0.13,
+    "mode": "normal"
+   },
+   {
+    "kind": "ability",
+    "name": "Burrow",
+    "hero": "Mo & Krill",
+    "label": "Radius",
+    "old": "5m",
+    "new": "5.5m",
+    "mode": "normal"
+   },
+   {
+    "kind": "ability",
+    "name": "Rule, Ratannia!",
+    "hero": "Rat King",
+    "label": "T1 Cooldown",
+    "old": null,
+    "new": "-25",
+    "mode": "normal"
+   },
+   {
+    "kind": "ability",
+    "name": "Radiant Daggers",
+    "hero": "Celeste",
+    "label": "T2 Cast Range",
+    "old": null,
+    "new": "5m",
+    "mode": "normal"
+   },
+   {
+    "kind": "ability",
+    "name": "Radiant Daggers",
+    "hero": "Celeste",
+    "label": "T3 Spirit Amp per Stack",
+    "old": "4",
+    "new": "5",
+    "mode": "normal"
+   },
+   {
+    "kind": "hero",
+    "name": "Baba",
+    "hero": null,
+    "label": "tech armor damage reduction scaling",
+    "old": 0.07,
+    "new": 0.05,
+    "mode": "normal"
+   },
+   {
+    "kind": "item",
+    "name": "Healbane",
+    "hero": null,
+    "label": "stacking penalty anchor percent",
+    "old": null,
+    "new": "80",
+    "mode": "normal"
+   },
+   {
+    "kind": "weapon",
+    "name": "Sovereign's Decree",
+    "hero": "Rat King",
+    "label": "damage per shot",
+    "old": 11.4,
+    "new": 11.6,
+    "mode": "normal"
+   }
+  ],
+  "confirmed_share": 0.8387096774193549
+ }
+}

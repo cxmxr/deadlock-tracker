@@ -1,0 +1,4923 @@
+{
+ "patch_id": "2026-11-29",
+ "title": "Minor Update - 11-29-2026",
+ "role": "current",
+ "hotfixes": [
+  "2026-11-30"
+ ],
+ "from_version": 6883,
+ "to_version": 6913,
+ "catalog_version": 6913,
+ "generated_at": "2026-12-12T14:51:59.377292+00:00",
+ "overrides_applied": 0,
+ "summary": {
+  "lines": 31,
+  "labels": {
+   "changed": 18,
+   "ui": 1,
+   "nerf": 7,
+   "buff": 5
+  },
+  "labels_by_subject": {
+   "hero": {
+    "nerf": 7,
+    "buff": 5,
+    "changed": 1
+   },
+   "item": {},
+   "general": {
+    "changed": 17,
+    "ui": 1
+   }
+  },
+  "heroes": {
+   "nerfed": 1,
+   "buffed": 2,
+   "mixed": 2,
+   "unlisted change": 39
+  },
+  "items": {},
+  "street_brawl_lines": 0,
+  "unlisted_entities": 88,
+  "confirmed_lines": "5/6",
+  "unresolved_subjects": []
+ },
+ "verdicts": {
+  "Abrams": {
+   "subject_kind": "hero",
+   "subject": "Abrams",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 1
+   }
+  },
+  "Apollo": {
+   "subject_kind": "hero",
+   "subject": "Apollo",
+   "verdict": "nerfed",
+   "counts": {
+    "nerf": 1
+   },
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 1
+   }
+  },
+  "Baba": {
+   "subject_kind": "hero",
+   "subject": "Baba",
+   "verdict": "buffed",
+   "counts": {
+    "buff": 2
+   },
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 1
+   }
+  },
+  "Bebop": {
+   "subject_kind": "hero",
+   "subject": "Bebop",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 3
+   }
+  },
+  "Billy": {
+   "subject_kind": "hero",
+   "subject": "Billy",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 3
+   }
+  },
+  "Calico": {
+   "subject_kind": "hero",
+   "subject": "Calico",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 3
+   }
+  },
+  "Celeste": {
+   "subject_kind": "hero",
+   "subject": "Celeste",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 3
+   }
+  },
+  "Deadman Danny": {
+   "subject_kind": "hero",
+   "subject": "Deadman Danny",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 3
+   }
+  },
+  "Drifter": {
+   "subject_kind": "hero",
+   "subject": "Drifter",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 3
+   }
+  },
+  "Dynamo": {
+   "subject_kind": "hero",
+   "subject": "Dynamo",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 3
+   }
+  },
+  "Graves": {
+   "subject_kind": "hero",
+   "subject": "Graves",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 4
+   }
+  },
+  "Grey Talon": {
+   "subject_kind": "hero",
+   "subject": "Grey Talon",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 3
+   }
+  },
+  "Haze": {
+   "subject_kind": "hero",
+   "subject": "Haze",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 1,
+    "changed": 1,
+    "nerf": 1
+   }
+  },
+  "Holliday": {
+   "subject_kind": "hero",
+   "subject": "Holliday",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 1
+   }
+  },
+  "Infernus": {
+   "subject_kind": "hero",
+   "subject": "Infernus",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "changed": 1,
+    "nerf": 1,
+    "buff": 3
+   }
+  },
+  "Ivy": {
+   "subject_kind": "hero",
+   "subject": "Ivy",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 3
+   }
+  },
+  "Kelvin": {
+   "subject_kind": "hero",
+   "subject": "Kelvin",
+   "verdict": "mixed",
+   "counts": {
+    "nerf": 1,
+    "buff": 1,
+    "changed": 1
+   },
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 1
+   }
+  },
+  "Lady Geist": {
+   "subject_kind": "hero",
+   "subject": "Lady Geist",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "changed": 1,
+    "nerf": 1,
+    "buff": 1
+   }
+  },
+  "Lash": {
+   "subject_kind": "hero",
+   "subject": "Lash",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 3
+   }
+  },
+  "McGinnis": {
+   "subject_kind": "hero",
+   "subject": "McGinnis",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 3
+   }
+  },
+  "Mina": {
+   "subject_kind": "hero",
+   "subject": "Mina",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 3
+   }
+  },
+  "Mirage": {
+   "subject_kind": "hero",
+   "subject": "Mirage",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 3
+   }
+  },
+  "Mo & Krill": {
+   "subject_kind": "hero",
+   "subject": "Mo & Krill",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 3
+   }
+  },
+  "Nurse Harrow": {
+   "subject_kind": "hero",
+   "subject": "Nurse Harrow",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 4
+   }
+  },
+  "Paige": {
+   "subject_kind": "hero",
+   "subject": "Paige",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 4
+   }
+  },
+  "Paradox": {
+   "subject_kind": "hero",
+   "subject": "Paradox",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "changed": 1,
+    "nerf": 1,
+    "buff": 3
+   }
+  },
+  "Pocket": {
+   "subject_kind": "hero",
+   "subject": "Pocket",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 2
+   }
+  },
+  "Rat King": {
+   "subject_kind": "hero",
+   "subject": "Rat King",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 2
+   }
+  },
+  "Rem": {
+   "subject_kind": "hero",
+   "subject": "Rem",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 3
+   }
+  },
+  "Seven": {
+   "subject_kind": "hero",
+   "subject": "Seven",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 3
+   }
+  },
+  "Shiv": {
+   "subject_kind": "hero",
+   "subject": "Shiv",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 5
+   }
+  },
+  "Silver": {
+   "subject_kind": "hero",
+   "subject": "Silver",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 3
+   }
+  },
+  "Sinclair": {
+   "subject_kind": "hero",
+   "subject": "Sinclair",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 3
+   }
+  },
+  "Solomon": {
+   "subject_kind": "hero",
+   "subject": "Solomon",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 3
+   }
+  },
+  "The Doorman": {
+   "subject_kind": "hero",
+   "subject": "The Doorman",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 3
+   }
+  },
+  "Venator": {
+   "subject_kind": "hero",
+   "subject": "Venator",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 1,
+    "changed": 1,
+    "nerf": 1
+   }
+  },
+  "Victor": {
+   "subject_kind": "hero",
+   "subject": "Victor",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 3
+   }
+  },
+  "Vindicta": {
+   "subject_kind": "hero",
+   "subject": "Vindicta",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 1
+   }
+  },
+  "Violet": {
+   "subject_kind": "hero",
+   "subject": "Violet",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 3
+   }
+  },
+  "Viscous": {
+   "subject_kind": "hero",
+   "subject": "Viscous",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 5
+   }
+  },
+  "Vyper": {
+   "subject_kind": "hero",
+   "subject": "Vyper",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 1
+   }
+  },
+  "Warden": {
+   "subject_kind": "hero",
+   "subject": "Warden",
+   "verdict": "mixed",
+   "counts": {
+    "nerf": 5,
+    "buff": 1
+   },
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 2
+   }
+  },
+  "Wraith": {
+   "subject_kind": "hero",
+   "subject": "Wraith",
+   "verdict": "buffed",
+   "counts": {
+    "buff": 1
+   },
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 1
+   }
+  },
+  "Yamato": {
+   "subject_kind": "hero",
+   "subject": "Yamato",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "buff": 6,
+    "changed": 1,
+    "nerf": 1
+   }
+  }
+ },
+ "street_brawl_verdicts": {},
+ "changes": [
+  {
+   "patch_id": "2026-11-29",
+   "index": 0,
+   "section": "",
+   "text": "Points required to unlock a hero for Ranked reduced from 35 to 30",
+   "subject_kind": "general",
+   "subject": null,
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "changed",
+   "confidence": "low",
+   "reason": "[35.0] -> [30.0]; no rule for which direction helps",
+   "direction": -1,
+   "polarity": null,
+   "old": [
+    35.0
+   ],
+   "new": [
+    30.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-29",
+   "index": 1,
+   "section": "",
+   "text": "Base gun damage increased by 4% (except for Haze, Holliday, Venator, Vindicta, Warden, Wraith, Vyper, Kelvin, Lady Geist, Abrams and Rat King)",
+   "subject_kind": "general",
+   "subject": null,
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "changed",
+   "confidence": "medium",
+   "reason": "'increased'; 'damage' higher is better; general change, not one hero or item",
+   "direction": 1,
+   "polarity": 1,
+   "old": [],
+   "new": [],
+   "delta_pct": 4.0,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-29",
+   "index": 2,
+   "section": "",
+   "text": "Base health increased by 25",
+   "subject_kind": "general",
+   "subject": null,
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "changed",
+   "confidence": "medium",
+   "reason": "'increased'; 'health' higher is better; general change, not one hero or item",
+   "direction": 1,
+   "polarity": 1,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-29",
+   "index": 3,
+   "section": "",
+   "text": "Extra respawn time for players richer than the enemy team's average net worth now ramps from 0% to 20% richer (instead of 15% to 30%, reminder that this doesn't kick in until 10m and ramps up fully by 25m)",
+   "subject_kind": "general",
+   "subject": null,
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "changed",
+   "confidence": "high",
+   "reason": "[0.0] -> [20.0]; 'time' lower is better; general change, not one hero or item",
+   "direction": 1,
+   "polarity": -1,
+   "old": [
+    0.0
+   ],
+   "new": [
+    20.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-29",
+   "index": 4,
+   "section": "",
+   "text": "Objectives nearby bounty split share increased from 25% to 40% (for example a solo player killing a walker gets a bigger share of the bounty now)",
+   "subject_kind": "general",
+   "subject": null,
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "changed",
+   "confidence": "low",
+   "reason": "[25.0] -> [40.0]; no rule for which direction helps",
+   "direction": 1,
+   "polarity": null,
+   "old": [
+    25.0
+   ],
+   "new": [
+    40.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-29",
+   "index": 5,
+   "section": "",
+   "text": "Troopers now deal increased damage to objectives after 10m, ramping from +0% at 10m to +25% at 30m (does not apply to the Patron)",
+   "subject_kind": "general",
+   "subject": null,
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "changed",
+   "confidence": "high",
+   "reason": "[0.0, 10.0] -> [25.0, 30.0]; 'damage' higher is better; general change, not one hero or item",
+   "direction": 1,
+   "polarity": 1,
+   "old": [
+    0.0,
+    10.0
+   ],
+   "new": [
+    25.0,
+    30.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-29",
+   "index": 6,
+   "section": "",
+   "text": "Haunts bounty growth per minute increased from 1.08% to 1.5% (~9.5% more souls per haunt when killed at 30 min)",
+   "subject_kind": "general",
+   "subject": null,
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "changed",
+   "confidence": "low",
+   "reason": "[1.08] -> [1.5]; no rule for which direction helps",
+   "direction": 1,
+   "polarity": null,
+   "old": [
+    1.08
+   ],
+   "new": [
+    1.5
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-29",
+   "index": 7,
+   "section": "",
+   "text": "Medium Haunts bounty increased from 71 to 85",
+   "subject_kind": "general",
+   "subject": null,
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "changed",
+   "confidence": "low",
+   "reason": "[71.0] -> [85.0]; no rule for which direction helps",
+   "direction": 1,
+   "polarity": null,
+   "old": [
+    71.0
+   ],
+   "new": [
+    85.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-29",
+   "index": 8,
+   "section": "",
+   "text": "Medium Haunts bounty respawn time reduced from 290s to 280s",
+   "subject_kind": "general",
+   "subject": null,
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "changed",
+   "confidence": "high",
+   "reason": "[290.0] -> [280.0]; 'time' lower is better; general change, not one hero or item",
+   "direction": -1,
+   "polarity": -1,
+   "old": [
+    290.0
+   ],
+   "new": [
+    280.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-29",
+   "index": 9,
+   "section": "",
+   "text": "Hard Haunts bounty respawn time reduced from 335s to 320s",
+   "subject_kind": "general",
+   "subject": null,
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "changed",
+   "confidence": "high",
+   "reason": "[335.0] -> [320.0]; 'time' lower is better; general change, not one hero or item",
+   "direction": -1,
+   "polarity": -1,
+   "old": [
+    335.0
+   ],
+   "new": [
+    320.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-29",
+   "index": 10,
+   "section": "",
+   "text": "Crates: Respawn time reduced from 180s to 165s",
+   "subject_kind": "general",
+   "subject": null,
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": "Crates",
+   "label": "changed",
+   "confidence": "high",
+   "reason": "[180.0] -> [165.0]; 'time' lower is better; general change, not one hero or item",
+   "direction": -1,
+   "polarity": -1,
+   "old": [
+    180.0
+   ],
+   "new": [
+    165.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-29",
+   "index": 11,
+   "section": "",
+   "text": "Haunted Souls secure rate increased by 7%",
+   "subject_kind": "general",
+   "subject": null,
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "changed",
+   "confidence": "medium",
+   "reason": "'increased'; 'souls' higher is better; general change, not one hero or item",
+   "direction": 1,
+   "polarity": 1,
+   "old": [],
+   "new": [],
+   "delta_pct": 7.0,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-29",
+   "index": 12,
+   "section": "",
+   "text": "Mid-Boss: Roar HP threshold and rejuv crystal drop timer now depend on the net worth lead of the team, ranging from -15% to +15% NW. When behind 15% the roar is at 10% and timer at 6s. When ahead 15% the roar is at 60% and timer at 9s. Still at 30% and 7.5s when teams are even.",
+   "subject_kind": "general",
+   "subject": null,
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": "Mid-Boss",
+   "label": "changed",
+   "confidence": "high",
+   "reason": "[-15.0] -> [15.0, 15.0, 10.0, 6.0, 15.0, 60.0, 9.0, 30.0, 7.5]; 'hp' higher is better; general change, not one hero or item",
+   "direction": 1,
+   "polarity": 1,
+   "old": [
+    -15.0
+   ],
+   "new": [
+    15.0,
+    15.0,
+    10.0,
+    6.0,
+    15.0,
+    60.0,
+    9.0,
+    30.0,
+    7.5
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-29",
+   "index": 13,
+   "section": "",
+   "text": "Note: The different audio tracks authored are 6s, 6.5s, 7s, 7.5s, 8s and 9s. The timer and audio used is based on the closest value to one of those. The timer will always round to one of these values to suit the audio, keeping audio and the time it hits the ground in sync.",
+   "subject_kind": "general",
+   "subject": null,
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": "Mid-Boss",
+   "label": "changed",
+   "confidence": "low",
+   "reason": "no rule matched",
+   "direction": null,
+   "polarity": null,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": 12,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-29",
+   "index": 14,
+   "section": "",
+   "text": "Mid-Boss: The HUD health bar now has a marker showing the health at which your team will trigger the roar.",
+   "subject_kind": "general",
+   "subject": null,
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": "Mid-Boss",
+   "label": "ui",
+   "confidence": "medium",
+   "reason": "interface wording (HUD)",
+   "direction": null,
+   "polarity": null,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-29",
+   "index": 15,
+   "section": "",
+   "text": "Apollo: Riposte - Reduced horizontal distance of the knockback (airtime unchanged)",
+   "subject_kind": "hero",
+   "subject": "Apollo",
+   "ability": "Riposte",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "medium",
+   "reason": "'Reduced'; 'distance' higher is better",
+   "direction": -1,
+   "polarity": 1,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-29",
+   "index": 16,
+   "section": "",
+   "text": "Baba: Granny Long Legs - Light melee now also does spirit damage (26+0.32 spirit scaling, which is 35% of the value of the heavy melee)",
+   "subject_kind": "hero",
+   "subject": "Baba",
+   "ability": "Granny Long Legs",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "medium",
+   "reason": "adds an effect ('now also' / 'can now')",
+   "direction": null,
+   "polarity": null,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-29",
+   "index": 17,
+   "section": "",
+   "text": "Baba: Feed The Birds - Can now melee while casting this",
+   "subject_kind": "hero",
+   "subject": "Baba",
+   "ability": "Feed The Birds",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "medium",
+   "reason": "adds an effect ('now also' / 'can now')",
+   "direction": null,
+   "polarity": null,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-29",
+   "index": 18,
+   "section": "",
+   "text": "Kelvin: Move speed reduced from 6.7m to 6.5m",
+   "subject_kind": "hero",
+   "subject": "Kelvin",
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[6.7] -> [6.5]; 'speed' higher is better",
+   "direction": -1,
+   "polarity": 1,
+   "old": [
+    6.7
+   ],
+   "new": [
+    6.5
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-29",
+   "index": 19,
+   "section": "",
+   "text": "Kelvin: Arctic Beam - DPS now also scales up to max after 2.5s (ramps up from 25% to 100% DPS at 2.5s)",
+   "subject_kind": "hero",
+   "subject": "Kelvin",
+   "ability": "Arctic Beam",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "medium",
+   "reason": "adds an effect ('now also' / 'can now')",
+   "direction": null,
+   "polarity": null,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-29",
+   "index": 20,
+   "section": "",
+   "text": "Kelvin: Arctic Beam - Move Speed slow and Fire Rate slow now start at 25% of their full value on first hit and ramp up to 100% over 2.5s of beam contact (previously they were bugged and starting out much higher than tooltip described, especially before getting the T1)",
+   "subject_kind": "hero",
+   "subject": "Kelvin",
+   "ability": "Arctic Beam",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "changed",
+   "confidence": "low",
+   "reason": "no rule matched",
+   "direction": null,
+   "polarity": null,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-29",
+   "index": 21,
+   "section": "",
+   "text": "Warden: Stamina cooldown increased from 4.5s to 5.25s",
+   "subject_kind": "hero",
+   "subject": "Warden",
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[4.5] -> [5.25]; 'cooldown' lower is better",
+   "direction": 1,
+   "polarity": -1,
+   "old": [
+    4.5
+   ],
+   "new": [
+    5.25
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-29",
+   "index": 22,
+   "section": "",
+   "text": "Warden: Last Stand - Range reduced from 12m to 11m",
+   "subject_kind": "hero",
+   "subject": "Warden",
+   "ability": "Last Stand",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[12.0] -> [11.0]; 'range' higher is better",
+   "direction": -1,
+   "polarity": 1,
+   "old": [
+    12.0
+   ],
+   "new": [
+    11.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-29",
+   "index": 23,
+   "section": "",
+   "text": "Warden: Last Stand - DPS reduced from 70 to 65",
+   "subject_kind": "hero",
+   "subject": "Warden",
+   "ability": "Last Stand",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[70.0] -> [65.0]; 'dps' higher is better",
+   "direction": -1,
+   "polarity": 1,
+   "old": [
+    70.0
+   ],
+   "new": [
+    65.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-29",
+   "index": 24,
+   "section": "",
+   "text": "Warden: Last Stand - Hero Lifesteal reduced from 90% to 70%",
+   "subject_kind": "hero",
+   "subject": "Warden",
+   "ability": "Last Stand",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[90.0] -> [70.0]; 'lifesteal' higher is better",
+   "direction": -1,
+   "polarity": 1,
+   "old": [
+    90.0
+   ],
+   "new": [
+    70.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-29",
+   "index": 25,
+   "section": "",
+   "text": "Warden: Last Stand - T2 now also provides +20% Hero Lifesteal",
+   "subject_kind": "hero",
+   "subject": "Warden",
+   "ability": "Last Stand",
+   "tier": 2,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "medium",
+   "reason": "adds an effect ('now also' / 'can now')",
+   "direction": null,
+   "polarity": null,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-29",
+   "index": 26,
+   "section": "",
+   "text": "Warden: Last Stand - T2 DPS reduced from +50 to +40",
+   "subject_kind": "hero",
+   "subject": "Warden",
+   "ability": "Last Stand",
+   "tier": 2,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[50.0] -> [40.0]; 'dps' higher is better",
+   "direction": -1,
+   "polarity": 1,
+   "old": [
+    50.0
+   ],
+   "new": [
+    40.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-29",
+   "index": 27,
+   "section": "",
+   "text": "Wraith: Card Trick - T3 now also increases card generation rate by 8%",
+   "subject_kind": "hero",
+   "subject": "Wraith",
+   "ability": "Card Trick",
+   "tier": 3,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "medium",
+   "reason": "'increases'; 'generation' higher is better",
+   "direction": 1,
+   "polarity": 1,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-11-30",
+   "index": 0,
+   "section": "",
+   "text": "Mid-Boss: Rejuvenator crystal drop time no longer depends on the net worth lead of the team that killed the Mid-Boss",
+   "subject_kind": "general",
+   "subject": null,
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": "Mid-Boss",
+   "label": "changed",
+   "confidence": "low",
+   "reason": "'no longer': removes an effect, direction unclear",
+   "direction": null,
+   "polarity": null,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": "2026-11-30"
+  },
+  {
+   "patch_id": "2026-11-30",
+   "index": 1,
+   "section": "",
+   "text": "Mid-Boss: Rejuvenator crystal drop time reduced from 7.5s to 6.5s",
+   "subject_kind": "general",
+   "subject": null,
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": "Mid-Boss",
+   "label": "changed",
+   "confidence": "high",
+   "reason": "[7.5] -> [6.5]; 'time' lower is better; general change, not one hero or item",
+   "direction": -1,
+   "polarity": -1,
+   "old": [
+    7.5
+   ],
+   "new": [
+    6.5
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": "2026-11-30"
+  },
+  {
+   "patch_id": "2026-11-30",
+   "index": 2,
+   "section": "",
+   "text": "Unstable Rift: The trailing team no longer gains resists",
+   "subject_kind": "general",
+   "subject": null,
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": "Unstable Rift",
+   "label": "changed",
+   "confidence": "low",
+   "reason": "'no longer': removes an effect, direction unclear",
+   "direction": null,
+   "polarity": null,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": "2026-11-30"
+  }
+ ],
+ "game_diff": {
+  "from_version": 6883,
+  "to_version": 6913,
+  "entities": [
+   {
+    "kind": "ability",
+    "name": "Granny Long Legs",
+    "hero": "Baba",
+    "changes": [
+     {
+      "key": "prop.MeleeSpiritDamage.scale",
+      "label": "Light Melee Spirit Damage spirit scaling",
+      "old": 0.0,
+      "new": 0.32,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "prop.MeleeSpiritDamage.value",
+      "label": "Light Melee Spirit Damage",
+      "old": "0",
+      "new": "26",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Plot Armor",
+    "hero": "Paige",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Flame Dash",
+    "hero": "Infernus",
+    "changes": [
+     {
+      "key": "T3.AbilityCooldownBetweenCharge",
+      "label": "T3 Charge Delay",
+      "old": "14",
+      "new": null,
+      "mode": "normal",
+      "label_guess": "changed"
+     },
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "14",
+      "mode": "normal",
+      "label_guess": "nerf"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Arctic Beam",
+    "hero": "Kelvin",
+    "changes": [
+     {
+      "key": "prop.MinEffectivenessPercent.value",
+      "label": "min effectiveness percent",
+      "old": null,
+      "new": "25",
+      "mode": "normal",
+      "label_guess": "changed"
+     },
+     {
+      "key": "prop.MinSlowPercent.value",
+      "label": "min slow percent",
+      "old": "24",
+      "new": null,
+      "mode": "normal",
+      "label_guess": "changed"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Life Drain",
+    "hero": "Lady Geist",
+    "changes": [
+     {
+      "key": "T3.AbilityCooldownBetweenCharge",
+      "label": "T3 Charge Delay",
+      "old": "0.1",
+      "new": null,
+      "mode": "normal",
+      "label_guess": "changed"
+     },
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "0.1",
+      "mode": "normal",
+      "label_guess": "nerf"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Grey Talon",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Violet",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Holliday",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Baba",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Paige",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Solomon",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Deadman Danny",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Mo & Krill",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "The Doorman",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Drifter",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Rem",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Apollo",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Victor",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Lady Geist",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Haze",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Infernus",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Kelvin",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Lash",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Sinclair",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Mirage",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Calico",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Graves",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Nurse Harrow",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Venator",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Billy",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Rat King",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Celeste",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Mina",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Vyper",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Viscous",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Silver",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Yamato",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Borrowed Decree",
+    "hero": "Graves",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Leech Therapy",
+    "hero": "Nurse Harrow",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Consecrating Grenade",
+    "hero": "Venator",
+    "changes": [
+     {
+      "key": "T3.AbilityCooldownBetweenCharge",
+      "label": "T3 Charge Delay",
+      "old": "3",
+      "new": null,
+      "mode": "normal",
+      "label_guess": "changed"
+     },
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "3",
+      "mode": "normal",
+      "label_guess": "nerf"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Scrap Grenade",
+    "hero": "Rat King",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Smoke Bomb",
+    "hero": "Haze",
+    "changes": [
+     {
+      "key": "T2.AbilityCooldownBetweenCharge",
+      "label": "T2 Charge Delay",
+      "old": "7",
+      "new": null,
+      "mode": "normal",
+      "label_guess": "changed"
+     },
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "7",
+      "mode": "normal",
+      "label_guess": "nerf"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Binding Word",
+    "hero": "Warden",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Last Stand",
+    "hero": "Warden",
+    "changes": [
+     {
+      "key": "T2.HealthStealPctHero",
+      "label": "T2 Hero Lifesteal",
+      "old": null,
+      "new": "20",
+      "mode": "normal",
+      "label_guess": "changed"
+     },
+     {
+      "key": "T2.PulseDPS",
+      "label": "T2 DPS",
+      "old": 50.0,
+      "new": 40.0,
+      "mode": "normal",
+      "label_guess": "nerf"
+     },
+     {
+      "key": "prop.HealthStealPctHero.value",
+      "label": "Hero Lifesteal",
+      "old": "90",
+      "new": "70",
+      "mode": "normal",
+      "label_guess": "nerf"
+     },
+     {
+      "key": "prop.PulseDPS.value",
+      "label": "DPS",
+      "old": 70.0,
+      "new": 65.0,
+      "mode": "normal",
+      "label_guess": "nerf"
+     },
+     {
+      "key": "prop.Radius.value",
+      "label": "Radius",
+      "old": "12m",
+      "new": "11m",
+      "mode": "normal",
+      "label_guess": "nerf"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Card Trick",
+    "hero": "Wraith",
+    "changes": [
+     {
+      "key": "T3.CardResourceGenPctScale",
+      "label": "T3 Card Summon Rate",
+      "old": null,
+      "new": "8",
+      "mode": "normal",
+      "label_guess": "changed"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Time Wall",
+    "hero": "Paradox",
+    "changes": [
+     {
+      "key": "T3.AbilityCooldownBetweenCharge",
+      "label": "T3 Charge Delay",
+      "old": "2",
+      "new": null,
+      "mode": "normal",
+      "label_guess": "changed"
+     },
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "2",
+      "mode": "normal",
+      "label_guess": "nerf"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Flying Slash",
+    "hero": "Yamato",
+    "changes": [
+     {
+      "key": "T3.AbilityCooldownBetweenCharge",
+      "label": "T3 Charge Delay",
+      "old": "5",
+      "new": null,
+      "mode": "normal",
+      "label_guess": "changed"
+     },
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "5",
+      "mode": "normal",
+      "label_guess": "nerf"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Bebop",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Abrams",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Paradox",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "McGinnis",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Seven",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Vindicta",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Shiv",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Dynamo",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Ivy",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Warden",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Wraith",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "hero",
+    "name": "Kelvin",
+    "hero": null,
+    "changes": [
+     {
+      "key": "start.max_move_speed",
+      "label": "max move speed",
+      "old": 6.7,
+      "new": 6.5,
+      "mode": "normal",
+      "label_guess": "nerf"
+     }
+    ]
+   },
+   {
+    "kind": "hero",
+    "name": "Warden",
+    "hero": null,
+    "changes": [
+     {
+      "key": "start.stamina_regen_per_second",
+      "label": "stamina regen per second",
+      "old": 0.222222,
+      "new": 0.190476,
+      "mode": "normal",
+      "label_guess": "nerf"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Chimera Peace Bringer",
+    "hero": "Deadman Danny",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 15.0,
+      "new": 15.6,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 15.0,
+      "new": 15.6,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Gun Damage",
+    "hero": "Rem",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 16.0,
+      "new": 16.64,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 16.0,
+      "new": 16.64,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "The Mourning Comes",
+    "hero": "Grey Talon",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 23.51,
+      "new": 24.45,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 23.51,
+      "new": 24.45,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Creative Solutions",
+    "hero": "Violet",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 30.0,
+      "new": 31.2,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 30.0,
+      "new": 31.2,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Bunko-Night Special",
+    "hero": "Baba",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 8.8,
+      "new": 9.15,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 26.400000000000002,
+      "new": 27.450000000000003,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Humble Pie",
+    "hero": "Bebop",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 4.98,
+      "new": 5.18,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 4.98,
+      "new": 5.18,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Chapter's End",
+    "hero": "Paige",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 32.0,
+      "new": 33.28,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 32.0,
+      "new": 33.28,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Alekhine's Gun",
+    "hero": "Solomon",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 25.0,
+      "new": 26.0,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 25.0,
+      "new": 26.0,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Trade Secret",
+    "hero": "Paradox",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 6.8,
+      "new": 7.07,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 6.8,
+      "new": 7.07,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Yellow Canary",
+    "hero": "Mo & Krill",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 2.82,
+      "new": 2.93,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 11.28,
+      "new": 11.72,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Service With A Smile",
+    "hero": "The Doorman",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 24.0,
+      "new": 24.96,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 24.0,
+      "new": 24.96,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Crimson Grasp",
+    "hero": "Drifter",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 20.1,
+      "new": 20.9,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 60.300000000000004,
+      "new": 62.699999999999996,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Services Rendered",
+    "hero": "McGinnis",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 6.08,
+      "new": 6.32,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 6.08,
+      "new": 6.32,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Pride of Ixia",
+    "hero": "Apollo",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 18.5,
+      "new": 19.24,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 18.5,
+      "new": 19.24,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Memento Mori",
+    "hero": "Victor",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 12.0,
+      "new": 12.48,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 12.0,
+      "new": 12.48,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Cold Calculus",
+    "hero": "Seven",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 10.8,
+      "new": 11.23,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 10.8,
+      "new": 11.23,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Incendiary Remarks",
+    "hero": "Infernus",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 5.5,
+      "new": 5.72,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 5.5,
+      "new": 5.72,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Tale of The Tape",
+    "hero": "Lash",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 8.46,
+      "new": 8.8,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 8.46,
+      "new": 8.8,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "The Prestige",
+    "hero": "Sinclair",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 16.5,
+      "new": 17.16,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 16.5,
+      "new": 17.16,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Promises Kept",
+    "hero": "Mirage",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 14.8,
+      "new": 15.39,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 14.8,
+      "new": 15.39,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Sweetest Lie",
+    "hero": "Calico",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 1.84,
+      "new": 1.91,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 16.560000000000002,
+      "new": 17.189999999999998,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "The Teacher",
+    "hero": "Graves",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 3.6,
+      "new": 3.74,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 3.6,
+      "new": 3.74,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Code Blue",
+    "hero": "Nurse Harrow",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 14.442,
+      "new": 15.02,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 14.442,
+      "new": 15.02,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Biquette",
+    "hero": "Billy",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 6.3,
+      "new": 6.55,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 6.3,
+      "new": 6.55,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Busted Flush",
+    "hero": "Shiv",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 4.53,
+      "new": 4.71,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 54.36,
+      "new": 56.519999999999996,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Busted Flush",
+    "hero": "Shiv",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 4.8,
+      "new": 4.99,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 28.799999999999997,
+      "new": 29.94,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "The Vonnegun",
+    "hero": "Dynamo",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 12.6,
+      "new": 13.1,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 12.6,
+      "new": 13.1,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "The Black Sheep",
+    "hero": "Pocket",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 4.28,
+      "new": 4.45,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 29.96,
+      "new": 31.150000000000002,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Protector's Hand",
+    "hero": "Ivy",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 4.45,
+      "new": 4.63,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 4.45,
+      "new": 4.63,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Carny Life",
+    "hero": "Celeste",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 18.0,
+      "new": 18.72,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 18.0,
+      "new": 18.72,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "New Money",
+    "hero": "Mina",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 7.31,
+      "new": 7.6,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 7.31,
+      "new": 7.6,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Deep Sea Interpreter",
+    "hero": "Viscous",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 10.34,
+      "new": 10.75,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 10.34,
+      "new": 10.75,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Deep Sea Interpreter",
+    "hero": "Viscous",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 42.0,
+      "new": 43.68,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 42.0,
+      "new": 43.68,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Hair of the Dog",
+    "hero": "Silver",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 5.1,
+      "new": 5.3,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 35.699999999999996,
+      "new": 37.1,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Sister's Lament",
+    "hero": "Yamato",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldownBetweenCharge.value",
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 50.0,
+      "new": 52.0,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 50.0,
+      "new": 52.0,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   },
+   {
+    "kind": "weapon",
+    "name": "Sister's Lament",
+    "hero": "Yamato",
+    "changes": [
+     {
+      "key": "weapon.bullet_damage",
+      "label": "bullet damage",
+      "old": 5.31,
+      "new": 5.52,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "key": "weapon.damage_per_shot",
+      "label": "damage per shot",
+      "old": 26.549999999999997,
+      "new": 27.599999999999998,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ]
+   }
+  ],
+  "global_changes": [
+   {
+    "key": "start.max_health",
+    "label": "max health",
+    "heroes_changed": 44,
+    "heroes_total": 44,
+    "examples": [
+     [
+      "Violet",
+      650,
+      675
+     ],
+     [
+      "Holliday",
+      715,
+      740
+     ],
+     [
+      "Abrams",
+      735,
+      760
+     ]
+    ]
+   }
+  ],
+  "added": [],
+  "removed": []
+ },
+ "reconciliation": {
+  "numeric_lines": 6,
+  "confirmed_lines": 5,
+  "unconfirmed": [
+   {
+    "index": 21,
+    "text": "Warden: Stamina cooldown increased from 4.5s to 5.25s"
+   }
+  ],
+  "unlisted": [
+   {
+    "kind": "ability",
+    "name": "Plot Armor",
+    "hero": "Paige",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Flame Dash",
+    "hero": "Infernus",
+    "changes": [
+     {
+      "label": "T3 Charge Delay",
+      "old": "14",
+      "new": null,
+      "mode": "normal",
+      "label_guess": "changed"
+     },
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "14",
+      "mode": "normal",
+      "label_guess": "nerf"
+     }
+    ],
+    "verdict": "changed"
+   },
+   {
+    "kind": "ability",
+    "name": "Life Drain",
+    "hero": "Lady Geist",
+    "changes": [
+     {
+      "label": "T3 Charge Delay",
+      "old": "0.1",
+      "new": null,
+      "mode": "normal",
+      "label_guess": "changed"
+     },
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "0.1",
+      "mode": "normal",
+      "label_guess": "nerf"
+     }
+    ],
+    "verdict": "changed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Grey Talon",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Violet",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Holliday",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Baba",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Paige",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Solomon",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Deadman Danny",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Mo & Krill",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "The Doorman",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Drifter",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Rem",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Apollo",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Victor",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Lady Geist",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Haze",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Infernus",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Kelvin",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Lash",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Sinclair",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Mirage",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Calico",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Graves",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Nurse Harrow",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Venator",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Billy",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Rat King",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Celeste",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Mina",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Vyper",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Viscous",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Silver",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Yamato",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Borrowed Decree",
+    "hero": "Graves",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Leech Therapy",
+    "hero": "Nurse Harrow",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Consecrating Grenade",
+    "hero": "Venator",
+    "changes": [
+     {
+      "label": "T3 Charge Delay",
+      "old": "3",
+      "new": null,
+      "mode": "normal",
+      "label_guess": "changed"
+     },
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "3",
+      "mode": "normal",
+      "label_guess": "nerf"
+     }
+    ],
+    "verdict": "changed"
+   },
+   {
+    "kind": "ability",
+    "name": "Scrap Grenade",
+    "hero": "Rat King",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Smoke Bomb",
+    "hero": "Haze",
+    "changes": [
+     {
+      "label": "T2 Charge Delay",
+      "old": "7",
+      "new": null,
+      "mode": "normal",
+      "label_guess": "changed"
+     },
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "7",
+      "mode": "normal",
+      "label_guess": "nerf"
+     }
+    ],
+    "verdict": "changed"
+   },
+   {
+    "kind": "ability",
+    "name": "Binding Word",
+    "hero": "Warden",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Time Wall",
+    "hero": "Paradox",
+    "changes": [
+     {
+      "label": "T3 Charge Delay",
+      "old": "2",
+      "new": null,
+      "mode": "normal",
+      "label_guess": "changed"
+     },
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "2",
+      "mode": "normal",
+      "label_guess": "nerf"
+     }
+    ],
+    "verdict": "changed"
+   },
+   {
+    "kind": "ability",
+    "name": "Flying Slash",
+    "hero": "Yamato",
+    "changes": [
+     {
+      "label": "T3 Charge Delay",
+      "old": "5",
+      "new": null,
+      "mode": "normal",
+      "label_guess": "changed"
+     },
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "5",
+      "mode": "normal",
+      "label_guess": "nerf"
+     }
+    ],
+    "verdict": "changed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Bebop",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Abrams",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Paradox",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "McGinnis",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Seven",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Vindicta",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Shiv",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Dynamo",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Ivy",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Warden",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "ability",
+    "name": "Melee",
+    "hero": "Wraith",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Chimera Peace Bringer",
+    "hero": "Deadman Danny",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 15.0,
+      "new": 15.6,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 15.0,
+      "new": 15.6,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Gun Damage",
+    "hero": "Rem",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 16.0,
+      "new": 16.64,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 16.0,
+      "new": 16.64,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "The Mourning Comes",
+    "hero": "Grey Talon",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 23.51,
+      "new": 24.45,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 23.51,
+      "new": 24.45,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Creative Solutions",
+    "hero": "Violet",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 30.0,
+      "new": 31.2,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 30.0,
+      "new": 31.2,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Humble Pie",
+    "hero": "Bebop",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 4.98,
+      "new": 5.18,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 4.98,
+      "new": 5.18,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Chapter's End",
+    "hero": "Paige",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 32.0,
+      "new": 33.28,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 32.0,
+      "new": 33.28,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Alekhine's Gun",
+    "hero": "Solomon",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 25.0,
+      "new": 26.0,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 25.0,
+      "new": 26.0,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Trade Secret",
+    "hero": "Paradox",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 6.8,
+      "new": 7.07,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 6.8,
+      "new": 7.07,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Yellow Canary",
+    "hero": "Mo & Krill",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 2.82,
+      "new": 2.93,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 11.28,
+      "new": 11.72,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Service With A Smile",
+    "hero": "The Doorman",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 24.0,
+      "new": 24.96,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 24.0,
+      "new": 24.96,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Crimson Grasp",
+    "hero": "Drifter",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 20.1,
+      "new": 20.9,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 60.300000000000004,
+      "new": 62.699999999999996,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Services Rendered",
+    "hero": "McGinnis",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 6.08,
+      "new": 6.32,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 6.08,
+      "new": 6.32,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Memento Mori",
+    "hero": "Victor",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 12.0,
+      "new": 12.48,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 12.0,
+      "new": 12.48,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Cold Calculus",
+    "hero": "Seven",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 10.8,
+      "new": 11.23,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 10.8,
+      "new": 11.23,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Incendiary Remarks",
+    "hero": "Infernus",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 5.5,
+      "new": 5.72,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 5.5,
+      "new": 5.72,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Tale of The Tape",
+    "hero": "Lash",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 8.46,
+      "new": 8.8,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 8.46,
+      "new": 8.8,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "The Prestige",
+    "hero": "Sinclair",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 16.5,
+      "new": 17.16,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 16.5,
+      "new": 17.16,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Promises Kept",
+    "hero": "Mirage",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 14.8,
+      "new": 15.39,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 14.8,
+      "new": 15.39,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Sweetest Lie",
+    "hero": "Calico",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 1.84,
+      "new": 1.91,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 16.560000000000002,
+      "new": 17.189999999999998,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "The Teacher",
+    "hero": "Graves",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 3.6,
+      "new": 3.74,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 3.6,
+      "new": 3.74,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Code Blue",
+    "hero": "Nurse Harrow",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 14.442,
+      "new": 15.02,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 14.442,
+      "new": 15.02,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Biquette",
+    "hero": "Billy",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 6.3,
+      "new": 6.55,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 6.3,
+      "new": 6.55,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Busted Flush",
+    "hero": "Shiv",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 4.53,
+      "new": 4.71,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 54.36,
+      "new": 56.519999999999996,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Busted Flush",
+    "hero": "Shiv",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 4.8,
+      "new": 4.99,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 28.799999999999997,
+      "new": 29.94,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "The Vonnegun",
+    "hero": "Dynamo",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 12.6,
+      "new": 13.1,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 12.6,
+      "new": 13.1,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "The Black Sheep",
+    "hero": "Pocket",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 4.28,
+      "new": 4.45,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 29.96,
+      "new": 31.150000000000002,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Protector's Hand",
+    "hero": "Ivy",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 4.45,
+      "new": 4.63,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 4.45,
+      "new": 4.63,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Carny Life",
+    "hero": "Celeste",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 18.0,
+      "new": 18.72,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 18.0,
+      "new": 18.72,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "New Money",
+    "hero": "Mina",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 7.31,
+      "new": 7.6,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 7.31,
+      "new": 7.6,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Deep Sea Interpreter",
+    "hero": "Viscous",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 10.34,
+      "new": 10.75,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 10.34,
+      "new": 10.75,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Deep Sea Interpreter",
+    "hero": "Viscous",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 42.0,
+      "new": 43.68,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 42.0,
+      "new": 43.68,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Hair of the Dog",
+    "hero": "Silver",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 5.1,
+      "new": 5.3,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 35.699999999999996,
+      "new": 37.1,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Sister's Lament",
+    "hero": "Yamato",
+    "changes": [
+     {
+      "label": "Charge Delay",
+      "old": "0",
+      "new": "-1.0",
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "bullet damage",
+      "old": 50.0,
+      "new": 52.0,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 50.0,
+      "new": 52.0,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   },
+   {
+    "kind": "weapon",
+    "name": "Sister's Lament",
+    "hero": "Yamato",
+    "changes": [
+     {
+      "label": "bullet damage",
+      "old": 5.31,
+      "new": 5.52,
+      "mode": "normal",
+      "label_guess": "buff"
+     },
+     {
+      "label": "damage per shot",
+      "old": 26.549999999999997,
+      "new": 27.599999999999998,
+      "mode": "normal",
+      "label_guess": "buff"
+     }
+    ],
+    "verdict": "buffed"
+   }
+  ],
+  "unmatched_values": [
+   {
+    "kind": "ability",
+    "name": "Granny Long Legs",
+    "hero": "Baba",
+    "label": "Light Melee Spirit Damage spirit scaling",
+    "old": 0.0,
+    "new": 0.32,
+    "mode": "normal"
+   },
+   {
+    "kind": "ability",
+    "name": "Granny Long Legs",
+    "hero": "Baba",
+    "label": "Light Melee Spirit Damage",
+    "old": "0",
+    "new": "26",
+    "mode": "normal"
+   },
+   {
+    "kind": "ability",
+    "name": "Arctic Beam",
+    "hero": "Kelvin",
+    "label": "min effectiveness percent",
+    "old": null,
+    "new": "25",
+    "mode": "normal"
+   },
+   {
+    "kind": "ability",
+    "name": "Arctic Beam",
+    "hero": "Kelvin",
+    "label": "min slow percent",
+    "old": "24",
+    "new": null,
+    "mode": "normal"
+   },
+   {
+    "kind": "ability",
+    "name": "Last Stand",
+    "hero": "Warden",
+    "label": "T2 Hero Lifesteal",
+    "old": null,
+    "new": "20",
+    "mode": "normal"
+   },
+   {
+    "kind": "ability",
+    "name": "Card Trick",
+    "hero": "Wraith",
+    "label": "T3 Card Summon Rate",
+    "old": null,
+    "new": "8",
+    "mode": "normal"
+   },
+   {
+    "kind": "hero",
+    "name": "Warden",
+    "hero": null,
+    "label": "stamina regen per second",
+    "old": 0.222222,
+    "new": 0.190476,
+    "mode": "normal"
+   },
+   {
+    "kind": "weapon",
+    "name": "Bunko-Night Special",
+    "hero": "Baba",
+    "label": "bullet damage",
+    "old": 8.8,
+    "new": 9.15,
+    "mode": "normal"
+   },
+   {
+    "kind": "weapon",
+    "name": "Bunko-Night Special",
+    "hero": "Baba",
+    "label": "damage per shot",
+    "old": 26.400000000000002,
+    "new": 27.450000000000003,
+    "mode": "normal"
+   },
+   {
+    "kind": "weapon",
+    "name": "Pride of Ixia",
+    "hero": "Apollo",
+    "label": "bullet damage",
+    "old": 18.5,
+    "new": 19.24,
+    "mode": "normal"
+   },
+   {
+    "kind": "weapon",
+    "name": "Pride of Ixia",
+    "hero": "Apollo",
+    "label": "damage per shot",
+    "old": 18.5,
+    "new": 19.24,
+    "mode": "normal"
+   }
+  ],
+  "confirmed_share": 0.8333333333333334
+ }
+}
