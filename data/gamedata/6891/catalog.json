@@ -1,0 +1,2045 @@
+{
+ "client_version": 6891,
+ "heroes": {
+  "Infernus": {
+   "id": 1,
+   "abilities": {
+    "Incendiary Remarks": "citadel_weapon_inferno_set",
+    "Melee": "ability_melee_inferno",
+    "Napalm": "ability_incendiary_projectile",
+    "Flame Dash": "ability_flame_dash",
+    "Afterburn": "ability_afterburn",
+    "Concussive Combustion": "ability_fire_bomb",
+    "Knocked off Zipline": "citadel_ability_zip_line",
+    "citadel_ability_zipline_boost": "citadel_ability_zipline_boost",
+    "Mantle": "citadel_ability_mantle",
+    "citadel_ability_climb_rope": "citadel_ability_climb_rope",
+    "Jump": "citadel_ability_jump",
+    "Dash": "citadel_ability_dash",
+    "Slide": "citadel_ability_slide",
+    "Parry": "citadel_ability_melee_parry"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/inferno_sm.webp"
+  },
+  "Seven": {
+   "id": 2,
+   "abilities": {
+    "Cold Calculus": "citadel_weapon_gigawatt_set",
+    "Melee": "citadel_ability_melee_gigawatt",
+    "Lightning Ball": "citadel_ability_lightning_ball",
+    "Static Charge": "citadel_ability_static_charge",
+    "Power Surge": "ability_power_surge",
+    "Storm Cloud": "citadel_ability_storm_cloud"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_sm.webp"
+  },
+  "Vindicta": {
+   "id": 3,
+   "abilities": {
+    "Wallflower's Revenge": "citadel_weapon_hornet_set",
+    "Melee": "citadel_ability_melee_hornet",
+    "Stake": "citadel_ability_hornet_chain",
+    "Flight": "citadel_ability_hornet_leap",
+    "Crow Familiar": "citadel_ability_hornet_sting",
+    "Assassinate": "citadel_ability_hornet_snipe"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/hornet_sm.webp"
+  },
+  "Lady Geist": {
+   "id": 4,
+   "abilities": {
+    "Johann's Gift": "citadel_weapon_ghost_set",
+    "Melee": "ability_melee_ghost",
+    "Essence Bomb": "ability_blood_bomb",
+    "Life Drain": "ability_life_drain",
+    "Malice": "ability_blood_shards",
+    "Soul Exchange": "ability_health_swap"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_sm.webp"
+  },
+  "Abrams": {
+   "id": 6,
+   "abilities": {
+    "Case Closed": "citadel_weapon_bull_set",
+    "Melee": "citadel_ability_melee_bull",
+    "Siphon Life": "citadel_ability_bull_heal",
+    "Shoulder Charge": "citadel_ability_bull_charge",
+    "Infernal Resilience": "citadel_ability_passive_beefy",
+    "Seismic Impact": "citadel_ability_bull_leap"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bull_sm.webp"
+  },
+  "Wraith": {
+   "id": 7,
+   "abilities": {
+    "The Rake": "citadel_weapon_wraith_set",
+    "Melee": "citadel_ability_melee_wraith",
+    "Card Trick": "citadel_ability_card_toss",
+    "Project Mind": "citadel_ability_projectmind",
+    "Full Auto": "citadel_ability_wraith_rapidfire",
+    "Telekinesis": "citadel_ability_psychic_lift"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/wraith_sm.webp"
+  },
+  "McGinnis": {
+   "id": 8,
+   "abilities": {
+    "Services Rendered": "citadel_weapon_engineer_set",
+    "Melee": "citadel_ability_melee_engineer",
+    "Mini Turret": "citadel_ability_shieldedsentry",
+    "Medicinal Specter": "citadel_ability_mobile_resupply",
+    "Spectral Wall": "citadel_ability_fissure_wall",
+    "Heavy Barrage": "citadel_ability_rocket_barrage"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/engineer_sm.webp"
+  },
+  "Paradox": {
+   "id": 10,
+   "abilities": {
+    "Trade Secret": "citadel_weapon_chrono_set",
+    "Melee": "citadel_ability_melee_chrono",
+    "Pulse Grenade": "citadel_ability_chrono_pulse_grenade",
+    "Time Wall": "citadel_ability_chrono_time_wall",
+    "Kinetic Carbine": "citadel_ability_chrono_kinetic_carbine",
+    "Paradoxical Swap": "citadel_ability_chrono_swap"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chrono_sm.webp"
+  },
+  "Dynamo": {
+   "id": 11,
+   "abilities": {
+    "The Vonnegun": "citadel_weapon_sumo_set",
+    "Melee": "citadel_ability_melee_sumo",
+    "Kinetic Pulse": "citadel_ability_stomp",
+    "Quantum Entanglement": "citadel_ability_void_sphere",
+    "Rejuvenating Aurora": "citadel_ability_nikuman",
+    "Singularity": "citadel_ability_self_vacuum"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/sumo_sm.webp"
+  },
+  "Kelvin": {
+   "id": 12,
+   "abilities": {
+    "Expedition's End": "citadel_weapon_kelvin_set",
+    "Melee": "ability_melee_kelvin",
+    "Frost Grenade": "ability_ice_grenade",
+    "Ice Path": "ability_icepath",
+    "Arctic Beam": "ability_icebeam",
+    "Frozen Shelter": "ability_ice_dome"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_sm.webp"
+  },
+  "Haze": {
+   "id": 13,
+   "abilities": {
+    "Censure & Penance": "citadel_weapon_haze_set",
+    "Melee": "ability_melee_haze",
+    "Sleep Dagger": "ability_sleep_dagger",
+    "Smoke Bomb": "ability_smoke_bomb",
+    "Fixation": "ability_stacking_damage",
+    "Bullet Dance": "ability_bullet_flurry"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_sm.webp"
+  },
+  "Holliday": {
+   "id": 14,
+   "abilities": {
+    "Doc's Orders": "citadel_weapon_astro_set",
+    "Melee": "ability_melee_astro",
+    "Powder Keg": "ability_explosive_barrel",
+    "Bounce Pad": "ability_bounce_pad",
+    "Crackshot": "ability_crackshot",
+    "Spirit Lasso": "ability_gravity_lasso"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/astro_sm.webp"
+  },
+  "Bebop": {
+   "id": 15,
+   "abilities": {
+    "Humble Pie": "citadel_weapon_bebop_set",
+    "Melee": "citadel_ability_melee_bebop",
+    "Exploding Uppercut": "citadel_ability_uppercut",
+    "Sticky Bomb": "citadel_ability_sticky_bomb",
+    "Grapple Arm": "citadel_ability_hook",
+    "Hyper Beam": "citadel_ability_bebop_laser_beam"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bebop_sm.webp"
+  },
+  "Calico": {
+   "id": 16,
+   "abilities": {
+    "Sweetest Lie": "citadel_weapon_nano_set",
+    "Melee": "ability_melee_nano",
+    "Gloom Bombs": "ability_nano_clustergrenade",
+    "Leaping Slash": "ability_nano_dash",
+    "Ava": "ability_nano_catform",
+    "Return to Shadows": "ability_nano_shadow_pulse"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/nano_sm.webp"
+  },
+  "Grey Talon": {
+   "id": 17,
+   "abilities": {
+    "The Mourning Comes": "citadel_weapon_archer_set",
+    "Melee": "ability_melee_archer",
+    "Charged Shot": "ability_charged_shot",
+    "Rain of Arrows": "ability_power_jump",
+    "Spirit Snare": "ability_immobilize_trap",
+    "Guided Owl": "ability_guided_arrow"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/archer_sm.webp"
+  },
+  "Mo & Krill": {
+   "id": 18,
+   "abilities": {
+    "Yellow Canary": "citadel_weapon_digger_set",
+    "Melee": "ability_melee_digger",
+    "Scorn": "ability_intimidate",
+    "Burrow": "ability_burrow",
+    "Sand Blast": "ability_throw_sand",
+    "Combo": "ability_ult_combo"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/digger_sm.webp"
+  },
+  "Shiv": {
+   "id": 19,
+   "abilities": {
+    "Busted Flush": "citadel_weapon_shiv_alt",
+    "Melee": "citadel_ability_melee_shiv",
+    "Serrated Knives": "citadel_ability_shiv_dagger",
+    "Slice and Dice": "citadel_ability_shiv_dash",
+    "Bloodletting": "citadel_ability_shiv_defer_damage",
+    "Killing Blow": "citadel_ability_shiv_killing_blow"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_sm.webp"
+  },
+  "Ivy": {
+   "id": 20,
+   "abilities": {
+    "Protector's Hand": "citadel_weapon_tengu_set",
+    "Melee": "citadel_ability_melee_tengu",
+    "Entangling Thorns": "citadel_ability_tengu_urn",
+    "Kudzu Connection": "citadel_ability_tangotether",
+    "Stone Form": "citadel_ability_tengu_stone_form",
+    "Air Drop": "citadel_ability_tengu_airlift"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/tengu_sm.webp"
+  },
+  "Warden": {
+   "id": 25,
+   "abilities": {
+    "Freedom's Cost": "citadel_weapon_warden_set",
+    "Melee": "citadel_ability_melee_warden",
+    "Alchemical Flask": "ability_warden_crowd_control",
+    "Willpower": "ability_warden_high_alert",
+    "Binding Word": "ability_warden_lock_down",
+    "Last Stand": "ability_warden_riot_protocol"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/warden_sm.webp"
+  },
+  "Yamato": {
+   "id": 27,
+   "abilities": {
+    "Sister's Lament": "citadel_weapon_yamato_alt",
+    "Melee": "ability_melee_yamato",
+    "Power Slash": "citadel_ability_power_slash",
+    "Flying Slash": "citadel_ability_flying_strike",
+    "Crimson Slash": "citadel_ability_healing_slash",
+    "Shadow Transformation": "citadel_ability_infinity_slash"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/yamato_sm.webp"
+  },
+  "Lash": {
+   "id": 31,
+   "abilities": {
+    "Tale of The Tape": "citadel_weapon_lash_set",
+    "Melee": "ability_melee_lash",
+    "Ground Strike": "citadel_ability_lash_down_strike",
+    "Grapple": "citadel_ability_lash",
+    "Flog": "ability_lash_flog",
+    "Death Slam": "citadel_ability_lash_ultimate"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/lash_sm.webp"
+  },
+  "Viscous": {
+   "id": 35,
+   "abilities": {
+    "Deep Sea Interpreter": "citadel_weapon_viscous_set_2",
+    "Melee": "ability_melee_viscous",
+    "Splatter": "viscous_goo_grenade",
+    "The Cube": "viscous_restorative_goo",
+    "Puddle Punch": "viscous_telepunch",
+    "Goo Ball": "viscous_goo_bowling_ball"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/viscous_sm.webp"
+  },
+  "Pocket": {
+   "id": 50,
+   "abilities": {
+    "The Black Sheep": "citadel_weapon_synth_set",
+    "Melee": "citadel_ability_melee_genericperson",
+    "Barrage": "synth_barrage",
+    "Flying Cloak": "synth_plasma_flux",
+    "Enchanter's Satchel": "synth_pulse",
+    "Affliction": "synth_affliction"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_sm.webp"
+  },
+  "Mirage": {
+   "id": 52,
+   "abilities": {
+    "Promises Kept": "citadel_weapon_mirage_set",
+    "Melee": "ability_melee_mirage",
+    "Fire Scarabs": "mirage_fire_beetles",
+    "Dust Devil": "mirage_tornado",
+    "Djinn's Mark": "mirage_sand_phantom",
+    "Traveler": "mirage_teleport"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_sm.webp"
+  },
+  "Vyper": {
+   "id": 58,
+   "abilities": {
+    "The Rattler": "citadel_weapon_viper_set",
+    "Melee": "ability_melee_viper",
+    "Screwjab Dagger": "ability_viper_debuffdagger",
+    "Lethal Venom": "ability_viper_venom",
+    "Slither": "ability_viper_snakedash",
+    "Petrifying Bola": "ability_viper_petrifybola"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kali_sm.webp"
+  },
+  "Sinclair": {
+   "id": 60,
+   "abilities": {
+    "The Prestige": "citadel_weapon_magician_set",
+    "Melee": "ability_melee_magician",
+    "Vexing Bolt": "ability_magician_magicbolt",
+    "Spectral Assistant": "ability_magician_cloneturret",
+    "Rabbit Hex": "ability_magician_animalhexarea",
+    "Audience Participation": "ability_magician_copyult"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_sm.webp"
+  },
+  "Mina": {
+   "id": 63,
+   "abilities": {
+    "New Money": "citadel_weapon_vampirebat_set",
+    "Melee": "ability_melee_vampirebat",
+    "Rake": "ability_vampirebat_steallife",
+    "Sanguine Retreat": "ability_vampirebat_batblink",
+    "Love Bites": "ability_vampirebat_lovebites",
+    "Nox Nostra": "ability_vampirebat_batswarm"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_sm.webp"
+  },
+  "Drifter": {
+   "id": 64,
+   "abilities": {
+    "Crimson Grasp": "citadel_weapon_drifter_set",
+    "Melee": "ability_melee_drifter",
+    "Rend": "drifter_blood_blast",
+    "Stalker's Mark": "drifter_shadow_mark",
+    "Bloodscent": "ability_drifter_hunger",
+    "Eternal Night": "drifter_darkness"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/drifter_sm.webp"
+  },
+  "Venator": {
+   "id": 65,
+   "abilities": {
+    "51:20": "citadel_weapon_priest_set",
+    "Melee": "ability_melee_priest",
+    "Consecrating Grenade": "ability_priest_flashbang",
+    "Gutshot": "ability_priest_knockback",
+    "Hex-Lined Snap Trap": "ability_priest_beartrap",
+    "Ira Domini": "ability_priest_weaponswap"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/priest_sm.webp"
+  },
+  "Victor": {
+   "id": 66,
+   "abilities": {
+    "Memento Mori": "citadel_weapon_frank_set2",
+    "Melee": "ability_melee_frank",
+    "Pain Battery": "ability_frank_shocktarget2",
+    "Jumpstart": "ability_frank_selfzap",
+    "Aura of Suffering": "ability_frank_painaura",
+    "Shocking Reanimation": "ability_frank_revive"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_sm.webp"
+  },
+  "Paige": {
+   "id": 67,
+   "abilities": {
+    "Chapter's End": "citadel_weapon_bookworm_set2",
+    "Melee": "ability_melee_bookworm",
+    "Bookwyrm": "ability_bookworm_dragonfire",
+    "Plot Armor": "ability_bookworm_knightbarrier",
+    "Captivating Read": "ability_bookworm_aoemagic",
+    "Rallying Charge": "ability_bookworm_knightcharge"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_sm.webp"
+  },
+  "The Doorman": {
+   "id": 69,
+   "abilities": {
+    "Service With A Smile": "citadel_weapon_doorman_set",
+    "Melee": "ability_melee_doorman",
+    "Call Bell": "ability_doorman_bomb",
+    "Doorway": "ability_doorman_doorway",
+    "Luggage Cart": "ability_doorman_luggage_cart",
+    "Hotel Guest": "ability_doorman_hotel"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_sm.webp"
+  },
+  "Billy": {
+   "id": 72,
+   "abilities": {
+    "Biquette": "citadel_weapon_punkgoat_set",
+    "Melee": "ability_melee_punkgoat",
+    "Bashdown": "ability_punkgoat_ult",
+    "Rising Ram": "ability_punkgoat_goatflip",
+    "Blasted": "ability_punkgoat_blasted",
+    "Chain Gang": "ability_punkgoat_tether",
+    "ability_punkgoat_slide": "ability_punkgoat_slide"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/punkgoat_sm.webp"
+  },
+  "Graves": {
+   "id": 76,
+   "abilities": {
+    "The Teacher": "citadel_weapon_necro_set",
+    "Melee": "ability_melee_necro",
+    "Jar of Dead": "ability_necro_hauntingskull",
+    "Grasping Hands": "ability_necro_zombiewall",
+    "Essence Theft": "ability_necro_fear",
+    "Borrowed Decree": "ability_necro_gravestone"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_sm.webp"
+  },
+  "Apollo": {
+   "id": 77,
+   "abilities": {
+    "Pride of Ixia": "citadel_weapon_fencer_set",
+    "Melee": "ability_melee_fencer",
+    "Disengaging Sigil": "ability_fencer_throwblade",
+    "Riposte": "ability_fencer_riposte",
+    "Flawless Advance": "ability_fencer_lunge",
+    "Itani Lo Sahn": "ability_fencer_ultimate"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/fencer_sm.webp"
+  },
+  "Deadman Danny": {
+   "id": 78,
+   "abilities": {
+    "Chimera Peace Bringer": "ability_deadpack_primary_weapon_charge",
+    "Melee": "ability_melee_deadpack",
+    "Strix Salvo": "ability_deadpack_chargeblast",
+    "Chimera Mk1": "ability_deadpack_rocketeer",
+    "Jettison Fuel": "ability_deadpack_flamethrower",
+    "Close The Deal": "ability_deadpack_ultimate",
+    "ability_deadpack_zip_line": "ability_deadpack_zip_line"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/deadpack_sm.webp"
+  },
+  "Rem": {
+   "id": 79,
+   "abilities": {
+    "Gun Damage": "ability_familiar_primary_weapon_bubblegun",
+    "Melee": "ability_melee_familiar",
+    "Pillow Toss": "ability_familiar_ability02",
+    "Tag Along": "ability_familiar_attach",
+    "Lil Helpers": "ability_familiar_helpinghands",
+    "Naptime": "ability_familiar_ability01"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/familiar_sm.webp"
+  },
+  "Silver": {
+   "id": 80,
+   "abilities": {
+    "Hair of the Dog": "citadel_weapon_werewolf_rifle",
+    "Melee": "ability_melee_werewolf",
+    "Slam Fire": "ability_werewolf_unloadgun",
+    "Boot Kick": "ability_werewolf_kickflip",
+    "Entangling Bola": "ability_werewolf_netshot",
+    "Lycan Curse": "ability_werewolf_transformation"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/werewolf_sm.webp"
+  },
+  "Celeste": {
+   "id": 81,
+   "abilities": {
+    "Carny Life": "citadel_weapon_unicorn_set",
+    "Melee": "ability_melee_unicorn",
+    "Light Eater": "ability_unicorn_radiantblast",
+    "Dazzling Trick": "ability_unicorn_prismaticguard",
+    "Radiant Daggers": "ability_unicorn_luminousstrike",
+    "Shining Wonder": "ability_unicorn_dazzlingorb"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/unicorn_sm.webp"
+  },
+  "Rat King": {
+   "id": 84,
+   "abilities": {
+    "Sovereign's Decree": "citadel_weapon_ratking_set",
+    "Melee": "ability_melee_ratking",
+    "Scrap Grenade": "ability_ratking_scrap_grenade",
+    "Rat Swarm": "ability_ratking_ratnibble",
+    "Royal Pestments": "ability_ratking_ratarmor",
+    "Rule, Ratannia!": "ability_ratking_standard_bearer",
+    "Jump": "citadel_ability_jump_ratking"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_sm.webp"
+  },
+  "Solomon": {
+   "id": 85,
+   "abilities": {
+    "Alekhine's Gun": "citadel_weapon_chessmaster_shotgun",
+    "Melee": "ability_melee_chessmaster",
+    "Setup Bishop": "ability_chessmaster_throwbishop",
+    "Kingside Knight": "ability_chessmaster_knightbuff",
+    "Rook Battery": "ability_chessmaster_forkpiece",
+    "Develop Queen": "ability_chessmaster_queen"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chessmaster_sm.webp"
+  },
+  "Violet": {
+   "id": 86,
+   "abilities": {
+    "Creative Solutions": "citadel_weapon_artist_set",
+    "Melee": "ability_melee_artist",
+    "Living Ink": "ability_artist_homingbrush",
+    "Flow State": "ability_artist_rollingprojectile",
+    "Still Life": "ability_artist_tether",
+    "Abstract Landscape": "ability_artist_bamboogrove"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/artist_sm.webp"
+  },
+  "Nurse Harrow": {
+   "id": 87,
+   "abilities": {
+    "Code Blue": "citadel_weapon_nurse_set",
+    "Melee": "ability_melee_nurse",
+    "Leech Therapy": "ability_nurse_leech_therapy",
+    "Wretched Vapors": "ability_nurse_adrenaline_rush",
+    "Healing Needles": "ability_nurse_healing_needles",
+    "Lurking Terrors": "ability_nurse_fear"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/nurse_sm.webp"
+  },
+  "Baba": {
+   "id": 88,
+   "abilities": {
+    "Bunko-Night Special": "citadel_weapon_baba_set",
+    "Melee": "ability_melee_baba",
+    "Threadsap": "ability_baba_bubbling_brew",
+    "Granny Long Legs": "ability_baba_bench_run",
+    "Baba's Brew": "ability_baba_hexing_brew",
+    "Feed The Birds": "ability_baba_ultimate_2"
+   },
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_sm.webp"
+  }
+ },
+ "items": {
+  "Extended Magazine": {
+   "id": 1548066885,
+   "class_name": "upgrade_clip_size",
+   "tier": 1,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/basic_magazine.webp"
+  },
+  "Monster Rounds": {
+   "id": 1009965641,
+   "class_name": "upgrade_non_player_bonus",
+   "tier": 1,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/monster_rounds.webp"
+  },
+  "Cultist Sacrifice": {
+   "id": 709540378,
+   "class_name": "upgrade_non_player_bonus_sacrifice",
+   "tier": 3,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/cultist_sacrifice.webp"
+  },
+  "Tesla Bullets": {
+   "id": 811521119,
+   "class_name": "upgrade_chain_lightning",
+   "tier": 3,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/tesla_bullets.webp"
+  },
+  "Capacitor": {
+   "id": 710436191,
+   "class_name": "upgrade_capacitor",
+   "tier": 4,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/capacitor.webp"
+  },
+  "Hollow Point": {
+   "id": 2678489038,
+   "class_name": "upgrade_hollow_point_rounds",
+   "tier": 3,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/hollow_point.webp"
+  },
+  "Opening Rounds": {
+   "id": 2064029594,
+   "class_name": "upgrade_pristine_emblem",
+   "tier": 2,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/opening_rounds.webp"
+  },
+  "High-Velocity Rounds": {
+   "id": 3077079169,
+   "class_name": "upgrade_high_velocity_mag",
+   "tier": 1,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/high_velocity_rounds.webp"
+  },
+  "Melee Lifesteal": {
+   "id": 1437614329,
+   "class_name": "upgrade_lifestrike_gauntlets",
+   "tier": 1,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/melee_lifesteal.webp"
+  },
+  "Rebuttal": {
+   "id": 4204808176,
+   "class_name": "upgrade_melee_rebuttal",
+   "tier": 1,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/rebuttal.webp"
+  },
+  "Counterspell": {
+   "id": 1414025773,
+   "class_name": "upgrade_counterspell",
+   "tier": 3,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/counterspell.webp"
+  },
+  "Weighted Shots": {
+   "id": 3791587546,
+   "class_name": "upgrade_weighted_shots",
+   "tier": 3,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/weighted_shots.webp"
+  },
+  "Close Quarters": {
+   "id": 1342610602,
+   "class_name": "upgrade_close_range",
+   "tier": 1,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/close_quarters.webp"
+  },
+  "Long Range": {
+   "id": 3331811235,
+   "class_name": "upgrade_long_range",
+   "tier": 2,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/long_range.webp"
+  },
+  "Slowing Bullets": {
+   "id": 393974127,
+   "class_name": "upgrade_slowing_bullets",
+   "tier": 2,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/slowing_bullets.webp"
+  },
+  "Inhibitor": {
+   "id": 2037039379,
+   "class_name": "upgrade_inhibitor",
+   "tier": 4,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/inhibitor.webp"
+  },
+  "Spirit Shredder": {
+   "id": 1144549437,
+   "class_name": "upgrade_tech_defense_shredders",
+   "tier": 2,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spirit_shredder_bullets.webp"
+  },
+  "Heroic Aura": {
+   "id": 2108215830,
+   "class_name": "upgrade_dps_aura",
+   "tier": 3,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/heroic_aura.webp"
+  },
+  "Silence Wave": {
+   "id": 619484391,
+   "class_name": "upgrade_targeted_silence",
+   "tier": 3,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/silence_glyph.webp"
+  },
+  "Silencer": {
+   "id": 1113837674,
+   "class_name": "upgrade_proc_silence",
+   "tier": 4,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/silencer.webp"
+  },
+  "Berserker": {
+   "id": 1414319208,
+   "class_name": "upgrade_berserker",
+   "tier": 3,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/berserker.webp"
+  },
+  "Frenzy": {
+   "id": 339443430,
+   "class_name": "upgrade_fervor",
+   "tier": 4,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/frenzy.webp"
+  },
+  "Siphon Bullets": {
+   "id": 1282141666,
+   "class_name": "upgrade_siphon_bullets",
+   "tier": 4,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/siphon_bullets.webp"
+  },
+  "Headshot Booster": {
+   "id": 2010028405,
+   "class_name": "upgrade_headshot_booster",
+   "tier": 1,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/headshot_booster.webp"
+  },
+  "Weakening Headshot": {
+   "id": 1770441818,
+   "class_name": "upgrade_headshot_booster2",
+   "tier": 2,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/weakening_headshot.webp"
+  },
+  "Sharpshooter": {
+   "id": 2152872419,
+   "class_name": "upgrade_sharpshooter",
+   "tier": 3,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/sharp_shooter.webp"
+  },
+  "Headhunter": {
+   "id": 4053935515,
+   "class_name": "upgrade_headhunter",
+   "tier": 3,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/headhunter.webp"
+  },
+  "Spirit Rend": {
+   "id": 4075861416,
+   "class_name": "upgrade_spellslinger_headshots",
+   "tier": 3,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spellslinger_headshots.webp"
+  },
+  "Crippling Headshot": {
+   "id": 3884003354,
+   "class_name": "upgrade_banshee_slugs",
+   "tier": 4,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/crippling_headshot.webp"
+  },
+  "Mystic Shot": {
+   "id": 395867183,
+   "class_name": "upgrade_crackshot",
+   "tier": 2,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/mystic_shot.webp"
+  },
+  "Lucky Shot": {
+   "id": 1396247347,
+   "class_name": "upgrade_critshot",
+   "tier": 4,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/lucky_shot.webp"
+  },
+  "Point Blank": {
+   "id": 2095565695,
+   "class_name": "upgrade_close_quarter_combat",
+   "tier": 3,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/point_blank.webp"
+  },
+  "Toxic Bullets": {
+   "id": 3696726732,
+   "class_name": "upgrade_toxic_bullets",
+   "tier": 3,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/toxic_bullets.webp"
+  },
+  "Ricochet": {
+   "id": 2480592370,
+   "class_name": "upgrade_ricochet",
+   "tier": 4,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/ricochet.webp"
+  },
+  "Extra Health": {
+   "id": 3633614685,
+   "class_name": "upgrade_health",
+   "tier": 1,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_health.webp"
+  },
+  "Bullet Lifesteal": {
+   "id": 499683006,
+   "class_name": "upgrade_vampire",
+   "tier": 2,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/bullet_lifesteal.webp"
+  },
+  "Debuff Reducer": {
+   "id": 1047818222,
+   "class_name": "upgrade_debuff_reducer",
+   "tier": 2,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/debuff_reducer.webp"
+  },
+  "Dispel Magic": {
+   "id": 3731635960,
+   "class_name": "upgrade_reduce_debuff_duration",
+   "tier": 3,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/debuff_remover.webp"
+  },
+  "Spirit Resilience": {
+   "id": 2163598980,
+   "class_name": "upgrade_tech_purge",
+   "tier": 3,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_resilience.webp"
+  },
+  "Bullet Resilience": {
+   "id": 3140772621,
+   "class_name": "upgrade_improved_bullet_armor",
+   "tier": 3,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/bullet_resilience.webp"
+  },
+  "Metal Skin": {
+   "id": 1378931225,
+   "class_name": "upgrade_metal_skin",
+   "tier": 3,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/metal_skin.webp"
+  },
+  "Healing Booster": {
+   "id": 2566692615,
+   "class_name": "upgrade_healing_booster",
+   "tier": 2,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_booster.webp"
+  },
+  "Fortitude": {
+   "id": 3585132399,
+   "class_name": "upgrade_chonky",
+   "tier": 3,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/fortitude.webp"
+  },
+  "Leech": {
+   "id": 865846625,
+   "class_name": "upgrade_damage_recycler",
+   "tier": 4,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/leech.webp"
+  },
+  "Sprint Boots": {
+   "id": 3399065363,
+   "class_name": "upgrade_sprint_booster",
+   "tier": 1,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/sprint_boots.webp"
+  },
+  "Trophy Collector": {
+   "id": 3074274290,
+   "class_name": "upgrade_trophy_collector",
+   "tier": 2,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/trophy_collector.webp"
+  },
+  "Enduring Speed": {
+   "id": 2447176615,
+   "class_name": "upgrade_cardio_calibrator",
+   "tier": 2,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/enduring_speed.webp"
+  },
+  "Stamina Mastery": {
+   "id": 334300056,
+   "class_name": "upgrade_superior_stamina",
+   "tier": 3,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/stamina_mastery.webp"
+  },
+  "Rapid Rounds": {
+   "id": 668299740,
+   "class_name": "upgrade_rapid_rounds",
+   "tier": 1,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/rapid_rounds.webp"
+  },
+  "Extra Stamina": {
+   "id": 4139877411,
+   "class_name": "upgrade_improved_stamina",
+   "tier": 1,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_stamina.webp"
+  },
+  "Hunter's Aura": {
+   "id": 2481177645,
+   "class_name": "upgrade_bullet_armor_reduction_aura",
+   "tier": 3,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/hunters_aura.webp"
+  },
+  "Grit": {
+   "id": 1672893796,
+   "class_name": "upgrade_grit",
+   "tier": 1,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/grit.webp"
+  },
+  "Weapon Shielding": {
+   "id": 805079544,
+   "class_name": "upgrade_weapon_shielding",
+   "tier": 2,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/weapon_shielding.webp"
+  },
+  "Spirit Shielding": {
+   "id": 112198670,
+   "class_name": "upgrade_spirit_bubble",
+   "tier": 2,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_shielding.webp"
+  },
+  "Battle Vest": {
+   "id": 1235347618,
+   "class_name": "upgrade_regenerating_bullet_shield",
+   "tier": 2,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/battle_vest.webp"
+  },
+  "Enchanter's Emblem": {
+   "id": 3970837787,
+   "class_name": "upgrade_magic_shield",
+   "tier": 2,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/enchanters_emblem.webp"
+  },
+  "Extra Spirit": {
+   "id": 968099481,
+   "class_name": "upgrade_improved_spirit",
+   "tier": 1,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_spirit.webp"
+  },
+  "Mystic Regeneration": {
+   "id": 1439347412,
+   "class_name": "upgrade_mystic_regeneration",
+   "tier": 1,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_regen.webp"
+  },
+  "Improved Spirit": {
+   "id": 7409189,
+   "class_name": "upgrade_soaring_spirit",
+   "tier": 2,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp"
+  },
+  "Spiritual Overflow": {
+   "id": 2226497419,
+   "class_name": "upgrade_tech_overflow",
+   "tier": 4,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spiritual_overflow.webp"
+  },
+  "Return Fire": {
+   "id": 3361075077,
+   "class_name": "upgrade_return_fire",
+   "tier": 2,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/return_fire.webp"
+  },
+  "Greater Expansion": {
+   "id": 1193964439,
+   "class_name": "upgrade_tech_range",
+   "tier": 3,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/greater_expansion.webp"
+  },
+  "Mystic Expansion": {
+   "id": 754480263,
+   "class_name": "upgrade_magic_reach",
+   "tier": 1,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp"
+  },
+  "Extra Charge": {
+   "id": 3776945997,
+   "class_name": "upgrade_extra_charge",
+   "tier": 1,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_charge.webp"
+  },
+  "Spirit Lifesteal": {
+   "id": 876563814,
+   "class_name": "upgrade_health_stealing_magic",
+   "tier": 2,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_lifesteal.webp"
+  },
+  "Bullet Resist Shredder": {
+   "id": 2971868509,
+   "class_name": "upgrade_bullet_resist_shredder",
+   "tier": 2,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/bullet_resist_shredder.webp"
+  },
+  "Mystic Reverb": {
+   "id": 3577481646,
+   "class_name": "upgrade_mystic_reverb",
+   "tier": 4,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reverb.webp"
+  },
+  "Mystic Burst": {
+   "id": 1998374645,
+   "class_name": "upgrade_magic_burst",
+   "tier": 1,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_burst.webp"
+  },
+  "Tankbuster": {
+   "id": 2121044373,
+   "class_name": "upgrade_magic_shock",
+   "tier": 3,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/tankbuster.webp"
+  },
+  "Mystic Vulnerability": {
+   "id": 2081037738,
+   "class_name": "upgrade_magic_vulnerability",
+   "tier": 2,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_vulnerability.webp"
+  },
+  "Healbane": {
+   "id": 2603935618,
+   "class_name": "upgrade_healbane",
+   "tier": 2,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healbane.webp"
+  },
+  "Mystic Slow": {
+   "id": 1102081447,
+   "class_name": "upgrade_magic_slow",
+   "tier": 2,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_slow.webp"
+  },
+  "Escalating Exposure": {
+   "id": 3005970438,
+   "class_name": "upgrade_escalating_exposure",
+   "tier": 4,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/escalating_exposure.webp"
+  },
+  "Rapid Recharge": {
+   "id": 787198704,
+   "class_name": "upgrade_rapid_recharge",
+   "tier": 3,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rapid_recharge.webp"
+  },
+  "Omnicharge Signet": {
+   "id": 424779525,
+   "class_name": "upgrade_omnicharge_pendant",
+   "tier": 5,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/omnicharge_pendant.webp"
+  },
+  "Compress Cooldown": {
+   "id": 380806748,
+   "class_name": "upgrade_magic_tempo",
+   "tier": 2,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_cooldown.webp"
+  },
+  "Superior Cooldown": {
+   "id": 3261353684,
+   "class_name": "upgrade_cooldown_reduction",
+   "tier": 3,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp"
+  },
+  "Transcendent Cooldown": {
+   "id": 915014646,
+   "class_name": "upgrade_transcendent_cooldown",
+   "tier": 4,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/transcendent_cooldown.webp"
+  },
+  "Slowing Hex": {
+   "id": 1813726886,
+   "class_name": "upgrade_containment",
+   "tier": 2,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/slowing_hex.webp"
+  },
+  "Spirit Sap": {
+   "id": 1219329868,
+   "class_name": "upgrade_spirit_sap",
+   "tier": 2,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_sap.webp"
+  },
+  "Focus Lens": {
+   "id": 2142980412,
+   "class_name": "upgrade_focus_lens",
+   "tier": 4,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/focus_lens.webp"
+  },
+  "Rusted Barrel": {
+   "id": 2922054143,
+   "class_name": "upgrade_withering_whip",
+   "tier": 1,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rusted_barrel.webp"
+  },
+  "Disarming Hex": {
+   "id": 2061878743,
+   "class_name": "upgrade_greater_withering_whip",
+   "tier": 3,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/disarming_hex.webp"
+  },
+  "Rescue Beam": {
+   "id": 1804594021,
+   "class_name": "upgrade_rescue_beam",
+   "tier": 3,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/rescue_beam.webp"
+  },
+  "Decay": {
+   "id": 3144988365,
+   "class_name": "upgrade_rupture",
+   "tier": 3,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/decay.webp"
+  },
+  "Scourge": {
+   "id": 2417568017,
+   "class_name": "upgrade_discord",
+   "tier": 4,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/scourge.webp"
+  },
+  "Knockdown": {
+   "id": 1254091416,
+   "class_name": "upgrade_target_stun",
+   "tier": 3,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/knockdown.webp"
+  },
+  "Phantom Strike": {
+   "id": 1371725689,
+   "class_name": "upgrade_phantom_strike",
+   "tier": 4,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/phantom_strike.webp"
+  },
+  "Warp Stone": {
+   "id": 3270001687,
+   "class_name": "upgrade_warp_stone",
+   "tier": 3,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/warp_stone.webp"
+  },
+  "Vortex Web": {
+   "id": 1152158042,
+   "class_name": "upgrade_aoe_root",
+   "tier": 4,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/vortex_web.webp"
+  },
+  "Refresher": {
+   "id": 677738769,
+   "class_name": "upgrade_ability_refresher",
+   "tier": 4,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/refresher.webp"
+  },
+  "Echo Shard": {
+   "id": 630839635,
+   "class_name": "upgrade_ability_power_shard",
+   "tier": 4,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/echo_shard.webp"
+  },
+  "Torment Pulse": {
+   "id": 395944548,
+   "class_name": "upgrade_tech_damage_pulse",
+   "tier": 3,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/torment_pulse.webp"
+  },
+  "Cheat Death": {
+   "id": 3361811174,
+   "class_name": "upgrade_cheat_death",
+   "tier": 4,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/cheat_death.webp"
+  },
+  "Shadow Weave": {
+   "id": 1798666702,
+   "class_name": "upgrade_cloaking_device_active",
+   "tier": 3,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/shadow_weave.webp"
+  },
+  "Majestic Leap": {
+   "id": 600033864,
+   "class_name": "upgrade_rocket_booster",
+   "tier": 3,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/majestic_leap.webp"
+  },
+  "Healing Nova": {
+   "id": 2956256701,
+   "class_name": "upgrade_health_nova",
+   "tier": 3,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_nova.webp"
+  },
+  "Restorative Locket": {
+   "id": 2059712766,
+   "class_name": "upgrade_restorative_locket",
+   "tier": 2,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/restorative_locket.webp"
+  },
+  "Healing Rite": {
+   "id": 1710079648,
+   "class_name": "upgrade_health_stimpak",
+   "tier": 1,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_rite.webp"
+  },
+  "Shrink Ray": {
+   "id": 4121584236,
+   "class_name": "upgrade_shrink_ray",
+   "tier": 5,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/shrink_ray.webp"
+  },
+  "Infuser": {
+   "id": 1797283378,
+   "class_name": "upgrade_infuser",
+   "tier": 4,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/infuser.webp"
+  },
+  "Guardian Ward": {
+   "id": 857669956,
+   "class_name": "upgrade_guardian_ward",
+   "tier": 2,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/guardian_ward.webp"
+  },
+  "Divine Barrier": {
+   "id": 1662311306,
+   "class_name": "upgrade_divine_barrier",
+   "tier": 4,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/divine_barrier.webp"
+  },
+  "Alchemical Fire": {
+   "id": 1932939246,
+   "class_name": "upgrade_thermal_detonator",
+   "tier": 3,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/alchemical_fire.webp"
+  },
+  "Blood Tribute": {
+   "id": 989206714,
+   "class_name": "upgrade_blood_tribute",
+   "tier": 3,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/blood_tribute.webp"
+  },
+  "Fleetfoot": {
+   "id": 3403085434,
+   "class_name": "upgrade_fleetfoot_boots",
+   "tier": 2,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/fleetfoot.webp"
+  },
+  "Kinetic Dash": {
+   "id": 3977876567,
+   "class_name": "upgrade_kinetic_sash",
+   "tier": 2,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/kinetic_dash.webp"
+  },
+  "Arcane Surge": {
+   "id": 1150006784,
+   "class_name": "upgrade_arcane_surge",
+   "tier": 2,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/arcane_surge.webp"
+  },
+  "Unstoppable": {
+   "id": 3357231760,
+   "class_name": "upgrade_unstoppable",
+   "tier": 4,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/unstoppable.webp"
+  },
+  "Colossus": {
+   "id": 2407781327,
+   "class_name": "upgrade_colossus",
+   "tier": 4,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/colossus.webp"
+  },
+  "Cold Front": {
+   "id": 1976391348,
+   "class_name": "upgrade_cold_front",
+   "tier": 2,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/cold_front.webp"
+  },
+  "Arctic Blast": {
+   "id": 3812615317,
+   "class_name": "upgrade_arctic_blast",
+   "tier": 4,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/arctic_blast.webp"
+  },
+  "Ethereal Shift": {
+   "id": 2533252781,
+   "class_name": "upgrade_self_bubble",
+   "tier": 4,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/ethereal_shift.webp"
+  },
+  "Cursed Relic": {
+   "id": 2617435668,
+   "class_name": "upgrade_glitch",
+   "tier": 4,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/curse.webp"
+  },
+  "Duration Extender": {
+   "id": 2951612397,
+   "class_name": "upgrade_arcane_extension",
+   "tier": 2,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/duration_extender.webp"
+  },
+  "Superior Duration": {
+   "id": 2717651715,
+   "class_name": "upgrade_imbued_duration_extender",
+   "tier": 3,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp"
+  },
+  "Glass Cannon": {
+   "id": 365620721,
+   "class_name": "upgrade_glass_cannon",
+   "tier": 4,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/glass_cannon.webp"
+  },
+  "Fury Trance": {
+   "id": 1409190604,
+   "class_name": "upgrade_fury_trance",
+   "tier": 3,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/fury_trance.webp"
+  },
+  "Vampiric Burst": {
+   "id": 1055679805,
+   "class_name": "upgrade_surging_power",
+   "tier": 4,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/vampiric_burst.webp"
+  },
+  "Lifestrike": {
+   "id": 1252627263,
+   "class_name": "upgrade_boxing_glove",
+   "tier": 3,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/lifestrike.webp"
+  },
+  "Spirit Strike": {
+   "id": 465043967,
+   "class_name": "upgrade_acolytes_glove",
+   "tier": 1,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_strike.webp"
+  },
+  "Spirit Snatch": {
+   "id": 3190916303,
+   "class_name": "upgrade_spirit_snatch",
+   "tier": 3,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_snatch.webp"
+  },
+  "Melee Charge": {
+   "id": 26002154,
+   "class_name": "upgrade_melee_charge",
+   "tier": 2,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/melee_charge.webp"
+  },
+  "Crushing Fists": {
+   "id": 800008313,
+   "class_name": "upgrade_crushing_fists",
+   "tier": 4,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/crushing_fists.webp"
+  },
+  "Diviner's Kevlar": {
+   "id": 2820116164,
+   "class_name": "upgrade_diviners_kevlar",
+   "tier": 4,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/diviners_kevlar.webp"
+  },
+  "Radiant Regeneration": {
+   "id": 2947183272,
+   "class_name": "upgrade_resonant_healing",
+   "tier": 3,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/radiant_regeneration.webp"
+  },
+  "Boundless Spirit": {
+   "id": 2519598785,
+   "class_name": "upgrade_boundless_spirit",
+   "tier": 4,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp"
+  },
+  "Burst Fire": {
+   "id": 2739107182,
+   "class_name": "upgrade_burst_fire",
+   "tier": 3,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/burst_fire.webp"
+  },
+  "Extra Regen": {
+   "id": 2829638276,
+   "class_name": "upgrade_endurance",
+   "tier": 1,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp"
+  },
+  "Surge of Power": {
+   "id": 1292979587,
+   "class_name": "upgrade_magic_storm",
+   "tier": 3,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/surge_of_power.webp"
+  },
+  "Suppressor": {
+   "id": 1925087134,
+   "class_name": "upgrade_suppressor",
+   "tier": 2,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/suppressor.webp"
+  },
+  "Quicksilver Reload": {
+   "id": 84321454,
+   "class_name": "upgrade_quick_silver",
+   "tier": 2,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/quicksilver_reload.webp"
+  },
+  "Mercurial Magnum": {
+   "id": 3919289022,
+   "class_name": "upgrade_ethereal_bullets",
+   "tier": 4,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mercurial_magnum.webp"
+  },
+  "Intensifying Magazine": {
+   "id": 2407033488,
+   "class_name": "upgrade_intensifying_clip",
+   "tier": 2,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/intensifying_magazine.webp"
+  },
+  "Escalating Resilience": {
+   "id": 2463960640,
+   "class_name": "upgrade_reinforcing_casings",
+   "tier": 3,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/escalating_resilience.webp"
+  },
+  "Swift Striker": {
+   "id": 4104549924,
+   "class_name": "upgrade_blitz_bullets",
+   "tier": 2,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/swift_striker.webp"
+  },
+  "Veil Walker": {
+   "id": 865958998,
+   "class_name": "upgrade_veil_walker",
+   "tier": 3,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/veil_walker.webp"
+  },
+  "Reactive Barrier": {
+   "id": 1644605047,
+   "class_name": "upgrade_vex_barrier",
+   "tier": 2,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/reactive_barrier.webp"
+  },
+  "Indomitable": {
+   "id": 951866250,
+   "class_name": "upgrade_auto_cleanse",
+   "tier": 4,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/indomitable.webp"
+  },
+  "Restorative Shot": {
+   "id": 3862866912,
+   "class_name": "upgrade_medic_bullets",
+   "tier": 1,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/restorative_shot.webp"
+  },
+  "Titanic Magazine": {
+   "id": 2356412290,
+   "class_name": "upgrade_titan_round",
+   "tier": 2,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/titanic_magazine.webp"
+  },
+  "Split Shot": {
+   "id": 3647584222,
+   "class_name": "upgrade_split_shot",
+   "tier": 2,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/split_shot.webp"
+  },
+  "Active Reload": {
+   "id": 381961617,
+   "class_name": "upgrade_active_reload",
+   "tier": 2,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/active_reload.webp"
+  },
+  "Magic Carpet": {
+   "id": 2800629741,
+   "class_name": "upgrade_magic_carpet",
+   "tier": 4,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/magic_carpet.webp"
+  },
+  "Spirit Burn": {
+   "id": 343572757,
+   "class_name": "upgrade_spirit_burn",
+   "tier": 4,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_burn.webp"
+  },
+  "Lightning Scroll": {
+   "id": 493591231,
+   "class_name": "upgrade_ultimate_burst",
+   "tier": 4,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/lightning_scroll.webp"
+  },
+  "Witchmail": {
+   "id": 3028234315,
+   "class_name": "upgrade_absorbing_armor",
+   "tier": 4,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/witchmail.webp"
+  },
+  "Healing Tempo": {
+   "id": 1427630806,
+   "class_name": "upgrade_healbuff",
+   "tier": 4,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_tempo.webp"
+  },
+  "Armor Piercer": {
+   "id": 673001892,
+   "class_name": "upgrade_aprounds",
+   "tier": 4,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/armor_piercing_rounds.webp"
+  },
+  "Infinite Rounds": {
+   "id": 3269957497,
+   "class_name": "upgrade_infinite_rounds",
+   "tier": 5,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/infinite_rounds.webp"
+  },
+  "Plated Armor": {
+   "id": 3491236900,
+   "class_name": "upgrade_deflecting_armor",
+   "tier": 4,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/plated_armor.webp"
+  },
+  "Spellbreaker": {
+   "id": 1955841979,
+   "class_name": "upgrade_spellbreaker",
+   "tier": 4,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spellbreaker.webp"
+  },
+  "Juggernaut": {
+   "id": 1250307611,
+   "class_name": "upgrade_juggernaut",
+   "tier": 4,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/juggernaut.webp"
+  },
+  "Spellslinger": {
+   "id": 2221211450,
+   "class_name": "upgrade_enchanted_holsters",
+   "tier": 4,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spell_slinger.webp"
+  },
+  "Stalker": {
+   "id": 98582110,
+   "class_name": "upgrade_weapon_backstabber",
+   "tier": 2,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/backstabber.webp"
+  },
+  "Express Shot": {
+   "id": 690458959,
+   "class_name": "upgrade_express_shot",
+   "tier": 3,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/express_shot.webp"
+  },
+  "Seraphim Wings": {
+   "id": 1736094134,
+   "class_name": "upgrade_icarus_wings",
+   "tier": 5,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/icarus_wings.webp"
+  },
+  "Mystical Piano": {
+   "id": 2054088113,
+   "class_name": "upgrade_mystical_piano",
+   "tier": 5,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/mystical_piano.webp"
+  },
+  "Nullification Burst": {
+   "id": 3949773228,
+   "class_name": "upgrade_nullification_aura",
+   "tier": 5,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/nullification_aura.webp"
+  },
+  "Celestial Blessing": {
+   "id": 3729138568,
+   "class_name": "upgrade_celestial_guidance",
+   "tier": 5,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/celestial_guidance.webp"
+  },
+  "Eternal Gift": {
+   "id": 230297145,
+   "class_name": "upgrade_eternal_gift",
+   "tier": 5,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/eternal_gift.webp"
+  },
+  "Mystic Conduit": {
+   "id": 4050602737,
+   "class_name": "upgrade_patrons_blessing",
+   "tier": 5,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/patrons_blessing.webp"
+  },
+  "Haunting Shot": {
+   "id": 3568217437,
+   "class_name": "upgrade_eldritch_shot",
+   "tier": 5,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/eldritch_shot.webp"
+  },
+  "Cloak of Opportunity": {
+   "id": 3523480953,
+   "class_name": "upgrade_cloak_of_opportunity",
+   "tier": 5,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/cloak_of_opportunity.webp"
+  },
+  "Runed Gauntlets": {
+   "id": 64550694,
+   "class_name": "upgrade_runed_gauntlets",
+   "tier": 5,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/runed_gauntlets.webp"
+  },
+  "Electric Slippers": {
+   "id": 1825399334,
+   "class_name": "upgrade_electric_slippers",
+   "tier": 5,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/electric_slippers.webp"
+  },
+  "Prism Blast": {
+   "id": 1132564516,
+   "class_name": "upgrade_prism_blast",
+   "tier": 5,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/prism_blast.webp"
+  },
+  "Unstable Concoction": {
+   "id": 1558545403,
+   "class_name": "upgrade_unstable_concoction",
+   "tier": 5,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/unstable_concoction.webp"
+  },
+  "Frostbite Charm": {
+   "id": 2068250483,
+   "class_name": "upgrade_shivas_bracelet",
+   "tier": 5,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/frostbite.webp"
+  },
+  "Shadow Strike": {
+   "id": 2319629810,
+   "class_name": "upgrade_shadow_strike",
+   "tier": 5,
+   "slot": "vitality",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/brawl/shadow_strike.webp"
+  },
+  "Ballistic Enchantment": {
+   "id": 3294954488,
+   "class_name": "upgrade_bulletshredimbue",
+   "tier": 3,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/alchemical_seal.webp"
+  },
+  "Recharging Rush": {
+   "id": 1763073141,
+   "class_name": "upgrade_rechargingbullets",
+   "tier": 2,
+   "slot": "weapon",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/recharging_rounds.webp"
+  },
+  "Golden Goose Egg": {
+   "id": 2462046703,
+   "class_name": "upgrade_goose_egg",
+   "tier": 1,
+   "slot": "spirit",
+   "shopable": true,
+   "icon": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/goose_egg.webp"
+  }
+ },
+ "unowned_abilities": [
+  "Ambush",
+  "Astral Walk",
+  "Back Off!",
+  "Blessed Tac-Vest",
+  "Borrow Life",
+  "Captive Audience",
+  "Choking Incense",
+  "Close Doors",
+  "Crushing Leap",
+  "Develop Queen",
+  "Digging...",
+  "End the Curse",
+  "Escape Artist",
+  "Flame Imp",
+  "Frozen Shelter",
+  "Go For The Throat",
+  "Grand Finale!",
+  "Grit",
+  "Haunting Spectres",
+  "Hellfire Salvo",
+  "Hook Blade",
+  "Hop To Ally",
+  "Laser",
+  "Magnetic Flux",
+  "Mauling Leap",
+  "Melee",
+  "Misdirection",
+  "Nekomata Ward",
+  "On The Hunt",
+  "Patron",
+  "Patron Laser",
+  "Petrify",
+  "Potent Vapors",
+  "Pounce",
+  "Queen of Shadows",
+  "Rabbit Hex",
+  "Rocket Barrage",
+  "Rook Battery",
+  "Sekhmet's Spirit",
+  "Setup Bishop",
+  "Sleight of Hand",
+  "Soul Urn",
+  "Spectral Assistant",
+  "Spectral Silk",
+  "Squeezing In...",
+  "Static Charge",
+  "Sticky Bomb",
+  "Stomp",
+  "Tail Whack",
+  "Teargas Grenade",
+  "The Great Homunculus!",
+  "Wither & Die",
+  "Wrecking Ball",
+  "ability_artist_bamboogrove_trigger",
+  "ability_artist_rollingprojectile_trigger",
+  "ability_baba_hexing_brew_throw",
+  "ability_boho_ability04",
+  "ability_boho_bouncyprojectile",
+  "ability_boho_channeltether",
+  "ability_boho_damageshare",
+  "ability_boho_doublehit",
+  "ability_charged_bomb_throw",
+  "ability_death_tax",
+  "ability_druid_plant_branch_wall",
+  "ability_druid_plant_healing_tree",
+  "ability_druid_plant_invis_bush",
+  "ability_druid_plant_something",
+  "ability_fencer_riposte_target_select",
+  "ability_item_pickup_effects",
+  "ability_magician_magicbolt_trigger",
+  "ability_medic_trooper_heal",
+  "ability_melee_butcher",
+  "ability_nano_catform_pounce",
+  "ability_nano_catform_trigger",
+  "ability_nano_pounce_instant",
+  "ability_necro_killsummon_trigger",
+  "ability_necro_nukemap",
+  "ability_npc_shield",
+  "ability_perched_predator_trigger",
+  "ability_ratking_standard_bearer_trigger",
+  "ability_rolling_fireball",
+  "ability_skyrunner_ult",
+  "ability_trapper_fear1",
+  "ability_vampirebat_batblink_trigger",
+  "ability_vampirebat_batcloud",
+  "ability_viper_slide",
+  "ability_werewolf_hunt",
+  "ability_werewolf_passive",
+  "ability_werewolf_trackingbomb",
+  "ability_wrecking_ball_throw",
+  "cadence_ability_grandfinale",
+  "citadel_ability_chain_lightning",
+  "citadel_ability_charged_tackle",
+  "citadel_ability_fissure_wall_cancel",
+  "citadel_ability_fissure_wall_trigger",
+  "citadel_ability_melee_architect",
+  "citadel_ability_melee_butcher",
+  "citadel_ability_tangotether_trigger",
+  "citadel_ability_tier2boss_aoe_wave",
+  "citadel_ability_trooper_zip_line",
+  "gunslinger_rapid_fire",
+  "gunslinger_rocket_launcher",
+  "gunslinger_sleep_bomb",
+  "gunslinger_tenacity",
+  "seasonal_ability_eat_halloween_candy",
+  "synth_plasma_flux_trigger",
+  "vanguard_aoe_buff",
+  "yakuza_fealty",
+  "yakuza_gang_activity",
+  "yakuza_gang_activity_cancel",
+  "yakuza_shakedown",
+  "yakuza_summon_gangster",
+  "yakuza_teleport_to_gangster"
+ ]
+}
