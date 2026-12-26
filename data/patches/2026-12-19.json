@@ -1,0 +1,226 @@
+{
+ "id": "2026-12-19",
+ "title": "Street Brawl Hotfix - 12-19-2026",
+ "posted_at": "2026-12-20T04:47:53+00:00",
+ "kind": "patch",
+ "lines": [
+  {
+   "index": 0,
+   "section": "",
+   "depth": 0,
+   "text": "Street Brawl Hotfix:",
+   "parent": null
+  },
+  {
+   "index": 1,
+   "section": "",
+   "depth": 1,
+   "text": "Seraphim Wings: No longer grants damage reduction while in the air",
+   "parent": null
+  },
+  {
+   "index": 2,
+   "section": "",
+   "depth": 1,
+   "text": "Celestial Blessing: Cooldown increased from 30s to 40s",
+   "parent": null
+  },
+  {
+   "index": 3,
+   "section": "",
+   "depth": 1,
+   "text": "Celestial Blessing: Enhanced cooldown reduction reduced from -20s to -10s",
+   "parent": null
+  },
+  {
+   "index": 4,
+   "section": "",
+   "depth": 1,
+   "text": "Haunting Shot: Cooldown increased from 2.5s to 3s",
+   "parent": null
+  },
+  {
+   "index": 5,
+   "section": "",
+   "depth": 1,
+   "text": "Shadow Strike: Fixed spirit resist reduction not applying at all",
+   "parent": null
+  },
+  {
+   "index": 6,
+   "section": "",
+   "depth": 1,
+   "text": "Shadow Strike: Now applies on melee abilities",
+   "parent": null
+  },
+  {
+   "index": 7,
+   "section": "",
+   "depth": 1,
+   "text": "Shadow Strike: Now always empowers the next melee attack to deal the bonus, rather than only within the invisibility period",
+   "parent": null
+  },
+  {
+   "index": 8,
+   "section": "",
+   "depth": 1,
+   "text": "Electric Slippers: Can now slide uphill",
+   "parent": null
+  },
+  {
+   "index": 9,
+   "section": "",
+   "depth": 1,
+   "text": "Cursed Relic: Enhanced changed from +0.25s duration and -40s cooldown to +0.75s duration and -20s cooldown",
+   "parent": null
+  },
+  {
+   "index": 10,
+   "section": "",
+   "depth": 1,
+   "text": "Rescue Beam: Enhanced changed from -45s cooldown and +15% healing to +30% max health healing",
+   "parent": null
+  },
+  {
+   "index": 11,
+   "section": "",
+   "depth": 1,
+   "text": "Disarming Hex: Enhanced changed from -8s cooldown and -7% bullet resist to -15% bullet resist and +2s duration",
+   "parent": null
+  },
+  {
+   "index": 12,
+   "section": "",
+   "depth": 1,
+   "text": "Echo Shard: Enhanced version also reduces the additional imbued ability cooldown by -50%",
+   "parent": null
+  },
+  {
+   "index": 13,
+   "section": "",
+   "depth": 1,
+   "text": "Bebop: Sticky Bomb - Bonus damage on hit increased from 1% to 1.3%",
+   "parent": null
+  },
+  {
+   "index": 14,
+   "section": "",
+   "depth": 1,
+   "text": "Bebop: Sticky Bomb - Bonus damage on kill increased from 2.5% to 3.25%",
+   "parent": null
+  },
+  {
+   "index": 15,
+   "section": "",
+   "depth": 1,
+   "text": "Doorman: Doorway - Cooldown reduced from 45s to 30s",
+   "parent": null
+  },
+  {
+   "index": 16,
+   "section": "",
+   "depth": 1,
+   "text": "Graves: Borrowed Decree - Ghoul health reduced from 180 (+8 per boon) to 135 (+6 per boon)",
+   "parent": null
+  },
+  {
+   "index": 17,
+   "section": "",
+   "depth": 1,
+   "text": "Graves: Borrowed Decree - Cooldown increased from 140s to 200s",
+   "parent": null
+  },
+  {
+   "index": 18,
+   "section": "",
+   "depth": 1,
+   "text": "McGinnis: Mini Turret - Lifetime reduced from 35s to 20s",
+   "parent": null
+  },
+  {
+   "index": 19,
+   "section": "",
+   "depth": 1,
+   "text": "Mina: Rake - Heal per kill increased from 25 to 50",
+   "parent": null
+  },
+  {
+   "index": 20,
+   "section": "",
+   "depth": 1,
+   "text": "Mina: Nox Nostra - Starting bat count increased from 75 to 100",
+   "parent": null
+  },
+  {
+   "index": 21,
+   "section": "",
+   "depth": 1,
+   "text": "Paige: Bookwyrm - Radius reduced from 4m to 3m",
+   "parent": null
+  },
+  {
+   "index": 22,
+   "section": "",
+   "depth": 1,
+   "text": "Paige: Bookwyrm - Burn duration reduced from 3s to 1.5s",
+   "parent": null
+  },
+  {
+   "index": 23,
+   "section": "",
+   "depth": 1,
+   "text": "Rat King: Rat Swarm - Duration reduced from 6s to 4s",
+   "parent": null
+  },
+  {
+   "index": 24,
+   "section": "",
+   "depth": 1,
+   "text": "Rat King: Rule, Ratannia! - Cooldown increased from 180s to 200s",
+   "parent": null
+  },
+  {
+   "index": 25,
+   "section": "",
+   "depth": 1,
+   "text": "Rat King: Rule, Ratannia! - Duration reduced from 9s to 7s",
+   "parent": null
+  },
+  {
+   "index": 26,
+   "section": "",
+   "depth": 1,
+   "text": "Solomon: Setup Bishop - Move cooldown increased from 3s to 5s",
+   "parent": null
+  },
+  {
+   "index": 27,
+   "section": "",
+   "depth": 1,
+   "text": "Solomon: Setup Bishop - Tile steps reduced from 2 to 1",
+   "parent": null
+  }
+ ],
+ "content_hash": "40a3f94e6599020d",
+ "sources": [
+  {
+   "source": "steam",
+   "key": "1852363463743392",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463743392",
+   "posted_at": "2026-12-20T04:47:53+00:00"
+  }
+ ],
+ "revisions": [
+  {
+   "hash": "40a3f94e6599020d",
+   "seen_at": "2026-12-20T05:08:57.663787+00:00",
+   "source": "steam",
+   "line_count": 28
+  }
+ ],
+ "folded_into": null,
+ "kind_locked": false,
+ "game_version": 6913,
+ "game_version_basis": "no builds near the post; latest build before it",
+ "previous_version": 6912
+}

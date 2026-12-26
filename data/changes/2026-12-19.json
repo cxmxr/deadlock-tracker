@@ -1,0 +1,1783 @@
+{
+ "patch_id": "2026-12-19",
+ "title": "Street Brawl Hotfix - 12-19-2026",
+ "role": "current",
+ "hotfixes": [],
+ "from_version": 6912,
+ "to_version": 6965,
+ "catalog_version": 6965,
+ "generated_at": "2026-12-26T10:08:05.571680+00:00",
+ "overrides_applied": 0,
+ "summary": {
+  "lines": 27,
+  "labels": {
+   "changed": 9,
+   "nerf": 11,
+   "fix": 1,
+   "buff": 6
+  },
+  "labels_by_subject": {
+   "hero": {
+    "buff": 4,
+    "nerf": 8,
+    "changed": 3
+   },
+   "item": {
+    "changed": 6,
+    "nerf": 3,
+    "fix": 1,
+    "buff": 2
+   },
+   "general": {}
+  },
+  "heroes": {
+   "buffed": 3,
+   "nerfed": 4,
+   "changed": 1,
+   "unlisted change": 1
+  },
+  "items": {
+   "nerfed": 2,
+   "changed": 5,
+   "buffed": 2
+  },
+  "street_brawl_lines": 0,
+  "unlisted_entities": 1,
+  "confirmed_lines": "3/18",
+  "unresolved_subjects": []
+ },
+ "verdicts": {
+  "Baba": {
+   "subject_kind": "hero",
+   "subject": "Baba",
+   "verdict": "unlisted change",
+   "counts": {},
+   "reworked_abilities": [],
+   "silent": {
+    "changed": 1
+   }
+  },
+  "Bebop": {
+   "subject_kind": "hero",
+   "subject": "Bebop",
+   "verdict": "buffed",
+   "counts": {
+    "buff": 2
+   },
+   "reworked_abilities": [],
+   "silent": {}
+  },
+  "Celestial Blessing": {
+   "subject_kind": "item",
+   "subject": "Celestial Blessing",
+   "verdict": "nerfed",
+   "counts": {
+    "nerf": 2
+   },
+   "reworked_abilities": [],
+   "silent": {}
+  },
+  "Cursed Relic": {
+   "subject_kind": "item",
+   "subject": "Cursed Relic",
+   "verdict": "changed",
+   "counts": {
+    "changed": 1
+   },
+   "reworked_abilities": [],
+   "silent": {}
+  },
+  "Disarming Hex": {
+   "subject_kind": "item",
+   "subject": "Disarming Hex",
+   "verdict": "changed",
+   "counts": {
+    "changed": 1
+   },
+   "reworked_abilities": [],
+   "silent": {}
+  },
+  "Echo Shard": {
+   "subject_kind": "item",
+   "subject": "Echo Shard",
+   "verdict": "buffed",
+   "counts": {
+    "buff": 1
+   },
+   "reworked_abilities": [],
+   "silent": {}
+  },
+  "Electric Slippers": {
+   "subject_kind": "item",
+   "subject": "Electric Slippers",
+   "verdict": "buffed",
+   "counts": {
+    "buff": 1
+   },
+   "reworked_abilities": [],
+   "silent": {}
+  },
+  "Graves": {
+   "subject_kind": "hero",
+   "subject": "Graves",
+   "verdict": "nerfed",
+   "counts": {
+    "nerf": 2
+   },
+   "reworked_abilities": [],
+   "silent": {}
+  },
+  "Haunting Shot": {
+   "subject_kind": "item",
+   "subject": "Haunting Shot",
+   "verdict": "nerfed",
+   "counts": {
+    "nerf": 1
+   },
+   "reworked_abilities": [],
+   "silent": {}
+  },
+  "McGinnis": {
+   "subject_kind": "hero",
+   "subject": "McGinnis",
+   "verdict": "changed",
+   "counts": {
+    "changed": 1
+   },
+   "reworked_abilities": [],
+   "silent": {}
+  },
+  "Mina": {
+   "subject_kind": "hero",
+   "subject": "Mina",
+   "verdict": "buffed",
+   "counts": {
+    "buff": 1,
+    "changed": 1
+   },
+   "reworked_abilities": [],
+   "silent": {}
+  },
+  "Paige": {
+   "subject_kind": "hero",
+   "subject": "Paige",
+   "verdict": "nerfed",
+   "counts": {
+    "nerf": 2
+   },
+   "reworked_abilities": [],
+   "silent": {}
+  },
+  "Rat King": {
+   "subject_kind": "hero",
+   "subject": "Rat King",
+   "verdict": "nerfed",
+   "counts": {
+    "nerf": 3
+   },
+   "reworked_abilities": [],
+   "silent": {}
+  },
+  "Rescue Beam": {
+   "subject_kind": "item",
+   "subject": "Rescue Beam",
+   "verdict": "changed",
+   "counts": {
+    "changed": 1
+   },
+   "reworked_abilities": [],
+   "silent": {}
+  },
+  "Seraphim Wings": {
+   "subject_kind": "item",
+   "subject": "Seraphim Wings",
+   "verdict": "changed",
+   "counts": {
+    "changed": 1
+   },
+   "reworked_abilities": [],
+   "silent": {}
+  },
+  "Shadow Strike": {
+   "subject_kind": "item",
+   "subject": "Shadow Strike",
+   "verdict": "changed",
+   "counts": {
+    "fix": 1,
+    "changed": 2
+   },
+   "reworked_abilities": [],
+   "silent": {}
+  },
+  "Solomon": {
+   "subject_kind": "hero",
+   "subject": "Solomon",
+   "verdict": "nerfed",
+   "counts": {
+    "nerf": 1,
+    "changed": 1
+   },
+   "reworked_abilities": [],
+   "silent": {}
+  },
+  "The Doorman": {
+   "subject_kind": "hero",
+   "subject": "The Doorman",
+   "verdict": "buffed",
+   "counts": {
+    "buff": 1
+   },
+   "reworked_abilities": [],
+   "silent": {}
+  }
+ },
+ "street_brawl_verdicts": {},
+ "changes": [
+  {
+   "patch_id": "2026-12-19",
+   "index": 1,
+   "section": "",
+   "text": "Seraphim Wings: No longer grants damage reduction while in the air",
+   "subject_kind": "item",
+   "subject": "Seraphim Wings",
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "changed",
+   "confidence": "low",
+   "reason": "'no longer': removes an effect, direction unclear",
+   "direction": null,
+   "polarity": null,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-12-19",
+   "index": 2,
+   "section": "",
+   "text": "Celestial Blessing: Cooldown increased from 30s to 40s",
+   "subject_kind": "item",
+   "subject": "Celestial Blessing",
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[30.0] -> [40.0]; 'cooldown' lower is better",
+   "direction": 1,
+   "polarity": -1,
+   "old": [
+    30.0
+   ],
+   "new": [
+    40.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-12-19",
+   "index": 3,
+   "section": "",
+   "text": "Celestial Blessing: Enhanced cooldown reduction reduced from -20s to -10s",
+   "subject_kind": "item",
+   "subject": "Celestial Blessing",
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "negative modifier [-20.0] -> [-10.0]: size compared",
+   "direction": -1,
+   "polarity": 1,
+   "old": [
+    -20.0
+   ],
+   "new": [
+    -10.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-12-19",
+   "index": 4,
+   "section": "",
+   "text": "Haunting Shot: Cooldown increased from 2.5s to 3s",
+   "subject_kind": "item",
+   "subject": "Haunting Shot",
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[2.5] -> [3.0]; 'cooldown' lower is better",
+   "direction": 1,
+   "polarity": -1,
+   "old": [
+    2.5
+   ],
+   "new": [
+    3.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-12-19",
+   "index": 5,
+   "section": "",
+   "text": "Shadow Strike: Fixed spirit resist reduction not applying at all",
+   "subject_kind": "item",
+   "subject": "Shadow Strike",
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "fix",
+   "confidence": "high",
+   "reason": "starts with 'Fixed'",
+   "direction": null,
+   "polarity": null,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-12-19",
+   "index": 6,
+   "section": "",
+   "text": "Shadow Strike: Now applies on melee abilities",
+   "subject_kind": "item",
+   "subject": "Shadow Strike",
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "changed",
+   "confidence": "low",
+   "reason": "no rule matched",
+   "direction": null,
+   "polarity": null,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-12-19",
+   "index": 7,
+   "section": "",
+   "text": "Shadow Strike: Now always empowers the next melee attack to deal the bonus, rather than only within the invisibility period",
+   "subject_kind": "item",
+   "subject": "Shadow Strike",
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "changed",
+   "confidence": "low",
+   "reason": "no rule matched",
+   "direction": null,
+   "polarity": null,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-12-19",
+   "index": 8,
+   "section": "",
+   "text": "Electric Slippers: Can now slide uphill",
+   "subject_kind": "item",
+   "subject": "Electric Slippers",
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "medium",
+   "reason": "adds an effect ('now also' / 'can now')",
+   "direction": null,
+   "polarity": null,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-12-19",
+   "index": 9,
+   "section": "",
+   "text": "Cursed Relic: Enhanced changed from +0.25s duration and -40s cooldown to +0.75s duration and -20s cooldown",
+   "subject_kind": "item",
+   "subject": "Cursed Relic",
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "changed",
+   "confidence": "medium",
+   "reason": "rewritten or swapped, not a simple up/down",
+   "direction": null,
+   "polarity": null,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-12-19",
+   "index": 10,
+   "section": "",
+   "text": "Rescue Beam: Enhanced changed from -45s cooldown and +15% healing to +30% max health healing",
+   "subject_kind": "item",
+   "subject": "Rescue Beam",
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "changed",
+   "confidence": "medium",
+   "reason": "rewritten or swapped, not a simple up/down",
+   "direction": null,
+   "polarity": null,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-12-19",
+   "index": 11,
+   "section": "",
+   "text": "Disarming Hex: Enhanced changed from -8s cooldown and -7% bullet resist to -15% bullet resist and +2s duration",
+   "subject_kind": "item",
+   "subject": "Disarming Hex",
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "changed",
+   "confidence": "medium",
+   "reason": "rewritten or swapped, not a simple up/down",
+   "direction": null,
+   "polarity": null,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-12-19",
+   "index": 12,
+   "section": "",
+   "text": "Echo Shard: Enhanced version also reduces the additional imbued ability cooldown by -50%",
+   "subject_kind": "item",
+   "subject": "Echo Shard",
+   "ability": null,
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "medium",
+   "reason": "'reduces'; 'cooldown' lower is better",
+   "direction": -1,
+   "polarity": -1,
+   "old": [],
+   "new": [],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-12-19",
+   "index": 13,
+   "section": "",
+   "text": "Bebop: Sticky Bomb - Bonus damage on hit increased from 1% to 1.3%",
+   "subject_kind": "hero",
+   "subject": "Bebop",
+   "ability": "Sticky Bomb",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "high",
+   "reason": "[1.0] -> [1.3]; 'damage' higher is better",
+   "direction": 1,
+   "polarity": 1,
+   "old": [
+    1.0
+   ],
+   "new": [
+    1.3
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-12-19",
+   "index": 14,
+   "section": "",
+   "text": "Bebop: Sticky Bomb - Bonus damage on kill increased from 2.5% to 3.25%",
+   "subject_kind": "hero",
+   "subject": "Bebop",
+   "ability": "Sticky Bomb",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "high",
+   "reason": "[2.5] -> [3.25]; 'damage' higher is better",
+   "direction": 1,
+   "polarity": 1,
+   "old": [
+    2.5
+   ],
+   "new": [
+    3.25
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-12-19",
+   "index": 15,
+   "section": "",
+   "text": "Doorman: Doorway - Cooldown reduced from 45s to 30s",
+   "subject_kind": "hero",
+   "subject": "The Doorman",
+   "ability": "Doorway",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "high",
+   "reason": "[45.0] -> [30.0]; 'cooldown' lower is better",
+   "direction": -1,
+   "polarity": -1,
+   "old": [
+    45.0
+   ],
+   "new": [
+    30.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-12-19",
+   "index": 16,
+   "section": "",
+   "text": "Graves: Borrowed Decree - Ghoul health reduced from 180 (+8 per boon) to 135 (+6 per boon)",
+   "subject_kind": "hero",
+   "subject": "Graves",
+   "ability": "Borrowed Decree",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[180.0] -> [135.0]; 'health' higher is better",
+   "direction": -1,
+   "polarity": 1,
+   "old": [
+    180.0
+   ],
+   "new": [
+    135.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-12-19",
+   "index": 17,
+   "section": "",
+   "text": "Graves: Borrowed Decree - Cooldown increased from 140s to 200s",
+   "subject_kind": "hero",
+   "subject": "Graves",
+   "ability": "Borrowed Decree",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[140.0] -> [200.0]; 'cooldown' lower is better",
+   "direction": 1,
+   "polarity": -1,
+   "old": [
+    140.0
+   ],
+   "new": [
+    200.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-12-19",
+   "index": 18,
+   "section": "",
+   "text": "McGinnis: Mini Turret - Lifetime reduced from 35s to 20s",
+   "subject_kind": "hero",
+   "subject": "McGinnis",
+   "ability": "Mini Turret",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "changed",
+   "confidence": "low",
+   "reason": "[35.0] -> [20.0]; no rule for which direction helps",
+   "direction": -1,
+   "polarity": null,
+   "old": [
+    35.0
+   ],
+   "new": [
+    20.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-12-19",
+   "index": 19,
+   "section": "",
+   "text": "Mina: Rake - Heal per kill increased from 25 to 50",
+   "subject_kind": "hero",
+   "subject": "Mina",
+   "ability": "Rake",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "buff",
+   "confidence": "high",
+   "reason": "[25.0] -> [50.0]; 'heal' higher is better",
+   "direction": 1,
+   "polarity": 1,
+   "old": [
+    25.0
+   ],
+   "new": [
+    50.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-12-19",
+   "index": 20,
+   "section": "",
+   "text": "Mina: Nox Nostra - Starting bat count increased from 75 to 100",
+   "subject_kind": "hero",
+   "subject": "Mina",
+   "ability": "Nox Nostra",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "changed",
+   "confidence": "low",
+   "reason": "[75.0] -> [100.0]; no rule for which direction helps",
+   "direction": 1,
+   "polarity": null,
+   "old": [
+    75.0
+   ],
+   "new": [
+    100.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-12-19",
+   "index": 21,
+   "section": "",
+   "text": "Paige: Bookwyrm - Radius reduced from 4m to 3m",
+   "subject_kind": "hero",
+   "subject": "Paige",
+   "ability": "Bookwyrm",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[4.0] -> [3.0]; 'radius' higher is better",
+   "direction": -1,
+   "polarity": 1,
+   "old": [
+    4.0
+   ],
+   "new": [
+    3.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-12-19",
+   "index": 22,
+   "section": "",
+   "text": "Paige: Bookwyrm - Burn duration reduced from 3s to 1.5s",
+   "subject_kind": "hero",
+   "subject": "Paige",
+   "ability": "Bookwyrm",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[3.0] -> [1.5]; 'duration' higher is better",
+   "direction": -1,
+   "polarity": 1,
+   "old": [
+    3.0
+   ],
+   "new": [
+    1.5
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-12-19",
+   "index": 23,
+   "section": "",
+   "text": "Rat King: Rat Swarm - Duration reduced from 6s to 4s",
+   "subject_kind": "hero",
+   "subject": "Rat King",
+   "ability": "Rat Swarm",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[6.0] -> [4.0]; 'duration' higher is better",
+   "direction": -1,
+   "polarity": 1,
+   "old": [
+    6.0
+   ],
+   "new": [
+    4.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-12-19",
+   "index": 24,
+   "section": "",
+   "text": "Rat King: Rule, Ratannia! - Cooldown increased from 180s to 200s",
+   "subject_kind": "hero",
+   "subject": "Rat King",
+   "ability": "Rule, Ratannia!",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[180.0] -> [200.0]; 'cooldown' lower is better",
+   "direction": 1,
+   "polarity": -1,
+   "old": [
+    180.0
+   ],
+   "new": [
+    200.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-12-19",
+   "index": 25,
+   "section": "",
+   "text": "Rat King: Rule, Ratannia! - Duration reduced from 9s to 7s",
+   "subject_kind": "hero",
+   "subject": "Rat King",
+   "ability": "Rule, Ratannia!",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[9.0] -> [7.0]; 'duration' higher is better",
+   "direction": -1,
+   "polarity": 1,
+   "old": [
+    9.0
+   ],
+   "new": [
+    7.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-12-19",
+   "index": 26,
+   "section": "",
+   "text": "Solomon: Setup Bishop - Move cooldown increased from 3s to 5s",
+   "subject_kind": "hero",
+   "subject": "Solomon",
+   "ability": "Setup Bishop",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "nerf",
+   "confidence": "high",
+   "reason": "[3.0] -> [5.0]; 'cooldown' lower is better",
+   "direction": 1,
+   "polarity": -1,
+   "old": [
+    3.0
+   ],
+   "new": [
+    5.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  },
+  {
+   "patch_id": "2026-12-19",
+   "index": 27,
+   "section": "",
+   "text": "Solomon: Setup Bishop - Tile steps reduced from 2 to 1",
+   "subject_kind": "hero",
+   "subject": "Solomon",
+   "ability": "Setup Bishop",
+   "tier": null,
+   "mode": "normal",
+   "topic": null,
+   "label": "changed",
+   "confidence": "low",
+   "reason": "[2.0] -> [1.0]; no rule for which direction helps",
+   "direction": -1,
+   "polarity": null,
+   "old": [
+    2.0
+   ],
+   "new": [
+    1.0
+   ],
+   "delta_pct": null,
+   "parent": null,
+   "mentions": [],
+   "unresolved": null,
+   "hotfix_of": null
+  }
+ ],
+ "game_diff": {
+  "from_version": 6912,
+  "to_version": 6965,
+  "entities": [
+   {
+    "kind": "ability",
+    "name": "Threadsap",
+    "hero": "Baba",
+    "changes": [
+     {
+      "key": "prop.DebuffDuration.street_brawl_value",
+      "label": "Debuff Duration",
+      "old": "7",
+      "new": null,
+      "mode": "street_brawl",
+      "label_guess": "changed"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Bookwyrm",
+    "hero": "Paige",
+    "changes": [
+     {
+      "key": "prop.GroundFlameDuration.street_brawl_value",
+      "label": "Trail Duration",
+      "old": null,
+      "new": "1.5",
+      "mode": "street_brawl",
+      "label_guess": "changed"
+     },
+     {
+      "key": "prop.Radius.street_brawl_value",
+      "label": "Radius",
+      "old": null,
+      "new": "3m",
+      "mode": "street_brawl",
+      "label_guess": "changed"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Setup Bishop",
+    "hero": "Solomon",
+    "changes": [
+     {
+      "key": "prop.MoveCooldown.street_brawl_value",
+      "label": "Move Cooldown",
+      "old": null,
+      "new": "5",
+      "mode": "street_brawl",
+      "label_guess": "changed"
+     },
+     {
+      "key": "prop.TileSteps.street_brawl_value",
+      "label": "Square Range",
+      "old": null,
+      "new": "1",
+      "mode": "street_brawl",
+      "label_guess": "changed"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Doorway",
+    "hero": "The Doorman",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldown.street_brawl_value",
+      "label": "Cooldown",
+      "old": null,
+      "new": "30",
+      "mode": "street_brawl",
+      "label_guess": "changed"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Borrowed Decree",
+    "hero": "Graves",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldown.street_brawl_value",
+      "label": "Cooldown",
+      "old": null,
+      "new": "200",
+      "mode": "street_brawl",
+      "label_guess": "changed"
+     },
+     {
+      "key": "prop.SummonHealth.street_brawl_value",
+      "label": "Summon Health",
+      "old": null,
+      "new": "135",
+      "mode": "street_brawl",
+      "label_guess": "changed"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Rat Swarm",
+    "hero": "Rat King",
+    "changes": [
+     {
+      "key": "prop.AbilityDuration.street_brawl_value",
+      "label": "Duration",
+      "old": null,
+      "new": "4",
+      "mode": "street_brawl",
+      "label_guess": "changed"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Rule, Ratannia!",
+    "hero": "Rat King",
+    "changes": [
+     {
+      "key": "prop.AbilityCooldown.street_brawl_value",
+      "label": "Cooldown",
+      "old": null,
+      "new": "200",
+      "mode": "street_brawl",
+      "label_guess": "changed"
+     },
+     {
+      "key": "prop.FlagDuration.street_brawl_value",
+      "label": "Flag Duration",
+      "old": "9",
+      "new": "7",
+      "mode": "street_brawl",
+      "label_guess": "nerf"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Nox Nostra",
+    "hero": "Mina",
+    "changes": [
+     {
+      "key": "prop.BatCount.street_brawl_value",
+      "label": "Total Bats Released",
+      "old": null,
+      "new": "100",
+      "mode": "street_brawl",
+      "label_guess": "changed"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Rake",
+    "hero": "Mina",
+    "changes": [
+     {
+      "key": "prop.RakeHealPerKill.street_brawl_value",
+      "label": "Heal Per Kill",
+      "old": null,
+      "new": "50",
+      "mode": "street_brawl",
+      "label_guess": "changed"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Mini Turret",
+    "hero": "McGinnis",
+    "changes": [
+     {
+      "key": "prop.TurretLifetime.street_brawl_value",
+      "label": "Lifetime",
+      "old": null,
+      "new": "20",
+      "mode": "street_brawl",
+      "label_guess": "changed"
+     }
+    ]
+   },
+   {
+    "kind": "ability",
+    "name": "Sticky Bomb",
+    "hero": "Bebop",
+    "changes": [
+     {
+      "key": "prop.BonusDamagePctPerPlayerHit.street_brawl_value",
+      "label": "Sticky Bomb Damage",
+      "old": null,
+      "new": "1.3",
+      "mode": "street_brawl",
+      "label_guess": "changed"
+     },
+     {
+      "key": "prop.BonusDamagePctPerPlayerKilled.street_brawl_value",
+      "label": "Sticky Bomb Damage",
+      "old": null,
+      "new": "3.25",
+      "mode": "street_brawl",
+      "label_guess": "changed"
+     }
+    ]
+   },
+   {
+    "kind": "item",
+    "name": "Celestial Blessing",
+    "hero": null,
+    "changes": [
+     {
+      "key": "prop.AbilityCooldown.value",
+      "label": "Cooldown",
+      "old": "30",
+      "new": "40",
+      "mode": "normal",
+      "label_guess": "nerf"
+     }
+    ]
+   },
+   {
+    "kind": "item",
+    "name": "Haunting Shot",
+    "hero": null,
+    "changes": [
+     {
+      "key": "prop.AbilityCooldown.value",
+      "label": "Cooldown",
+      "old": "2.5",
+      "new": "3",
+      "mode": "normal",
+      "label_guess": "nerf"
+     }
+    ]
+   },
+   {
+    "kind": "item",
+    "name": "Seraphim Wings",
+    "hero": null,
+    "changes": [
+     {
+      "key": "prop.AirBonusDamageTaken.value",
+      "label": "In Air Damage Received",
+      "old": "-40",
+      "new": "0",
+      "mode": "normal",
+      "label_guess": "nerf"
+     }
+    ]
+   }
+  ],
+  "global_changes": [],
+  "added": [
+   {
+    "kind": "item",
+    "name": "upgrade_advent_calendar",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_boxing_day",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_candy_cane_hook",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_charity_kettle",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_christmas_cracker",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_christmas_miracle",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_christmas_morning",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_christmas_snare",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_christmas_truce",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_dash_away_all",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_deep_freeze_rounds",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_eight_maids_a_milking",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_ghost_of_christmas_past",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_ghost_of_christmas_present",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_ghost_of_christmas_yet_to_come",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_gift_exchange",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_gift_of_the_magi",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_gingerbread_man",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_hand_warmers",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_home_for_christmas",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_icicle_drop",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_icicle_rounds",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_jack_in_the_box",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_jolly_old_elf",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_krampusnacht",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_letter_to_santa",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_long_winters_nap",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_lump_of_coal",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_mistletoe",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_naughty_list",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_new_years_countdown",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_no_peeking",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_north_wind",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_not_a_snowman",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_nutcracker",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_peppermint",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_popgun",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_return_to_sender",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_rolling_snowball",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_santas_sleigh",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_santas_suit",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_santas_workshop",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_scrooges_ledger",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_second_helpings",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_secret_santa",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_shake_the_globe",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_six_geese_a_laying",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_six_geese_a_laying_hatched",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_sleigh_bell",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_snow_angel",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_snow_boots",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_snow_day",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_snow_shovel",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_snowblind",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_spiked_eggnog",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_star_of_wonder",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_static_sweater",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_stocking_stuffer",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_stroke_of_midnight",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_sugar_cookie",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_to_all_a_good_night",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_two_turtle_doves",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_ugly_sweater",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_warm_mittens",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_white_elephant",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_white_elephant_gift",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_wind_up_toy",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_wish_you_were_here",
+    "hero": null
+   },
+   {
+    "kind": "item",
+    "name": "upgrade_yule_log",
+    "hero": null
+   }
+  ],
+  "removed": []
+ },
+ "reconciliation": {
+  "numeric_lines": 18,
+  "confirmed_lines": 3,
+  "unconfirmed": [
+   {
+    "index": 3,
+    "text": "Celestial Blessing: Enhanced cooldown reduction reduced from -20s to -10s"
+   },
+   {
+    "index": 13,
+    "text": "Bebop: Sticky Bomb - Bonus damage on hit increased from 1% to 1.3%"
+   },
+   {
+    "index": 14,
+    "text": "Bebop: Sticky Bomb - Bonus damage on kill increased from 2.5% to 3.25%"
+   },
+   {
+    "index": 15,
+    "text": "Doorman: Doorway - Cooldown reduced from 45s to 30s"
+   },
+   {
+    "index": 16,
+    "text": "Graves: Borrowed Decree - Ghoul health reduced from 180 (+8 per boon) to 135 (+6 per boon)"
+   },
+   {
+    "index": 17,
+    "text": "Graves: Borrowed Decree - Cooldown increased from 140s to 200s"
+   },
+   {
+    "index": 18,
+    "text": "McGinnis: Mini Turret - Lifetime reduced from 35s to 20s"
+   },
+   {
+    "index": 19,
+    "text": "Mina: Rake - Heal per kill increased from 25 to 50"
+   },
+   {
+    "index": 20,
+    "text": "Mina: Nox Nostra - Starting bat count increased from 75 to 100"
+   },
+   {
+    "index": 21,
+    "text": "Paige: Bookwyrm - Radius reduced from 4m to 3m"
+   },
+   {
+    "index": 22,
+    "text": "Paige: Bookwyrm - Burn duration reduced from 3s to 1.5s"
+   },
+   {
+    "index": 23,
+    "text": "Rat King: Rat Swarm - Duration reduced from 6s to 4s"
+   },
+   {
+    "index": 24,
+    "text": "Rat King: Rule, Ratannia! - Cooldown increased from 180s to 200s"
+   },
+   {
+    "index": 26,
+    "text": "Solomon: Setup Bishop - Move cooldown increased from 3s to 5s"
+   },
+   {
+    "index": 27,
+    "text": "Solomon: Setup Bishop - Tile steps reduced from 2 to 1"
+   }
+  ],
+  "unlisted": [
+   {
+    "kind": "ability",
+    "name": "Threadsap",
+    "hero": "Baba",
+    "changes": [
+     {
+      "label": "Debuff Duration",
+      "old": "7",
+      "new": null,
+      "mode": "street_brawl",
+      "label_guess": "changed"
+     }
+    ],
+    "verdict": "changed"
+   }
+  ],
+  "unmatched_values": [
+   {
+    "kind": "ability",
+    "name": "Bookwyrm",
+    "hero": "Paige",
+    "label": "Trail Duration",
+    "old": null,
+    "new": "1.5",
+    "mode": "street_brawl"
+   },
+   {
+    "kind": "ability",
+    "name": "Bookwyrm",
+    "hero": "Paige",
+    "label": "Radius",
+    "old": null,
+    "new": "3m",
+    "mode": "street_brawl"
+   },
+   {
+    "kind": "ability",
+    "name": "Setup Bishop",
+    "hero": "Solomon",
+    "label": "Move Cooldown",
+    "old": null,
+    "new": "5",
+    "mode": "street_brawl"
+   },
+   {
+    "kind": "ability",
+    "name": "Setup Bishop",
+    "hero": "Solomon",
+    "label": "Square Range",
+    "old": null,
+    "new": "1",
+    "mode": "street_brawl"
+   },
+   {
+    "kind": "ability",
+    "name": "Doorway",
+    "hero": "The Doorman",
+    "label": "Cooldown",
+    "old": null,
+    "new": "30",
+    "mode": "street_brawl"
+   },
+   {
+    "kind": "ability",
+    "name": "Borrowed Decree",
+    "hero": "Graves",
+    "label": "Cooldown",
+    "old": null,
+    "new": "200",
+    "mode": "street_brawl"
+   },
+   {
+    "kind": "ability",
+    "name": "Borrowed Decree",
+    "hero": "Graves",
+    "label": "Summon Health",
+    "old": null,
+    "new": "135",
+    "mode": "street_brawl"
+   },
+   {
+    "kind": "ability",
+    "name": "Rat Swarm",
+    "hero": "Rat King",
+    "label": "Duration",
+    "old": null,
+    "new": "4",
+    "mode": "street_brawl"
+   },
+   {
+    "kind": "ability",
+    "name": "Rule, Ratannia!",
+    "hero": "Rat King",
+    "label": "Cooldown",
+    "old": null,
+    "new": "200",
+    "mode": "street_brawl"
+   },
+   {
+    "kind": "ability",
+    "name": "Nox Nostra",
+    "hero": "Mina",
+    "label": "Total Bats Released",
+    "old": null,
+    "new": "100",
+    "mode": "street_brawl"
+   },
+   {
+    "kind": "ability",
+    "name": "Rake",
+    "hero": "Mina",
+    "label": "Heal Per Kill",
+    "old": null,
+    "new": "50",
+    "mode": "street_brawl"
+   },
+   {
+    "kind": "ability",
+    "name": "Mini Turret",
+    "hero": "McGinnis",
+    "label": "Lifetime",
+    "old": null,
+    "new": "20",
+    "mode": "street_brawl"
+   },
+   {
+    "kind": "ability",
+    "name": "Sticky Bomb",
+    "hero": "Bebop",
+    "label": "Sticky Bomb Damage",
+    "old": null,
+    "new": "1.3",
+    "mode": "street_brawl"
+   },
+   {
+    "kind": "ability",
+    "name": "Sticky Bomb",
+    "hero": "Bebop",
+    "label": "Sticky Bomb Damage",
+    "old": null,
+    "new": "3.25",
+    "mode": "street_brawl"
+   },
+   {
+    "kind": "item",
+    "name": "Seraphim Wings",
+    "hero": null,
+    "label": "In Air Damage Received",
+    "old": "-40",
+    "new": "0",
+    "mode": "normal"
+   }
+  ],
+  "confirmed_share": 0.16666666666666666
+ }
+}
