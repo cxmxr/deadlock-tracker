@@ -1,0 +1,282 @@
+{
+ "id": "2026-11-04",
+ "title": "Minor Update - 11-04-2026",
+ "posted_at": "2026-11-05T05:02:30+00:00",
+ "kind": "patch",
+ "lines": [
+  {
+   "index": 0,
+   "section": "",
+   "depth": 1,
+   "text": "Healbane: Stacks now diminish 20% more aggressively (at 2 stacks 57.8%->54.7%, at 4 stacks 82.2% to 72%)",
+   "parent": null
+  },
+  {
+   "index": 1,
+   "section": "",
+   "depth": 1,
+   "text": "Apollo: Riposte - Pommel Hit now also disarms the enemy",
+   "parent": null
+  },
+  {
+   "index": 2,
+   "section": "",
+   "depth": 1,
+   "text": "Apollo: Riposte - Pummel hit now ends any preexisting parry on the target",
+   "parent": null
+  },
+  {
+   "index": 3,
+   "section": "",
+   "depth": 1,
+   "text": "Apollo: Riposte - T2 increased from +0.6s duration to +0.7s",
+   "parent": null
+  },
+  {
+   "index": 4,
+   "section": "",
+   "depth": 1,
+   "text": "Apollo: Itani Lo Sahn - T3 bonus damage increased from +50% to +60%",
+   "parent": null
+  },
+  {
+   "index": 5,
+   "section": "",
+   "depth": 1,
+   "text": "Baba: Spirit Resistance scaling reduced from 0.7 to 0.5",
+   "parent": null
+  },
+  {
+   "index": 6,
+   "section": "",
+   "depth": 1,
+   "text": "Baba: Melee damage per boon reduced by 10%",
+   "parent": null
+  },
+  {
+   "index": 7,
+   "section": "",
+   "depth": 1,
+   "text": "Baba: Baba's Brew - Cooldown increased from 27s to 28s",
+   "parent": null
+  },
+  {
+   "index": 8,
+   "section": "",
+   "depth": 1,
+   "text": "Baba: Baba's Brew - Burn DPS spirit scaling reduced from 0.15 to 0.13",
+   "parent": null
+  },
+  {
+   "index": 9,
+   "section": "",
+   "depth": 1,
+   "text": "Baba: Baba's Brew - Cycle time increased from 1.5s to 1.6s",
+   "parent": null
+  },
+  {
+   "index": 10,
+   "section": "",
+   "depth": 1,
+   "text": "Baba: Granny Long Legs - Melee Resist reduced from 30% to 25%",
+   "parent": null
+  },
+  {
+   "index": 11,
+   "section": "",
+   "depth": 1,
+   "text": "Baba: Granny Long Legs - Debuff Resist reduced from 30% to 25%",
+   "parent": null
+  },
+  {
+   "index": 12,
+   "section": "",
+   "depth": 1,
+   "text": "Celeste: Dazzling Trick - T3 silence duration reduced from +1.25s to +0.75s",
+   "parent": null
+  },
+  {
+   "index": 13,
+   "section": "",
+   "depth": 1,
+   "text": "Celeste: Radiant Daggers - Cast range reduced from 30m to 25m (moved to T2)",
+   "parent": null
+  },
+  {
+   "index": 14,
+   "section": "",
+   "depth": 1,
+   "text": "Celeste: Radiant Daggers - Spirit Amp per Stack reduced from +7% to +6% (moved to T3)",
+   "parent": null
+  },
+  {
+   "index": 15,
+   "section": "",
+   "depth": 1,
+   "text": "Celeste: Shining Wonder - Slow reduced from -32% Movement to -28%",
+   "parent": null
+  },
+  {
+   "index": 16,
+   "section": "",
+   "depth": 1,
+   "text": "Celeste: Shining Wonder - Cooldown increased from 160s to 170s",
+   "parent": null
+  },
+  {
+   "index": 17,
+   "section": "",
+   "depth": 1,
+   "text": "Celeste: Shining Wonder - Bounce range reduced from 15.5m to 15m",
+   "parent": null
+  },
+  {
+   "index": 18,
+   "section": "",
+   "depth": 1,
+   "text": "Celeste: Shining Wonder - T1 move speed slow reduced from -16% to -14%",
+   "parent": null
+  },
+  {
+   "index": 19,
+   "section": "",
+   "depth": 1,
+   "text": "Celeste: Shining Wonder - T2 bonus damage reduced from +90 to +80",
+   "parent": null
+  },
+  {
+   "index": 20,
+   "section": "",
+   "depth": 1,
+   "text": "Deadman Danny: Close The Deal - Bonus damage to under half health targets reduced from +75% to +55%",
+   "parent": null
+  },
+  {
+   "index": 21,
+   "section": "",
+   "depth": 1,
+   "text": "Deadman Danny: Strix Salvo - Spirit scaling reduced by 8%",
+   "parent": null
+  },
+  {
+   "index": 22,
+   "section": "",
+   "depth": 1,
+   "text": "Deadman Danny: Chimera Mk1 - T2 reduced from 150 Heal On Hit to 125",
+   "parent": null
+  },
+  {
+   "index": 23,
+   "section": "",
+   "depth": 1,
+   "text": "Deadman Danny: Chimera Mk1 - T2 heal spirit scaling reduced from 2.0 to 1.7",
+   "parent": null
+  },
+  {
+   "index": 24,
+   "section": "",
+   "depth": 1,
+   "text": "Mo & Krill: Scorn - Heal from heroes increased from 1.2x to 1.3x",
+   "parent": null
+  },
+  {
+   "index": 25,
+   "section": "",
+   "depth": 1,
+   "text": "Mo & Krill: Burrow - Damage radius increased by +0.5m",
+   "parent": null
+  },
+  {
+   "index": 26,
+   "section": "",
+   "depth": 1,
+   "text": "Mo & Krill: Sand Blast - T2 slow from -24% Slow and -26% Dash distance to -28% for both",
+   "parent": null
+  },
+  {
+   "index": 27,
+   "section": "",
+   "depth": 1,
+   "text": "Mo & Krill: Combo - Health per kill increased from 40 to 50",
+   "parent": null
+  },
+  {
+   "index": 28,
+   "section": "",
+   "depth": 1,
+   "text": "Nurse Harrow: Bullet damage increased by 8%",
+   "parent": null
+  },
+  {
+   "index": 29,
+   "section": "",
+   "depth": 1,
+   "text": "Nurse Harrow: Lurking Terrors - Vertical angle increased from 50% to 65%",
+   "parent": null
+  },
+  {
+   "index": 30,
+   "section": "",
+   "depth": 1,
+   "text": "Nurse Harrow: Lurking Terrors - Fear buildup time reduced from 2s to 1.75s",
+   "parent": null
+  },
+  {
+   "index": 31,
+   "section": "",
+   "depth": 1,
+   "text": "Rat King: Bullet damage increased from 5.7 to 5.8",
+   "parent": null
+  },
+  {
+   "index": 32,
+   "section": "",
+   "depth": 1,
+   "text": "Rat King: Ammo increased from 24 to 26",
+   "parent": null
+  },
+  {
+   "index": 33,
+   "section": "",
+   "depth": 1,
+   "text": "Rat King: Scrap Grenade - Meleeing the grenade fuse time extension reduced from 0.4s to 0.25s",
+   "parent": null
+  },
+  {
+   "index": 34,
+   "section": "",
+   "depth": 1,
+   "text": "Rat King: Rule, Ratannia! - Move Speed increased from +3m to +4m",
+   "parent": null
+  },
+  {
+   "index": 35,
+   "section": "",
+   "depth": 1,
+   "text": "Rat King: Rule, Ratannia! - T1 now also reduces cooldown by -25s",
+   "parent": null
+  }
+ ],
+ "content_hash": "84e18aab0ecab207",
+ "sources": [
+  {
+   "source": "steam",
+   "key": "1848664643339845",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848664643339845",
+   "posted_at": "2026-11-05T05:02:30+00:00"
+  }
+ ],
+ "revisions": [
+  {
+   "hash": "84e18aab0ecab207",
+   "seen_at": "2026-11-27T01:08:31.312445+00:00",
+   "source": "steam",
+   "line_count": 36
+  }
+ ],
+ "folded_into": null,
+ "kind_locked": false,
+ "game_version": 6851,
+ "game_version_basis": "only gameplay change before the post",
+ "previous_version": 6849
+}

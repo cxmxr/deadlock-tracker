@@ -1,0 +1,226 @@
+{
+ "id": "2026-11-29",
+ "title": "Minor Update - 11-29-2026",
+ "posted_at": "2026-11-30T02:04:28+00:00",
+ "kind": "patch",
+ "lines": [
+  {
+   "index": 0,
+   "section": "",
+   "depth": 1,
+   "text": "Points required to unlock a hero for Ranked reduced from 35 to 30",
+   "parent": null
+  },
+  {
+   "index": 1,
+   "section": "",
+   "depth": 1,
+   "text": "Base gun damage increased by 4% (except for Haze, Holliday, Venator, Vindicta, Warden, Wraith, Vyper, Kelvin, Lady Geist, Abrams and Rat King)",
+   "parent": null
+  },
+  {
+   "index": 2,
+   "section": "",
+   "depth": 1,
+   "text": "Base health increased by 25",
+   "parent": null
+  },
+  {
+   "index": 3,
+   "section": "",
+   "depth": 1,
+   "text": "Extra respawn time for players richer than the enemy team's average net worth now ramps from 0% to 20% richer (instead of 15% to 30%, reminder that this doesn't kick in until 10m and ramps up fully by 25m)",
+   "parent": null
+  },
+  {
+   "index": 4,
+   "section": "",
+   "depth": 1,
+   "text": "Objectives nearby bounty split share increased from 25% to 40% (for example a solo player killing a walker gets a bigger share of the bounty now)",
+   "parent": null
+  },
+  {
+   "index": 5,
+   "section": "",
+   "depth": 1,
+   "text": "Troopers now deal increased damage to objectives after 10m, ramping from +0% at 10m to +25% at 30m (does not apply to the Patron)",
+   "parent": null
+  },
+  {
+   "index": 6,
+   "section": "",
+   "depth": 1,
+   "text": "Haunts bounty growth per minute increased from 1.08% to 1.5% (~9.5% more souls per haunt when killed at 30 min)",
+   "parent": null
+  },
+  {
+   "index": 7,
+   "section": "",
+   "depth": 1,
+   "text": "Medium Haunts bounty increased from 71 to 85",
+   "parent": null
+  },
+  {
+   "index": 8,
+   "section": "",
+   "depth": 1,
+   "text": "Medium Haunts bounty respawn time reduced from 290s to 280s",
+   "parent": null
+  },
+  {
+   "index": 9,
+   "section": "",
+   "depth": 1,
+   "text": "Hard Haunts bounty respawn time reduced from 335s to 320s",
+   "parent": null
+  },
+  {
+   "index": 10,
+   "section": "",
+   "depth": 1,
+   "text": "Crates: Respawn time reduced from 180s to 165s",
+   "parent": null
+  },
+  {
+   "index": 11,
+   "section": "",
+   "depth": 1,
+   "text": "Haunted Souls secure rate increased by 7%",
+   "parent": null
+  },
+  {
+   "index": 12,
+   "section": "",
+   "depth": 1,
+   "text": "Mid-Boss: Roar HP threshold and rejuv crystal drop timer now depend on the net worth lead of the team, ranging from -15% to +15% NW. When behind 15% the roar is at 10% and timer at 6s. When ahead 15% the roar is at 60% and timer at 9s. Still at 30% and 7.5s when teams are even.",
+   "parent": null
+  },
+  {
+   "index": 13,
+   "section": "",
+   "depth": 2,
+   "text": "Note: The different audio tracks authored are 6s, 6.5s, 7s, 7.5s, 8s and 9s. The timer and audio used is based on the closest value to one of those. The timer will always round to one of these values to suit the audio, keeping audio and the time it hits the ground in sync.",
+   "parent": 12
+  },
+  {
+   "index": 14,
+   "section": "",
+   "depth": 1,
+   "text": "Mid-Boss: The HUD health bar now has a marker showing the health at which your team will trigger the roar.",
+   "parent": null
+  },
+  {
+   "index": 15,
+   "section": "",
+   "depth": 1,
+   "text": "Apollo: Riposte - Reduced horizontal distance of the knockback (airtime unchanged)",
+   "parent": null
+  },
+  {
+   "index": 16,
+   "section": "",
+   "depth": 1,
+   "text": "Baba: Granny Long Legs - Light melee now also does spirit damage (26+0.32 spirit scaling, which is 35% of the value of the heavy melee)",
+   "parent": null
+  },
+  {
+   "index": 17,
+   "section": "",
+   "depth": 1,
+   "text": "Baba: Feed The Birds - Can now melee while casting this",
+   "parent": null
+  },
+  {
+   "index": 18,
+   "section": "",
+   "depth": 1,
+   "text": "Kelvin: Move speed reduced from 6.7m to 6.5m",
+   "parent": null
+  },
+  {
+   "index": 19,
+   "section": "",
+   "depth": 1,
+   "text": "Kelvin: Arctic Beam - DPS now also scales up to max after 2.5s (ramps up from 25% to 100% DPS at 2.5s)",
+   "parent": null
+  },
+  {
+   "index": 20,
+   "section": "",
+   "depth": 1,
+   "text": "Kelvin: Arctic Beam - Move Speed slow and Fire Rate slow now start at 25% of their full value on first hit and ramp up to 100% over 2.5s of beam contact (previously they were bugged and starting out much higher than tooltip described, especially before getting the T1)",
+   "parent": null
+  },
+  {
+   "index": 21,
+   "section": "",
+   "depth": 1,
+   "text": "Warden: Stamina cooldown increased from 4.5s to 5.25s",
+   "parent": null
+  },
+  {
+   "index": 22,
+   "section": "",
+   "depth": 1,
+   "text": "Warden: Last Stand - Range reduced from 12m to 11m",
+   "parent": null
+  },
+  {
+   "index": 23,
+   "section": "",
+   "depth": 1,
+   "text": "Warden: Last Stand - DPS reduced from 70 to 65",
+   "parent": null
+  },
+  {
+   "index": 24,
+   "section": "",
+   "depth": 1,
+   "text": "Warden: Last Stand - Hero Lifesteal reduced from 90% to 70%",
+   "parent": null
+  },
+  {
+   "index": 25,
+   "section": "",
+   "depth": 1,
+   "text": "Warden: Last Stand - T2 now also provides +20% Hero Lifesteal",
+   "parent": null
+  },
+  {
+   "index": 26,
+   "section": "",
+   "depth": 1,
+   "text": "Warden: Last Stand - T2 DPS reduced from +50 to +40",
+   "parent": null
+  },
+  {
+   "index": 27,
+   "section": "",
+   "depth": 1,
+   "text": "Wraith: Card Trick - T3 now also increases card generation rate by 8%",
+   "parent": null
+  }
+ ],
+ "content_hash": "dad5b02aabfca8f9",
+ "sources": [
+  {
+   "source": "steam",
+   "key": "1850460852997301",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852997301",
+   "posted_at": "2026-11-30T02:04:28+00:00"
+  }
+ ],
+ "revisions": [
+  {
+   "hash": "dad5b02aabfca8f9",
+   "seen_at": "2026-11-30T13:49:42.525057+00:00",
+   "source": "steam",
+   "line_count": 28
+  }
+ ],
+ "folded_into": null,
+ "kind_locked": false,
+ "game_version": 6889,
+ "game_version_basis": "only gameplay change before the post",
+ "previous_version": 6883
+}
